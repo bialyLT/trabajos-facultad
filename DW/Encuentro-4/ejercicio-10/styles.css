@@ -1,0 +1,28 @@
+/* Estilo para todos los elementos con la clase "destacado" */
+.destacado {
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Estilo para los elementos <p> dentro de un elemento con la clase "contenedor" */
+.contenedor p {
+  font-style: italic;
+}
+
+/* Estilo para los elementos <span> dentro de un elemento con la clase "contenedor" */
+.contenedor span {
+  background-color: #f2f2f2;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+/* Estilo para los elementos <li> que son hijos directos de un elemento con la clase "lista" */
+.lista > li {
+  list-style-type: square;
+}
+
+/* Estilo para los enlaces dentro de un elemento <nav> */
+nav a {
+  text-decoration: none;
+  color: #333;
+}

@@ -1,0 +1,34 @@
+# Archivos de configuraci�n de Visual Studio
+/.vs
+*.pyproj
+*.sln
+*.json
+
+# Otros archivos temporales
+__pycache__/
+*.pyc
+*.user
+
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Archivos de configuraci�n sensibles
+.env
+secrets.json
+
+# Archivos de log
+*.log
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db

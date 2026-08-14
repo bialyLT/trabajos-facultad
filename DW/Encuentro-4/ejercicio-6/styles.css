@@ -1,0 +1,10 @@
+/* Estilos para los enlaces */
+a {
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #000000;
+}

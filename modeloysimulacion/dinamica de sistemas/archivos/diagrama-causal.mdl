@@ -1,0 +1,288 @@
+{UTF-8}
+Pedidos Finalizados 0  = A FUNCTION OF( Finalizacion de pedidos 0) ~~|
+Pedidos Finalizados 0=INTEG ( Finalizacion de pedidos 0 , 0)
+	~	pedidos
+	~		|
+
+Capacidad de preparacion 0=Personal disponible 0 * productividad 0
+	~	pedidos/Week
+	~		|
+
+Pedidos finalizados con retardo 0= INTEG (Finalizacion de pedidos con retardo 0,
+		0)
+	~	pedidos
+	~		|
+
+Demanda acumulada 0=INTEG ( Demanda semanal 0, 0)
+	~	pedidos
+	~		|
+
+Pedidos programados 0=A FUNCTION OF(Pedidos programados 0,Demanda semanal 0) ~~|
+Pedidos programados 0=
+	~	
+	~		|
+
+Demanda semanal 0  = A FUNCTION OF( Time 0) ~~|
+Demanda semanal 0=INTEGER(RANDOM UNIFORM(0, 61, Time 0))
+	~	pedidos/Week
+	~		|
+
+Pedidos programados acumulados 0  = A FUNCTION OF( Pedidos programados 0) ~~|
+Pedidos programados acumulados 0=INTEG(Pedidos programados 0, 0)
+	~	pedidos
+	~		|
+
+Finalizacion de pedidos 0  = A FUNCTION OF( Pedidos en preparacion 0) ~~|
+Finalizacion de pedidos 0=
+	~	
+	~		|
+
+Personal disponible 0=Personal total 0 * 1
+	~	persona [0,50]
+	~		|
+
+Finalizacion de pedidos con retardo 0  = A FUNCTION OF( Finalizacion de pedidos 0,Tiempo de preparacion 0\
+		) ~~|
+Finalizacion de pedidos con retardo 0=DELAY FIXED ( Finalizacion de pedidos 0 , Tiempo de preparacion 0\
+		 , 0)
+	~	pedidos/Week
+	~		|
+
+Personal total 0=INTEGER(RANDOM UNIFORM(16, 21, Time 0))
+	~	persona [0,?]
+	~		|
+
+Pedidos demorados acumulados 0=Pedidos en preparacion 0
+	~	pedidos
+	~		|
+
+productividad 0=INTEGER(RANDOM UNIFORM(1, 4, Time 0))
+	~	pedidos/persona/Week [0,?]
+	~		|
+
+Pedidos en preparacion 0  = A FUNCTION OF( Pedidos programados 0) ~~|
+Pedidos en preparacion 0= INTEG (MAX(0, Pedidos programados 0-Finalizacion de pedidos 0\
+		),
+		0)
+	~	pedidos
+	~		|
+
+Tiempo de preparacion 0=1
+	~	Week
+	~		|
+
+Time 0  = A FUNCTION OF( -INITIAL TIME)
+	~	 [0,1]
+	~	Internally defined simulation time.
+	|
+
+Tiempo de preparacion=1
+	~	Week
+	~		|
+
+Pedidos finalizados con retardo= INTEG (Finalizacion de pedidos con retardo,
+		0)
+	~	pedidos
+	~		|
+
+Finalizacion de pedidos con retardo=DELAY FIXED ( Finalizacion de pedidos , Tiempo de preparacion\
+		 , 0)
+	~	pedidos/Week
+	~		|
+
+Personal disponible=Personal total * 1
+	~	persona [0,50]
+	~		|
+
+Pedidos demorados acumulados= INTEG (Pedidos en preparacion,
+		 0)
+	~	pedidos
+	~		|
+
+productividad=INTEGER(RANDOM UNIFORM(1, 4, Time))
+	~	pedidos/persona/Week [0,?]
+	~		|
+
+Personal total=INTEGER(RANDOM UNIFORM(16, 21, Time))
+	~	persona [0,?]
+	~		|
+
+Demanda acumulada=INTEG ( Demanda semanal, 0)
+	~	pedidos
+	~		|
+
+Finalizacion de pedidos=MAX(0, MIN(Pedidos programados, Capacidad de preparacion))
+	~	pedidos/Week
+	~		|
+
+Pedidos programados acumulados=INTEG(Pedidos programados, 0)
+	~	pedidos
+	~		|
+
+Pedidos Finalizados=INTEG ( Finalizacion de pedidos , 0)
+	~	pedidos
+	~		|
+
+Pedidos programados=MIN(Demanda semanal, Capacidad de preparacion)
+	~	pedidos/Week
+	~		|
+
+Demanda semanal=INTEGER(RANDOM UNIFORM(0, 61, Time))
+	~	pedidos/Week
+	~		|
+
+Pedidos en preparacion= INTEG (MAX(0, Pedidos programados-Finalizacion de pedidos),
+		0)
+	~	pedidos
+	~		|
+
+Capacidad de preparacion=Personal disponible * productividad
+	~	pedidos/Week
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Week
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Week
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Week [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Week [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,107,2
+10,1,Pedidos en preparacion,463,249,47,26,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,2,Pedidos programados,299,271,58,54,8,3,0,0,-1,1,0,0,0,0,0,0,0,0
+10,3,Demanda semanal,302,432,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,4,Capacidad de preparacion,709,117,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,5,Personal disponible,875,119,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,6,5,4,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,7,Personal total,1048,119,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,8,7,5,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+12,9,48,189,241,10,8,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+11,10,0,300,241,6,8,2,3,0,0,1,0,0,0,0,0,0,0,0,0
+1,11,10,9,100,0,0,22,0,192,0,-1--1--1,,1|(246,241)|
+1,12,10,1,4,0,0,22,0,192,0,-1--1--1,,1|(361,241)|
+1,13,2,1,1,0,0,0,0,192,0,-1--1--1,,1|(391,291)|
+1,14,3,2,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,15,productividad,943,279,53,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,16,15,4,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+12,17,48,462,403,10,8,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,18,20,1,100,0,0,22,0,192,0,-1--1--1,,1|(462,302)|
+1,19,20,17,4,0,0,22,0,192,0,-1--1--1,,1|(462,368)|
+11,20,0,462,336,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,21,Finalizacion de pedidos,530,336,60,29,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,22,4,21,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,23,Time,835,502,23,16,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,24,INITIAL TIME,992,494,56,10,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,25,24,23,0,0,0,0,0,0,1,-1--1--1,,1|(0,0)|
+1,26,23,3,1,0,0,0,0,192,0,-1--1--1,,1|(523,517)|
+10,27,Pedidos demorados acumulados,520,115,46,26,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,28,1,27,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,29,4,2,1,0,0,0,0,192,0,-1--1--1,,1|(470,49)|
+10,30,Pedidos Finalizados,531,422,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,31,21,30,1,0,0,0,0,192,0,-1--1--1,,1|(601,384)|
+10,32,Demanda acumulada,171,430,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,33,3,32,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,34,Pedidos programados acumulados,137,297,51,36,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,35,2,34,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,36,2,21,1,0,0,0,0,192,0,-1--1--1,,1|(381,349)|
+1,37,23,15,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,38,23,7,1,0,0,0,0,192,0,-1--1--1,,1|(1025,356)|
+10,39,Finalizacion de pedidos con retardo,726,334,57,32,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,40,Pedidos finalizados con retardo,718,450,51,33,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,41,21,39,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,42,Tiempo de preparacion,743,237,47,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,43,42,39,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,44,39,40,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 2
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,100,2
+10,1,Pedidos en preparacion 0,631,211,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,2,Demanda semanal 0,446,426,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,3,Capacidad de preparacion 0,853,111,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,4,Personal disponible 0,1019,113,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,5,4,3,1,0,43,0,0,192,0,-1--1--1,,1|(956,70)|
+10,6,Personal total 0,1192,113,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,7,6,4,1,0,43,0,0,192,0,-1--1--1,,1|(1110,73)|
+10,8,productividad 0,1087,273,53,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,9,8,3,1,0,43,0,0,192,0,-1--1--1,,1|(998,172)|
+10,10,Time 0,979,496,23,16,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,11,INITIAL TIME,1154,503,56,10,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,12,11,10,0,0,0,0,0,0,0,-1--1--1,,1|(0,0)|
+1,13,10,2,1,0,0,0,0,192,0,-1--1--1,,1|(667,511)|
+10,14,Pedidos demorados acumulados 0,630,68,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,15,1,14,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,16,Pedidos Finalizados 0,681,457,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,17,Demanda acumulada 0,315,424,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,18,2,17,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,19,Pedidos programados acumulados 0,240,265,51,36,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,20,10,8,1,0,0,0,0,192,0,-1--1--1,,1|(1058,402)|
+1,21,10,6,1,0,0,0,0,192,0,-1--1--1,,1|(1169,350)|
+10,22,Finalizacion de pedidos con retardo 0,870,328,57,32,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,23,Pedidos finalizados con retardo 0,862,436,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,24,Tiempo de preparacion 0,856,200,47,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,25,24,22,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,26,22,23,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,27,Pedidos programados 0,423,224,55,26,8,3,0,0,-1,1,0,0,0,0,0,0,0,0
+1,28,27,19,1,0,43,0,0,192,0,-1--1--1,,1|(343,283)|
+1,29,27,1,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,30,Finalizacion de pedidos 0,662,328,56,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,31,1,30,1,0,45,0,0,192,0,-1--1--1,,1|(671,262)|
+1,32,30,16,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,33,30,22,1,0,43,0,0,192,0,-1--1--1,,1|(760,309)|
+1,34,2,27,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+///---\\\
+:L<%^E!@
+4:Time
+5:Pedidos en preparacion 0
+9:prodypresencia
+19:100,1
+24:0
+25:100
+26:100
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1

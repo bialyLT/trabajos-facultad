@@ -1,0 +1,123 @@
+# ===== Dependencias y entornos =====
+node_modules/
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Node / JS =====
+.next/
+out/
+.nuxt/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Compilados / builds =====
+*.class
+*.jar
+target/
+bin/
+obj/
+.externalToolBuilders/
+
+# ===== Java / Gradle / Maven =====
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.war
+*.ear
+
+# ===== Virtual machines / contenedores =====
+*.vmdk
+*.vdi
+*.ova
+*.vhd
+
+# ===== Compresión / archivos pesados =====
+*.rar
+*.7z
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.tgz
+*.iso
+*.dmg
+*.cab
+*.pak
+
+# ===== Multimedia pesada =====
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+
+# ===== Documentos/binarios grandes =====
+*.exe
+*.dll
+*.msi
+*.bin
+*.dat
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.ppt
+*.pptx
+*.vsdx
+
+# ===== IDE / SO =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+
+# ===== Archivos con datos sensibles =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config.properties
+application.properties

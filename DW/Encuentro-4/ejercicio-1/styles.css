@@ -1,0 +1,31 @@
+* {
+    text-align: center;
+    color: aliceblue;
+}
+
+body {
+    background-color: rgb(18, 5, 59);
+}
+
+h1, h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+h1, section {
+    background-color: rgb(34, 6, 94);
+    padding: .5em;
+    border-radius: 15px;
+}
+
+section > p {
+    padding: 1em;
+    text-align: justify;
+}
+
+footer {
+       display: flex;
+    justify-content: space-around;
+
+}
+

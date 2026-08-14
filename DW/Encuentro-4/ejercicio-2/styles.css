@@ -1,0 +1,43 @@
+* {
+    text-align: center;
+    color: aliceblue;
+}
+
+body {
+    background-color: rgb(18, 5, 59);
+}
+
+h1, h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+h1, section {
+    background-color: rgb(34, 6, 94);
+    padding: .5em;
+    border-radius: 15px;
+}
+
+section > p {
+    padding: 1em;
+    text-align: justify;
+}
+
+
+
+.gallery {
+    columns: 3 320px;
+}
+
+.gallery img {
+    max-width: 350px;
+    object-fit: cover;
+    margin: 1em;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px #000;
+}
+.gallery-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}

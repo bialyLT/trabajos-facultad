@@ -1,0 +1,17 @@
+*.pyc
+__pycache__
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+*.sqlite3
+*.db
+.env
+.git
+.gitignore
+.DS_Store
+*.log
+media/
+staticfiles/

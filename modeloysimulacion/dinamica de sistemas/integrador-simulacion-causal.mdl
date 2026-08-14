@@ -1,0 +1,180 @@
+{UTF-8}
+Capacidad de preparacion 0=Personal disponible 0 * productividad 0
+	~	pedidos/Week
+	~		|
+
+Demanda acumulada 0=INTEG ( Demanda semanal 0, 0)
+	~	pedidos
+	~		|
+
+Demanda semanal 0  = A FUNCTION OF( -Time 0) ~~|
+Demanda semanal 0=INTEGER(RANDOM UNIFORM(0, 61, Time 0))
+	~	pedidos/Week
+	~		|
+
+Finalizacion de pedidos 0  = A FUNCTION OF( Pedidos en preparacion 0) ~~|
+Finalizacion de pedidos 0=
+	~	
+	~		|
+
+Finalizacion de pedidos con retardo 0  = A FUNCTION OF( -Finalizacion de pedidos 0,-Tiempo de preparacion 0\
+		) ~~|
+Finalizacion de pedidos con retardo 0=DELAY FIXED ( Finalizacion de pedidos 0 , Tiempo de preparacion 0\
+		 , 0)
+	~	pedidos/Week
+	~		|
+
+Pedidos demorados acumulados 0=Pedidos en preparacion 0
+	~	pedidos
+	~		|
+
+Pedidos en preparacion 0  = A FUNCTION OF( -Pedidos programados 0) ~~|
+Pedidos en preparacion 0= INTEG (MAX(0, Pedidos programados 0-Finalizacion de pedidos 0\
+		),
+		0)
+	~	pedidos
+	~		|
+
+Pedidos Finalizados 0  = A FUNCTION OF( Finalizacion de pedidos 0) ~~|
+Pedidos Finalizados 0=INTEG ( Finalizacion de pedidos 0 , 0)
+	~	pedidos
+	~		|
+
+Pedidos finalizados con retardo 0= INTEG (Finalizacion de pedidos con retardo 0,
+		0)
+	~	pedidos
+	~		|
+
+Pedidos programados 0  = A FUNCTION OF( -Demanda semanal 0) ~~|
+Pedidos programados 0=
+	~	
+	~		|
+
+Pedidos programados acumulados 0  = A FUNCTION OF( -Pedidos programados 0) ~~|
+Pedidos programados acumulados 0=INTEG(Pedidos programados 0, 0)
+	~	pedidos
+	~		|
+
+Personal disponible 0=Personal total 0 * 1
+	~	persona [0,50]
+	~		|
+
+Personal total 0=INTEGER(RANDOM UNIFORM(16, 21, Time 0))
+	~	persona [0,?]
+	~		|
+
+productividad 0=INTEGER(RANDOM UNIFORM(1, 4, Time 0))
+	~	pedidos/persona/Week [0,?]
+	~		|
+
+Tiempo de preparacion 0=1
+	~	Week
+	~		|
+
+Time 0  = A FUNCTION OF( -INITIAL TIME)
+	~	 [0,1]
+	~	Internally defined simulation time.
+	|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Week
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Week
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Week [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Week [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,107,2
+10,1,Pedidos en preparacion 0,506,203,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,2,Demanda semanal 0,321,418,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,3,Capacidad de preparacion 0,728,103,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,4,Personal disponible 0,894,105,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,5,4,3,1,0,43,0,0,192,0,-1--1--1,,1|(831,62)|
+10,6,Personal total 0,1067,105,52,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,7,6,4,1,0,43,0,0,192,0,-1--1--1,,1|(985,65)|
+10,8,productividad 0,962,265,53,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,9,8,3,1,0,43,0,0,192,0,-1--1--1,,1|(873,164)|
+10,10,Time 0,854,488,23,16,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,11,INITIAL TIME,1029,495,56,10,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,12,11,10,0,0,0,0,0,0,0,-1--1--1,,1|(0,0)|
+1,13,10,2,1,0,0,0,0,192,0,-1--1--1,,1|(542,503)|
+10,14,Pedidos demorados acumulados 0,505,60,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,15,1,14,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,16,Pedidos Finalizados 0,556,449,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,17,Demanda acumulada 0,190,416,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,18,2,17,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,19,Pedidos programados acumulados 0,115,257,51,36,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,20,10,8,1,0,0,0,0,192,0,-1--1--1,,1|(933,394)|
+1,21,10,6,1,0,0,0,0,192,0,-1--1--1,,1|(1044,342)|
+10,22,Finalizacion de pedidos con retardo 0,745,320,57,32,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,23,Pedidos finalizados con retardo 0,737,428,75,30,0,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,24,Tiempo de preparacion 0,731,192,47,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,25,24,22,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,26,22,23,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,27,Pedidos programados 0,298,216,55,26,8,3,0,0,-1,1,0,0,0,0,0,0,0,0
+1,28,27,19,1,0,43,0,0,192,0,-1--1--1,,1|(218,275)|
+1,29,27,1,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,30,Finalizacion de pedidos 0,537,320,56,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,31,1,30,1,0,45,0,0,192,0,-1--1--1,,1|(546,254)|
+1,32,30,16,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,33,30,22,1,0,43,0,0,192,0,-1--1--1,,1|(635,301)|
+1,34,2,27,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 2
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,100,2
+///---\\\
+:L<%^E!@
+4:Time
+5:Time
+9:prodypresencia
+19:107,0
+24:0
+25:100
+26:100
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1

@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 1px 1px 1px 5px;
+}
+
+header {
+    width: 100%;
+}
+
+.main-container {
+    width: 25%;
+    background-color: #fff;
+    padding: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+.secondary-container {
+    width: 35%;
+    background-color: #fff;
+    padding: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+h1,
+h2 {
+    background-color: #44546b;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 1rem;
+}
+
+h2::before {
+    content: '#   ';
+}
+
+.section {
+    margin: 1rem 0;
+    text-align: justify;
+}
+
+.contact-info,
+.personal-profile {
+    margin-bottom: 1rem;
+}
+
+.contact-info p,
+.personal-profile p {
+    margin: 0;
+}
+
+.work-history ul,
+.academic-history ul,
+.skills-abilities ul,
+.courses ul,
+.interests-hobbies ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.work-history li,
+.academic-history li,
+.skills-abilities li,
+.courses li,
+.interests-hobbies li {
+    margin-bottom: 0.5rem;
+    text-align: justify;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

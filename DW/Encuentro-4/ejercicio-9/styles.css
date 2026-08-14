@@ -1,0 +1,21 @@
+/* Efecto de hover para los enlaces */
+a:hover {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+/* Efecto de hover para los botones */
+button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Efecto de hover para las imágenes */
+img:hover {
+    transform: scale(1.1);
+}
+
+/* Efecto de hover para los divs */
+.caja:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}

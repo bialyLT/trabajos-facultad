@@ -1,0 +1,3226 @@
+Repository_Object_Role
+Repository_Object_Role_ID,Repository_Role_ID,Object_Type,Object_GUID,Object_ID,Save_Date
+
+Repository_Role_Privilege
+Repository_Role_Privilege_ID,Repository_Role_ID,Privilege_Name
+
+Repository_Role
+Repository_Role_ID,Role_Name
+
+Repository_User_Info
+Repository_User_Info_ID,User_Name,Machine_Name,User_ID,Machine_ID,Flags
+
+Project_Link
+Project_Link_ID,Parent_Project_ID,Child_Project_ID,Ultimate_Parent_Project_ID,RootNode
+
+Defaults
+DefaultId,Dictionary_Object_ID,DefaultNameId,DefaultTextId,NSTFlag,Global_User_ID,Row_Time_Stamp
+
+Rules
+RuleId,Dictionary_Object_ID,RuleNameId,RuleTextId,Global_User_ID,NSTFlag,Row_Time_Stamp
+
+UserDatatype
+UserDatatypeId,Dictionary_Object_ID,Length,Scale,Nullable,CheckConstraintId,DeclaredDefaultId,UserDatatype,DatatypeId,DefaultId,RuleId,Global_User_ID,Row_Time_Stamp
+
+Domain
+DomainId,Dictionary_Object_ID,Length,Scale,Nullable,IdentityColumn,IdentitySeed,IdentityIncrement,DeclaredDefaultId,CheckConstraintId,DomainNameId,ColumnNameId,DatatypeId,UserDatatype,DefaultId,RuleId,UserDatatypeId,Reference_Value_ID,Naming_Standards_Template_ID,AttributeName_ID,Description_ID,Notes_ID,NSTFlag,IsCategory,Global_User_ID,Row_Time_Stamp
+
+Version
+VersionId,Version_ID,Copyright,Global_User_ID,Row_Time_Stamp
+800,1,"Copyright (c) Embarcadero Technologies, Inc. 1995-2003",0,0
+
+Diagram
+DiagramId,Version_ID,VersionId,LastUpdate,CreateDate,ActiveModel,ActiveSubmodel,VSplitterPosition,X,Y,Width,Height,DiagramNameId,AuthorId,CompanyId,VersionNoId,CopyrightStringId,DefinitionId,UnificationOptionId,FileNameId,CopyrightYearStringId,DiagramName,CodePage,SignatureGUID,ReleaseName,Flags,Global_User_ID,Row_Time_Stamp
+1,1,800,04/20/2023 18:06:54G,04/13/2023 15:43:51G,1,1,180,0,0,0,0,36,13,14,15,14,0,16,36,0,modelo-banco.DM1,1252,NULL,NULL,0,1,0
+
+Model
+DiagramId,ModelId,Model_ID,ModelType,PlatformId,NamePrefix,SpaceHandling,CaseHandling,GenPrimaryKey,GenAlternateKey,GenInversionEntry,GenForeignKey,Notation,ModelNameId,RowOverhead,TableOverhead,IndexOverhead,BlobOverhead,BlobBlockSize,Global_User_ID,Row_Time_Stamp
+1,1,1,1,0,NULL,P,P,0,0,0,0,DASHED_IE,3,0,NULL,0,NULL,0,3,0
+
+ModelOption
+DiagramId,ModelId,OptionType,ModelOption_ID,Model_ID,OptionValue,Global_User_ID,Row_Time_Stamp
+1,1,Display,59,1,0,11,0
+1,1,RoleNmPref,61,1,"",13,0
+1,1,Edit LogNames,65,1,0,18,0
+1,1,Width,56,1,10,8,0
+1,1,Datatype,55,1,CH,7,0
+1,1,NameMax,52,1,65,4,0
+1,1,Scale,57,1,0,9,0
+1,1,Logical View Parser Platform,68,1,1,20,0
+1,1,NameSync,53,1,1,5,0
+1,1,NotNull,58,1,0,10,0
+1,1,BkgColor,62,1,16777215,14,0
+1,1,Attr/Column NameSync,54,1,2,6,0
+1,1,CaseShift,63,1,0,15,0
+1,1,ColmOrd,64,1,0,16,0
+1,1,PK Indexes Sequencing,67,1,1,17,0
+1,1,Zoom,60,1,0,12,0
+1,1,FK Definition Note Synchronization,66,1,1,21,0
+
+Submodel
+DiagramId,ModelId,SubmodelId,Submodel_ID,Model_ID,SubmodelName,DescendantUpdateFlags,DefinitionId,NoteId,Global_User_ID,Row_Time_Stamp
+1,1,1,1,1,Main Model,0,0,0,22,0
+
+SubmodelLink
+SubmodelLink_ID,Model_ID,Parent_ID,Child_ID,UltimateParent_ID,NodeLevel,IsBottomLevel,Global_User_ID
+
+DiagramDisplay
+DiagramId,ModelId,SubmodelId,DiagramDisplay_ID,Submodel_ID,PlatformId,Animate,ZoomFactor,HviewSize,VviewSize,HorizontalScrollPosition,VerticalScrollPosition,PageOrientation,PageSize,DisplayFormat,EntityDisplayInfo,ViewDisplayFormat,ViewDisplayInfo,Shadow,CompleteRoleName,ShowVerbs,ShowCardinality,MethodologyId,StraightRelLine,PageBoundary,ShowViewRelationship,ShowView,HideTrigger,Global_User_ID,Row_Time_Stamp,ShowSchemaObjEdge,ShowSchemaObj,SchemaObjDisplayFormat,ShowRelationshipName,ShowLogicalRelationshipName,ShowTriggerLabel,ShowShape,ShowShapeEdge,ShowShapeName,ShowShapeEdgeName,ShowShapeEdgeVerbs,TransformationDisplayFormat
+1,1,1,1,1,0,0,10356,0,0,134,257,1,1,8,3264,1,0,1,0,1,1,0,0,0,0,0,1,23,0,1,6,7,0,0,0,0,0,1,0,1,10
+
+GridDisplay
+DiagramId,ModelId,SubmodelId,GridDisplay_ID,Submodel_ID,Show,Snap,HorizontalSpacing,VerticalSpacing,HorizontalGridsPerLine,VericalGridsPerLine,Units,Global_User_ID,Row_Time_Stamp
+1,1,1,1,1,0,0,2500,2500,1,1,0,24,0
+
+Graph_Geometry
+Graph_Geometry_ID,Submodel_ID,Undirected,ProportionalLeftSpacing,ProportionalRightSpacing,ProportionalBottomSpacing,ProportionalTopSpacing,ConstantLeftSpacing,ConstantRightSpacing,ConstantBottomSpacing,ConstantTopSpacing,LayoutStyle,HasCircularLayout,HasHierarchicalLayout,HasOrthogonalLayout,HasSymmetricLayout,HasTreeLayout,Global_User_ID
+4,1,0,0,0,0,0,20,20,20,20,0,0,0,0,0,0,542
+
+Disconnected_Nodes_Layout
+Disconnected_Nodes_Layout_ID,Submodel_ID,Detect,ProportionalRowSpacing,ProportionalColumnSpacing,ConstantRowSpacing,ConstantColumnSpacing,LayoutStyle,PackingStyle,TilingStyle,TileByName,Stagger,StaggerBy,Global_User_ID
+4,1,1,70,70,20,20,1,0,0,1,0,12,543
+
+Components_Layout
+Components_Layout_ID,Submodel_ID,Detect,ProportionalRowSpacing,ProportionalColumnSpacing,ConstantRowSpacing,ConstantColumnSpacing,LayoutStyle,PackingStyle,TilingStyle,Stagger,StaggerBy,Global_User_ID
+4,1,1,70,70,20,20,0,0,1,0,12,544
+
+Circular_Layout
+Circular_Layout_ID,Submodel_ID,Degree,ClusterByGroupID,ClusterByIPAddress,ClusterByBiConnectivity,AutomateGroupIDs,MinNumberOfNodesInCluster,MaxNumberOfNodesInCluster,DisableMinNumberOfNodesInCluster,DisableMaxNumberOfNodesInCluster,ProportionalNodeSpacing,ConstantNodeSpacing,IncrementalWithinComponentLayout,IncrementalDisconnectedNodesLayout,IncrementalComponentsLayout,AccumulatedInternalGroupID,ProportionalRadialSpacing,ProportionalTangentialSpacing,ConstantRadialSpacing,ConstantTangentialSpacing,RadialAlignment,Global_User_ID
+4,1,5,1,1,1,0,4,20,0,0,500,0,0,0,0,0,600,600,0,0,0,545
+
+Hierarchical_Layout
+Hierarchical_Layout_ID,Submodel_ID,DiscardLevels,DisableMinSlopePerMil,MinSlopePerMil,KeepLevelPositionInIncrementalLayout,RespectFlowInIncrementalLayout,OrthogonalRouting,VariableLevelSpacing,HorizontalEdgeSpacing,VerticalEdgeSpacing,LevelOrientation,LevelAlignment,Quality,ConstantLevelSpacing,ProportionalLevelSpacing,ConstantNodeSpacing,ProportionalNodeSpacing,UsePorts,MergeEdgeChannels,CalculatedSize,PortSharingMaximization,ReduceCrossingsInIncrementalLayout,IncrementalWithinComponentLayout,IncrementalDisconnectedNodesLayout,IncrementalComponentsLayout,Global_User_ID
+4,1,1,0,200,0,0,1,1,12,12,3,0,1,50,0,20,100,1,0,1,1,0,0,0,0,546
+
+Orthogonal_Layout
+Orthogonal_Layout_ID,Submodel_ID,UpwardDrawing,NumberOfCompactions,HorizontalNodeSpacing,VerticalNodeSpacing,HorizontalEdgeSpacing,VerticalEdgeSpacing,UsePorts,SideOffsetPerMil,KeepNodeSizes,RespectNodePositionsInIncrementalLayout,IncrementalWithinComponentLayout,IncrementalDisconnectedNodesLayout,IncrementalComponentsLayout,Global_User_ID
+4,1,0,1,20,20,60,60,0,250,0,1,0,0,0,547
+
+Symmetric_Layout
+Symmetric_Layout_ID,Submodel_ID,NodeSpacing,RandomSeed,RouteEdges,DegreeSpacing,PreventNodeOverlaping,IncrementalWithinComponentLayout,IncrementalDisconnectedNodesLayout,IncrementalComponentsLayout,Global_User_ID
+4,1,75,1,0,1,0,0,0,0,548
+
+Tree_Layout
+Tree_Layout_ID,Submodel_ID,RouteNonTreeEdgesWithinLevels,RouteNonTreeEdgesBetweenLevels,ConstantSiblingSpacing,ProportionalSiblingSpacing,ConstantBranchSpacing,ProportionalBranchSpacing,ConstantLevelSpacing,ProportionalLevelSpacing,HorizontalEdgeSpacing,LevelAlignment,IncrementalWithinComponentLayout,IncrementalDisconnectedNodesLayout,IncrementalComponentsLayout,Global_User_ID
+4,1,1,0,40,0,0,0,40,0,12,0,0,0,0,549
+
+FontProperty
+PropertyId,FontProperty_ID,Description,Global_User_ID,Row_Time_Stamp
+0,0,"",0,0
+1750,5,Foreign Keys,0,0
+32801,56,Primary Key Index,0,0
+1751,6,Foreign Non-Keys,0,0
+4303,0,Relationship Name,0,0
+32803,57,Unique Indexes,0,0
+4305,0,Relationship Business Name,0,0
+35757,63,Transformation Name,0,0
+5359,1,Individual Attribute Font,0,0
+35759,69,Transformation Inputs,0,0
+5360,8,Individual View Field Font,0,0
+35761,70,Transformation Outputs,0,0
+32762,33,Indexes,0,0
+32764,37,Attachments,0,0
+1765,7,View Name,0,0
+1665,2,Entity Name,0,0
+35116,59,Data Security,0,0
+32766,35,Triggers,0,0
+1666,3,Primary Keys,0,0
+1667,4,Attributes,0,0
+1668,0,Verbs,0,0
+32768,38,Dimensional Type Label,0,0
+1669,0,Text Blocks,0,0
+1670,0,Page Number,0,0
+35771,75,Transformation Definition,0,0
+35772,76,Transformation Code,0,0
+5374,0,Schema Object,0,0
+1778,0,Title Block Font,0,0
+5432,0,Shape,0,0
+32833,58,Non-unique Indexes,0,0
+5435,50,Shape Text,0,0
+1787,9,View Fields,0,0
+
+FontDefault
+DiagramId,ModelId,SubmodelId,PropertyId,FontDefault_ID,FontProperty_ID,Submodel_ID,Face,Size,Bold,Italic,Underline,Strikeout,Escapement,Orientation,CharacterSet,OutputPrecision,ClipPrecision,Quality,Pitch,Family,Global_User_ID,Row_Time_Stamp
+1,1,1,1750,3,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,27,0
+1,1,1,32801,9,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,33,0
+1,1,1,1751,4,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,28,0
+1,1,1,4303,109,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,43,0
+1,1,1,32803,10,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,34,0
+1,1,1,4305,110,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,44,0
+1,1,1,35757,23,0,1,Arial,-12.000000,700,0,0,0,0.000000,0.000000,0,3,2,1,2,32,106,0
+1,1,1,35759,24,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,107,0
+1,1,1,35761,25,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,108,0
+1,1,1,32762,8,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,32,0
+1,1,1,32764,12,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,38,0
+1,1,1,1765,16,0,1,Arial,-12.000000,800,0,0,0,0.000000,0.000000,0,3,2,1,2,32,40,0
+1,1,1,1665,2,0,1,Arial,-12.000000,800,0,0,0,0.000000,0.000000,0,3,2,1,2,32,26,0
+1,1,1,35116,13,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,39,0
+1,1,1,32766,14,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,36,0
+1,1,1,1666,5,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,29,0
+1,1,1,1667,6,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,30,0
+1,1,1,1668,18,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,42,0
+1,1,1,32768,7,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,37,0
+1,1,1,1669,19,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,45,0
+1,1,1,1670,1,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,25,0
+1,1,1,35771,26,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,109,0
+1,1,1,35772,27,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,110,0
+1,1,1,5374,111,0,1,Arial,-12.000000,800,0,0,0,0.000000,0.000000,0,3,2,1,2,32,65,0
+1,1,1,1778,20,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,46,0
+1,1,1,5432,21,0,1,Arial,-12.000000,700,0,0,0,0.000000,0.000000,0,3,2,1,2,32,96,0
+1,1,1,32833,11,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,35,0
+1,1,1,5435,22,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,97,0
+1,1,1,1787,17,0,1,Arial,-12.000000,400,0,0,0,0.000000,0.000000,0,3,2,1,2,32,41,0
+
+ColorProperty
+PropertyId,ColorProperty_ID,Description,Global_User_ID,Row_Time_Stamp
+5372,30,Schema Object Background,0,0
+0,0,"",0,0
+5373,0,Schema Object Title,0,0
+5375,31,Schema Object Relationship,0,0
+35773,74,Transformation Code,0,0
+35774,73,Transformation Definition,0,0
+1775,0,Title Block Background,0,0
+1776,0,Title Block Border,0,0
+5449,46,Shape Foreground,0,0
+1777,0,Title Block Text Color,0,0
+5450,47,Shape Background,0,0
+1786,22,View Field Text,0,0
+35724,65,Data Stream,0,0
+32802,53,Primary Key Index,0,0
+35115,60,Data Security,0,0
+5335,12,Entity Foreground,0,0
+5336,13,Entity Background,0,0
+5337,11,Entity Title,0,0
+5338,17,Inherited Primary Keys,0,0
+5339,15,Non-Inherited Primary Keys,0,0
+5340,18,Inherited Non-Keys,0,0
+5341,16,Non-Inherited Non-Keys,0,0
+5342,24,Relationships,0,0
+5343,19,View Foreground,0,0
+5344,20,View Background,0,0
+5345,23,View Title,0,0
+1741,0,Page Foreground,0,0
+1742,0,Page Number,0,0
+5347,26,View Relationships,0,0
+1743,0,Off Page Foreground,0,0
+1744,0,Off Page Background,0,0
+1676,0,Diagram Background,0,0
+1748,0,Verb Text,0,0
+1749,0,Text Block Border,0,0
+1682,0,Shadow,0,0
+1683,0,Text Background,0,0
+32759,45,Dimensional Type Label,0,0
+1684,0,Text Foreground,0,0
+32763,40,Indexes,0,0
+32832,54,Unique Indexes,0,0
+5361,25,Supertypes,0,0
+32765,44,Attachments,0,0
+5362,10,Individual Attribute Color,0,0
+35758,68,Transformation Name,0,0
+32834,55,Non-unique Indexes,0,0
+5363,21,Individual View Field Color,0,0
+5431,0,Shape Title,0,0
+35760,71,Transformation Inputs,0,0
+35762,72,Transformation Outputs,0,0
+5434,52,Line,0,0
+35763,66,Transformation Background,0,0
+35764,67,Transformation Foreground,0,0
+5436,51,Shape Text,0,0
+5371,29,Schema Object Foreground,0,0
+
+ColorDefault
+DiagramId,ModelId,SubmodelId,PropertyId,ColorDefault_ID,ColorProperty_ID,Submodel_ID,Red,Green,Blue,Global_User_ID,Row_Time_Stamp
+1,1,1,1749,38,0,1,0,0,0,89,0
+1,1,1,5340,5,0,1,0,0,255,51,0
+1,1,1,5341,7,0,1,0,0,0,53,0
+1,1,1,5342,22,0,1,0,0,0,72,0
+1,1,1,5343,23,0,1,0,0,0,73,0
+1,1,1,35773,51,0,1,0,0,0,104,0
+1,1,1,5344,24,0,1,192,192,192,74,0
+1,1,1,35774,50,0,1,0,0,0,103,0
+1,1,1,5345,17,0,1,0,0,0,63,0
+1,1,1,5347,27,0,1,0,0,0,78,0
+1,1,1,32759,12,0,1,0,0,0,61,0
+1,1,1,35724,52,0,1,0,0,0,105,0
+1,1,1,32763,8,0,1,0,0,0,54,0
+1,1,1,32765,13,0,1,0,0,0,59,0
+1,1,1,32832,10,0,1,0,0,0,56,0
+1,1,1,1775,25,0,1,255,255,255,75,0
+1,1,1,32834,11,0,1,0,0,0,57,0
+1,1,1,1776,26,0,1,0,0,0,76,0
+1,1,1,5431,42,0,1,0,0,0,93,0
+1,1,1,1777,21,0,1,0,0,0,71,0
+1,1,1,5434,44,0,1,0,0,0,95,0
+1,1,1,5371,210,0,1,0,0,0,66,0
+1,1,1,5372,209,0,1,255,255,255,67,0
+1,1,1,5436,43,0,1,0,0,0,94,0
+1,1,1,5373,211,0,1,0,0,0,68,0
+1,1,1,5375,212,0,1,0,0,0,77,0
+1,1,1,1786,18,0,1,0,0,0,64,0
+1,1,1,35115,14,0,1,0,0,0,60,0
+1,1,1,5449,40,0,1,0,0,0,91,0
+1,1,1,5450,41,0,1,255,255,255,92,0
+1,1,1,35758,47,0,1,0,0,0,100,0
+1,1,1,1676,30,0,1,255,255,255,81,0
+1,1,1,35760,48,0,1,0,0,0,101,0
+1,1,1,1741,33,0,1,0,0,0,84,0
+1,1,1,35762,49,0,1,0,0,0,102,0
+1,1,1,1742,2,0,1,0,0,0,48,0
+1,1,1,35763,46,0,1,255,255,255,99,0
+1,1,1,32802,9,0,1,0,0,0,55,0
+1,1,1,1743,28,0,1,0,0,0,79,0
+1,1,1,35764,45,0,1,0,0,0,98,0
+1,1,1,5335,34,0,1,0,0,0,85,0
+1,1,1,1744,29,0,1,128,128,128,80,0
+1,1,1,1682,36,0,1,127,127,127,87,0
+1,1,1,5336,35,0,1,255,255,255,86,0
+1,1,1,1683,39,0,1,255,255,255,90,0
+1,1,1,5337,3,0,1,0,0,0,49,0
+1,1,1,1684,20,0,1,0,0,0,70,0
+1,1,1,5338,4,0,1,255,0,0,50,0
+1,1,1,1748,19,0,1,0,0,0,69,0
+1,1,1,5339,6,0,1,0,0,0,52,0
+
+Entity
+DiagramId,ModelId,EntityId,Entity_ID,Model_ID,EntityNameId,TableNameId,DefinitionId,NoteId,OwnerId,EntityTypeId,Flags,DataWhseSettings,NSTFlag,CompareFlags,PhysicalCompareFlags,Global_User_ID,Row_Time_Stamp
+1,1,1,1,1,52,52,0,0,0,0,0,0,0,0,0,116,0
+1,1,3,4,1,48,48,0,0,0,0,0,0,0,0,0,247,0
+1,1,4,5,1,47,47,0,0,0,0,0,0,0,0,0,251,0
+1,1,5,6,1,45,45,0,0,0,0,0,0,0,0,0,255,0
+1,1,6,8,1,51,51,0,0,0,0,0,0,0,0,0,384,0
+1,1,7,10,1,46,46,0,0,0,0,0,0,0,0,0,519,0
+1,1,8,11,1,50,50,0,0,0,0,0,0,0,0,0,525,0
+1,1,9,12,1,49,49,0,0,0,0,0,0,0,0,0,533,0
+1,1,10,13,1,56,56,0,0,0,0,0,0,0,0,0,558,0
+1,1,11,14,1,64,64,0,0,0,0,0,0,0,0,0,632,0
+
+TableStorage
+DiagramId,ModelId,EntityId,TableStorage_ID,Entity_ID,Location,FillfactorPercent,MaximumRowsPerPage,PercentFree,PercentUsed,MinimumExtents,MaximumExtents,InitialExtentSize,NextExtentSize,ExtentGrowthFactor,MinimumTransactions,MaximumTransactions,LockModeSetting,RowCount,DataGrowth,GrowthRate,GrowthType,GrowthPeriod,MaximumSize,Global_User_ID,Row_Time_Stamp
+1,1,1,1,1,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,117,0
+1,1,3,7,4,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,550,0
+1,1,4,8,5,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,551,0
+1,1,5,9,6,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,552,0
+1,1,6,10,8,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,553,0
+1,1,7,11,10,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,554,0
+1,1,8,12,11,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,555,0
+1,1,9,6,12,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,534,0
+1,1,10,13,13,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,559,0
+1,1,11,14,14,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",0,0,0,"","",0,633,0
+
+Attribute
+DiagramId,ModelId,EntityId,AttributeId,Attribute_ID,Entity_ID,UserDatatypeId,RuleId,DomainId,DefaultId,AttributeNameId,ColumnNameId,DefinitionId,NoteId,RoleNameId,LogicalRoleNameId,DatatypeId,Nullable,Length,Scale,IdentityColumn,IdentitySeed,IdentityIncrement,SequenceNo,CheckConstraintId,DefaultTextId,ColumnNameSet,RoleNameSet,LogicalRoleNameSet,GlobalId,UserDatatype,OverrideDataBits,DefaultNameId,AverageWidth,PercentNull,Flags,UnifiedToId,NSTFlag,CompareFlags,PhysicalCompareFlags,Global_User_ID,Row_Time_Stamp
+1,1,10,1,4,13,0,0,0,0,57,57,0,0,0,0,90,0,8,0,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,563,0
+1,1,10,2,5,13,0,0,0,0,58,58,0,0,0,0,34,0,20,-1,N,1,1,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,565,0
+1,1,7,1,21,10,0,0,0,0,83,83,0,0,0,0,34,0,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,607,0
+1,1,10,3,6,13,0,0,0,0,59,59,0,0,0,0,34,0,20,-1,N,1,1,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,566,0
+1,1,4,1,11,5,0,0,0,0,57,57,0,0,57,57,90,0,8,0,N,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,583,0
+1,1,10,4,9,13,0,0,0,0,54,54,0,0,0,0,34,0,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,575,0
+1,1,7,3,40,10,0,0,0,0,80,80,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,661,0
+1,1,4,2,17,5,0,0,0,0,63,63,0,0,63,63,34,0,20,-1,N,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,601,0
+1,1,1,1,7,1,0,0,0,0,57,57,0,0,57,57,90,0,8,0,N,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,569,0
+1,1,4,3,19,5,0,0,0,0,68,68,0,0,0,0,65,1,-2,-1,N,1,1,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,605,0
+1,1,1,2,15,1,0,0,0,0,63,63,0,0,63,63,34,0,20,-1,N,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,595,0
+1,1,4,6,24,5,0,0,0,0,69,69,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,613,0
+1,1,4,8,41,5,0,0,0,0,80,80,0,0,80,80,61,0,-2,-1,N,0,0,5,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,665,0
+1,1,9,2,30,12,0,0,0,0,84,84,0,0,0,0,34,0,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,627,0
+1,1,6,1,8,8,0,0,0,0,57,57,0,0,57,57,90,0,8,0,N,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,572,0
+1,1,9,3,42,12,0,0,0,0,82,82,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,667,0
+1,1,6,2,13,8,0,0,0,0,91,91,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,589,0
+1,1,3,1,10,4,0,0,0,0,57,57,0,0,57,57,90,0,8,0,N,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,580,0
+1,1,6,3,14,8,0,0,0,0,62,62,0,0,0,0,65,0,-2,-1,N,1,1,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,593,0
+1,1,6,5,104,8,0,0,0,0,92,92,0,0,0,0,34,0,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1139,0
+1,1,11,1,32,14,0,0,0,0,77,77,0,0,0,0,34,0,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,637,0
+1,1,8,1,12,11,0,0,0,0,57,57,0,0,57,57,90,0,8,0,N,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,586,0
+1,1,8,2,25,11,0,0,0,0,70,70,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,619,0
+1,1,5,1,2,6,0,0,0,0,63,63,0,0,0,0,34,0,20,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,556,0
+1,1,11,4,38,14,0,0,0,0,78,78,0,0,0,0,61,0,-2,-1,N,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,655,0
+1,1,5,2,3,6,0,0,0,0,85,85,0,0,0,0,34,1,20,-1,N,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,557,0
+1,1,8,4,27,11,0,0,0,0,71,71,0,0,0,0,65,0,-2,-1,N,1,1,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,624,0
+1,1,8,5,28,11,0,0,0,0,73,73,0,0,0,0,72,0,-2,-1,N,1,1,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,625,0
+1,1,5,5,39,6,0,0,0,0,78,78,0,0,78,78,61,0,-2,-1,N,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,659,0
+1,1,8,7,43,11,0,0,0,0,82,82,0,0,82,82,61,0,-2,-1,N,0,0,5,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,671,0
+
+PrimaryKey
+DiagramId,ModelId,EntityId,AttributeId,PrimaryKey_ID,Attribute_ID,SequenceNo,Global_User_ID,Row_Time_Stamp
+1,1,10,1,9,4,1,0,0
+1,1,7,3,6,40,1,0,0
+1,1,1,1,1,7,1,0,0
+1,1,4,6,3,24,1,0,0
+1,1,9,3,8,42,1,0,0
+1,1,6,2,5,13,1,0,0
+1,1,3,1,2,10,1,0,0
+1,1,8,2,7,25,1,0,0
+1,1,5,1,4,2,1,0,0
+1,1,11,4,10,38,1,0,0
+
+Indexes
+DiagramId,ModelId,EntityId,IndexId,Indexes_ID,Entity_ID,IsUniqueId,IndexTypeId,KeyType,HashSize,HashSizeTypeId,IgnoreDupKeyId,DupRowId,NoSortId,SortOrderingId,IndexNameId,Flags,NSTFlag,CompareFlags,Global_User_ID,Row_Time_Stamp
+1,1,10,1,13,13,7,0,P,0,0,0,0,0,0,86,0,0,0,560,0
+1,1,7,1,10,10,7,0,P,0,0,0,0,0,0,42,0,0,0,521,0
+1,1,4,1,5,5,7,0,P,0,0,0,0,0,0,39,0,0,0,253,0
+1,1,1,1,1,1,7,0,P,0,0,0,0,0,0,37,0,0,0,118,0
+1,1,9,1,12,12,7,0,P,0,0,0,0,0,0,44,0,0,0,535,0
+1,1,6,1,8,8,7,0,P,0,0,0,0,0,0,41,0,0,0,386,0
+1,1,3,1,4,4,7,0,P,0,0,0,0,0,0,38,0,0,0,249,0
+1,1,11,1,14,14,7,0,P,0,0,0,0,0,0,79,0,0,0,634,0
+1,1,8,1,11,11,7,0,P,0,0,0,0,0,0,43,0,0,0,527,0
+1,1,5,1,6,6,7,0,P,0,0,0,0,0,0,40,0,0,0,257,0
+
+IndexStorage
+DiagramId,ModelId,EntityId,IndexId,IndexStorage_ID,Indexes_ID,Location,FillfactorPercent,MaximumRowsPerPage,PercentFree,PercentUsed,MinimumExtents,MaximumExtents,InitialExtentSize,NextExtentSize,ExtentGrowthFactor,MinimumTransactions,MaximumTransactions,LockModeSetting,Global_User_ID,Row_Time_Stamp
+1,1,10,1,13,13,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",561,0
+1,1,7,1,10,10,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",522,0
+1,1,4,1,5,5,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",254,0
+1,1,1,1,1,1,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",119,0
+1,1,9,1,12,12,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",536,0
+1,1,6,1,8,8,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",387,0
+1,1,3,1,4,4,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",250,0
+1,1,11,1,14,14,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",635,0
+1,1,8,1,11,11,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",528,0
+1,1,5,1,6,6,"",-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,"",258,0
+
+IndexColumn
+DiagramId,ModelId,EntityId,IndexId,AttributeId,IndexColumn_ID,Attribute_ID,Indexes_ID,SequenceNo,SortOrdering,Global_User_ID,Row_Time_Stamp
+1,1,4,1,6,21,24,5,1,A,618,0
+1,1,8,1,2,24,25,11,1,A,622,0
+1,1,3,1,1,5,10,4,1,A,582,0
+1,1,7,1,3,36,40,10,1,A,664,0
+1,1,11,1,4,33,38,14,1,A,658,0
+1,1,6,1,2,10,13,8,1,A,592,0
+1,1,1,1,1,3,7,1,1,A,571,0
+1,1,10,1,1,2,4,13,1,A,564,0
+1,1,5,1,1,11,2,6,1,A,594,0
+1,1,9,1,3,39,42,12,1,A,670,0
+
+CheckConstraints
+DiagramId,ModelId,EntityId,CheckId,CheckConstraints_ID,Entity_ID,Attribute_ID,AttributeId,ConstraintNameId,CheckTextId,NSTFlag,Global_User_ID,Row_Time_Stamp
+
+ForeignKey
+DiagramId,ModelId,RelationshipId,ForeignKey_ID,New_Child_Entity_ID,New_Parent_Entity_ID,ParentEntityId,ChildEntityId,Parent_Index_ID,RelationshipTypeId,ParentConstraintTypeId,ParentCardinalityId,ParentCardinalityNo,ChildCardinalityId,ChildCardinalityNo,ParentOptionalityId,ChildOptionalityId,ParentInsertId,ParentUpdateId,ParentDeleteId,ChildInsertId,ChildUpdateId,ChildDeleteId,DefinitionId,InversePhraseId,VerbPhraseId,NoteId,RelationshipNameId,Flags,LogicalRelationshipNameId,NSTFlag,CompareFlags,Global_User_ID,Row_Time_Stamp
+1,1,2,2,1,6,5,1,0,23,0,24,0,75,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,261,0
+1,1,3,3,8,1,1,6,0,23,0,24,0,75,1,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,388,0
+1,1,4,4,5,4,3,4,0,23,0,24,0,75,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,390,0
+1,1,7,7,5,6,5,4,0,23,0,24,0,0,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,396,0
+1,1,8,8,5,10,7,4,0,23,0,24,0,75,1,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,523,0
+1,1,10,10,11,4,3,8,0,23,0,24,0,0,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,531,0
+1,1,11,11,11,12,9,8,0,23,0,24,0,75,1,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,540,0
+1,1,12,12,1,13,10,1,0,25,0,24,0,24,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,567,0
+1,1,14,14,4,13,10,3,0,25,0,24,0,0,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,578,0
+1,1,16,16,6,14,11,5,0,23,0,24,0,0,0,0,0,23,23,23,23,23,0,0,0,0,0,0,0,0,0,0,646,0
+
+ForeignKeyColumn
+ForeignKeyColumn_Id,DiagramId,ModelId,RelationshipId,ForeignKey_ID,SequenceNo,ParentEntityId,ParentAttributeId,ChildEntityId,ChildAttributeId,OriginalParentId,OriginalAttributeId,Global_User_ID,Row_Time_Stamp
+17,1,1,11,11,5,9,3,8,7,9,3,672,0
+5,1,1,10,10,2,3,1,8,1,10,1,587,0
+1,1,1,12,12,1,10,1,1,1,10,1,570,0
+16,1,1,8,8,5,7,3,4,8,7,3,666,0
+4,1,1,4,4,3,3,1,4,1,10,1,584,0
+8,1,1,7,7,2,5,1,4,2,5,1,602,0
+15,1,1,16,16,3,11,4,5,5,11,4,660,0
+6,1,1,2,2,2,5,1,1,2,5,1,596,0
+3,1,1,14,14,1,10,1,3,1,10,1,581,0
+2,1,1,3,3,3,1,1,6,1,10,1,573,0
+
+Supertype
+DiagramId,ModelId,SupertypeId,Supertype_ID,Entity_ID,EntityId,Type,Discriminator,CompareFlags,Global_User_ID,Row_Time_Stamp
+
+Subtype
+DiagramId,ModelId,SupertypeId,SubtypeId,Subtype_ID,Supertype_ID,ForeignKey_ID,EntityId,RelationshipId,Global_User_ID,Row_Time_Stamp
+
+DbView
+DbView_ID,Model_ID,Inter_Model_View_ID,NameId,Is_User_Defined,DefinitionId,NotesId,OwnerId,NSTFlag,CompareFlags,Global_User_ID,Row_Time_Stamp
+
+View_Field
+View_Field_ID,DbView_ID,Alias,Inter_Model_View_Field_ID,Column_Expression,SequenceNo,Global_User_ID,Row_Time_Stamp
+
+View_Component
+View_Component_ID,DbView_ID,Component_Type,bIsCurrent,SQL,Global_User_ID,Row_Time_Stamp
+
+View_Table
+View_Table_ID,DbView_ID,Entity_ID,Parent_View_ID,Alias,Inter_Model_View_Table_ID,Type,SequenceNo,Global_User_ID,Row_Time_Stamp
+
+Field_Column
+Field_Column_ID,View_Column_ID,View_Field_ID,Global_User_ID,Row_Time_Stamp
+
+View_Column
+View_Column_ID,View_Table_ID,Attribute_ID,Parent_View_Field_ID,Inter_Model_View_Column_ID,Global_User_ID,Row_Time_Stamp
+
+Column_Usage
+Column_Usage_ID,View_Column_ID,Usage_Type,SequenceNo,Global_User_ID,Row_Time_Stamp
+
+EntityDisplay
+DiagramId,ModelId,SubmodelId,EntityId,EntityDisplay_ID,Submodel_ID,Entity_ID,HorizontalPosition,VerticalPosition,cxEntity,cyEntity,cxEntityNode,cyEntityNode,xEntityNode,yEntityNode,DisplayBkgColor,BackgroundColor,Global_User_ID,Row_Time_Stamp
+1,1,1,1,1,1,1,606,73,-1,-1,0,0,0,0,0,0,120,0
+1,1,1,3,4,1,4,752,5,-1,-1,99,82,-3,2,0,0,248,0
+1,1,1,4,5,1,5,601,-110,-1,-1,99,82,-3,2,0,0,252,0
+1,1,1,5,6,1,6,417,-53,-1,-1,99,82,-3,2,0,0,256,0
+1,1,1,6,8,1,8,397,92,-1,-1,83,82,-3,2,0,0,385,0
+1,1,1,7,10,1,10,419,-165,-1,-1,83,82,-3,2,0,0,520,0
+1,1,1,8,11,1,11,912,2,-1,-1,83,82,-3,2,0,0,526,0
+1,1,1,9,12,1,12,794,-159,-1,-1,0,0,0,0,0,0,537,0
+1,1,1,10,13,1,13,708,231,-1,-1,0,0,0,0,0,0,562,0
+1,1,1,11,14,1,14,223,-18,-1,-1,0,0,0,0,0,0,636,0
+
+AttributeDisplayOverride
+AttributeDisplayOverride_ID,Attribute_ID,Submodel_ID,Flags,Global_User_ID
+
+View_Display
+View_Display_ID,Submodel_ID,DbView_ID,DisplayBkgColor,View_Background_Color,Default_Horz_Position,Default_Vert_Position,cxView,cyView,cxViewNode,cyViewNode,xViewNode,yViewNode,Global_User_ID,Row_Time_Stamp
+
+Submodel_SchemaObj_Link
+Submodel_SchemaObj_Link_ID,Submodel_ID,MetaTable_ID,Table_Row_ID,cxNode,cyNode,xNode,yNode,cxNodeBackup,cyNodeBackup,xNodeBackup,yNodeBackup,Flags,Global_User_ID
+
+RelationshipDisplay
+DiagramId,ModelId,SubmodelId,RelationshipId,RelationshipDisplay_ID,ForeignKey_ID,Submodel_ID,ElbowPosition,DisplayVerbs,DisplayCardinality,PhysicalEntityId,VerbOffsetX,VerbOffsetY,InverseVerbOffsetX,InverseVerbOffsetY,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,cxName,cyName,cxLogicalName,cyLogicalName,cxVerbPhrase,cyVerbPhrase,cxInverseVerbPhrase,cyInverseVerbPhrase,NameOffsetX,NameOffsetY,LogicalNameOffsetX,LogicalNameOffsetY,NameOrientation,LogicalNameOrientation,VerbPhraseOrientation,InverseVerbPhraseOrientation,Global_User_ID,Row_Time_Stamp
+1,1,1,2,2,2,1,5000,N,N,0,0,0,0,0,3,0,66,9,0,0,0,-41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,262,0
+1,1,1,3,3,3,1,5000,N,N,0,0,0,0,0,3,0,-59,0,0,0,53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,389,0
+1,1,1,4,4,4,1,5000,N,N,0,0,0,0,0,3,0,-23,-41,0,0,67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,391,0
+1,1,1,7,7,7,1,5000,N,N,0,0,0,0,0,3,0,60,-42,0,0,-67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,397,0
+1,1,1,8,8,8,1,5000,N,N,0,0,0,0,0,3,0,71,-1,0,0,-67,-27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,524,0
+1,1,1,10,10,10,1,5000,N,N,0,0,0,0,0,3,0,41,16,0,0,-80,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,532,0
+1,1,1,11,11,11,1,5000,N,N,0,0,0,0,0,3,0,0,42,0,0,-80,-34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,541,0
+1,1,1,12,12,12,1,5000,N,N,0,0,0,0,0,3,0,-12,-51,0,0,4,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,568,0
+1,1,1,14,14,14,1,5000,N,N,0,0,0,0,0,3,0,15,-51,0,0,0,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,579,0
+1,1,1,16,16,16,1,5000,N,N,0,0,0,0,0,3,0,69,0,0,0,-66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,647,0
+
+Docking_Position
+Docking_Position_ID,View_Relationship_Display_ID,Child_View_Display_ID,Parent_View_Display_ID,RelationshipDisplay_ID,Parent_Entity_Display,Child_Entity_Display,Parent_Supertype_Display,Child_Supertype_Display,Supertype_Display_ID,Docking_Type,Global_User_ID,Row_Time_Stamp
+
+Dock_Pos_Disp_Level
+Dock_Pos_Disp_Level_ID,Docking_Position_ID,Display_Level,Parent_Side,Child_Side,Parent_Relative_Position,Child_Relative_Position,Global_User_ID,Row_Time_Stamp
+
+Path_Node
+Path_Node_ID,RelationshipDisplay_ID,View_Relationship_Display_ID,SupertypeDisplay_ID,SchemaObj_Edge_ID,Shape_Edge_Display_ID,Lineage_Stream_Display_ID,X,Y,SequenceNo
+1,2,0,0,0,0,0,665,-71,1
+2,3,0,0,0,0,0,560,47,1
+3,3,0,0,0,0,0,560,57,2
+4,4,0,0,0,0,0,769,-154,1
+5,7,0,0,0,0,0,543,-154,1
+6,8,0,0,0,0,0,565,-192,1
+7,8,0,0,0,0,0,565,-181,2
+8,11,0,0,0,0,0,878,-76,1
+9,12,0,0,0,0,0,741,116,1
+10,12,0,0,0,0,0,669,116,2
+11,14,0,0,0,0,0,768,127,1
+12,14,0,0,0,0,0,792,127,2
+13,16,0,0,0,0,0,392,-44,1
+14,16,0,0,0,0,0,392,-80,2
+
+View_Relationship_Display
+View_Relationship_Display_ID,Entity_ID,Parent_View_ID,Submodel_ID,Child_View_ID,ElbowPosition,Inter_Model_View_Rel_Disp_ID,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,cxName,cyName,NameOffsetX,NameOffsetY,NameOrientation,Global_User_ID,Row_Time_Stamp
+
+SchemaObj_Edge
+SchemaObj_Edge_ID,Parent_Entity_Disp_ID,Parent_View_Disp_ID,Parent_SchemaObj_Link_ID,Child_SchemaObj_Link_ID,Submodel_ID,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,DockingType,Global_User_ID
+
+SupertypeDisplay
+DiagramId,ModelId,SubmodelId,SupertypeId,SupertypeDisplay_ID,Supertype_ID,Submodel_ID,EntityId,HorizontalPosition,VerticalPosition,ElbowPosition,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,xSupertypeSymbolNode,ySupertypeSymbolNode,cxSupertypeSymbolNode,cySupertypeSymbolNode,Global_User_ID,Row_Time_Stamp
+
+GraphicObject
+DiagramId,ModelId,SubmodelId,ObjectId,GraphicObject_ID,Submodel_ID,GraphicsType,LeftPosition,TopPosition,RightPosition,BottomPosition,RawData,xNodeBackup,yNodeBackup,cxNodeBackup,cyNodeBackup,Global_User_ID,Row_Time_Stamp
+
+Shape_Display
+Shape_Display_ID,Submodel_ID,Shape_ID,xNode,yNode,cxNode,cyNode,xNodeBackup,yNodeBackup,cxNodeBackup,cyNodeBackup,zOrder,IsContainer,HorizontalTextJustification,VerticalTextJustification,WrapText,FitShape,Global_User_ID
+
+Shape_Edge_Display
+Shape_Edge_Display_ID,Shape_Edge_ID,Submodel_ID,LineWidth,PenStyle,CurvatureStyle,SourceArrowHeadStyle,TargetArrowHeadStyle,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,DockingType,cxName,cyName,cxVerbPhrase,cyVerbPhrase,cxInverseVerbPhrase,cyInverseVerbPhrase,NameOffsetX,NameOffsetY,VerbOffsetX,VerbOffsetY,InverseVerbOffsetX,InverseVerbOffsetY,NameOrientation,VerbPhraseOrientation,InverseVerbPhraseOrientation,Global_User_ID
+
+Lineage_Component_Display
+Lineage_Component_Display_ID,Lineage_Component_ID,Submodel_ID,xNode,yNode,cxNode,cyNode,xNodeBackup,yNodeBackup,cxNodeBackup,cyNodeBackup,Global_User_ID
+
+Transformation_Display
+Transformation_Display_ID,Transformation_ID,Submodel_ID,xNode,yNode,cxNode,cyNode,xNodeBackup,yNodeBackup,cxNodeBackup,cyNodeBackup,Global_User_ID
+
+Lineage_Stream_Display
+Lineage_Stream_Display_ID,Lineage_Stream_ID,Submodel_ID,DesiredRoutingStyle,ParentConnectorFlags,ParentConnectorOffsetX,ParentConnectorOffsetY,ParentConnectorPerMils,ChildConnectorFlags,ChildConnectorOffsetX,ChildConnectorOffsetY,ChildConnectorPerMils,DockingType,cxName,cyName,NameOffsetX,NameOffsetY,NameOrientation,cxDescription,cyDescription,DescriptionOffsetX,DescriptionOffsetY,DescriptionOrientation,Global_User_ID
+
+SmallString
+String_Id,Data,Overflow,ConstantString,Row_Time_Stamp
+85,direccion_sucursal,0,0,0
+86,PK10,0,0,0
+1,Main,0,0,0
+2,Diagram specific data dictionary.,0,0,0
+88,M,0,0,0
+3,Logical,0,0,0
+4,Main Model,0,0,0
+90,NUM,0,0,0
+5,Data Movement Rules,0,0,0
+91,id_categoria,0,0,0
+92,tipo_categoria,0,0,0
+7,Y,0,0,0
+13,anashei,0,0,0
+14,insta,0,0,0
+15,1.0,0,0,0
+16,NameOnly,0,0,0
+23,N,0,0,0
+24,P,0,0,0
+25,I,0,0,0
+26,S,0,0,0
+29,Z,0,0,0
+34,CH,0,0,0
+35,modelo-banco_DD,0,0,0
+36,modelo-banco.DM1,0,0,0
+37,PK1,0,0,0
+38,PK3,0,0,0
+39,PK4,0,0,0
+40,PK5,0,0,0
+41,PK6,0,0,0
+42,PK7,0,0,0
+43,PK8,0,0,0
+44,PK9,0,0,0
+45,sucursal,0,0,0
+46,tipo_cuenta,0,0,0
+47,cuenta,0,0,0
+48,cliente,0,0,0
+49,tipo_movimiento,0,0,0
+50,movimiento,0,0,0
+51,categoria,0,0,0
+52,empleado,0,0,0
+54,direccion,0,0,0
+56,persona,0,0,0
+57,dni,0,0,0
+58,nombre,0,0,0
+59,apellido,0,0,0
+60,tipo,0,0,0
+61,INT,0,0,0
+62,sueldo,0,0,0
+63,id_sucursal,0,0,0
+64,ciudad_sucursal,0,0,0
+65,FLT,0,0,0
+66,saldo,0,0,0
+68,saldo_cuenta,0,0,0
+69,id_cuenta,0,0,0
+70,id_movimiento,0,0,0
+71,monto_movimiento,0,0,0
+72,D,0,0,0
+73,fecha_movimiento,0,0,0
+75,O,0,0,0
+77,nombre_ciudad,0,0,0
+78,id_ciudad,0,0,0
+79,PK11,0,0,0
+80,id_tipo_cuenta,0,0,0
+82,id_tipo_movimiento,0,0,0
+83,nombre_tipo_cuenta,0,0,0
+84,nombre_tipo_movimiento,0,0,0
+
+LargeString
+String_Id,Data,Row_Time_Stamp
+
+StringUsage
+StringUsage_Id,UniqueObject_Id,StringUsageType_Id,String_Id,Row_Time_Stamp
+1,2,99,35,0
+2,2,100,2,0
+3,3,37,3,0
+4,22,38,4,0
+5,111,112,5,0
+152,655,14,78,0
+6,111,113,5,0
+153,655,15,78,0
+7,116,1,52,0
+154,637,15,77,0
+8,116,2,52,0
+155,634,39,79,0
+156,659,15,78,0
+157,659,14,78,0
+158,659,11,78,0
+159,659,95,78,0
+160,661,14,80,0
+161,661,15,80,0
+15,1,51,36,0
+162,665,15,80,0
+16,1,52,13,0
+163,665,14,80,0
+17,1,53,14,0
+164,665,11,80,0
+18,1,54,15,0
+165,665,95,80,0
+19,1,55,14,0
+166,667,14,82,0
+20,1,57,16,0
+167,667,15,82,0
+21,247,1,48,0
+168,671,15,82,0
+22,247,2,48,0
+169,671,14,82,0
+23,251,1,47,0
+24,251,2,47,0
+25,255,1,45,0
+172,560,39,86,0
+26,255,2,45,0
+31,384,1,51,0
+32,384,2,51,0
+37,519,1,46,0
+38,519,2,46,0
+39,525,1,50,0
+40,525,2,50,0
+41,533,1,49,0
+42,533,2,49,0
+43,1,58,36,0
+44,118,39,37,0
+45,249,39,38,0
+46,253,39,39,0
+47,257,39,40,0
+48,386,39,41,0
+49,521,39,42,0
+50,527,39,43,0
+51,535,39,44,0
+52,556,14,63,0
+53,556,15,63,0
+54,557,14,85,0
+55,557,15,85,0
+56,558,1,56,0
+57,558,2,56,0
+58,563,14,57,0
+59,565,14,58,0
+60,565,15,58,0
+61,566,14,59,0
+62,566,15,59,0
+63,569,15,57,0
+64,569,14,57,0
+65,569,11,57,0
+66,569,95,57,0
+359,563,15,57,0
+67,572,15,57,0
+360,1139,14,92,0
+68,572,14,57,0
+361,1139,15,92,0
+71,575,14,54,0
+72,575,15,54,0
+73,580,15,57,0
+74,580,14,57,0
+75,580,11,57,0
+76,580,95,57,0
+77,583,15,57,0
+78,583,14,57,0
+79,583,11,57,0
+80,583,95,57,0
+81,586,15,57,0
+82,586,14,57,0
+83,586,11,57,0
+84,586,95,57,0
+85,589,14,91,0
+86,589,15,91,0
+87,593,14,62,0
+88,593,15,62,0
+89,595,15,63,0
+90,595,14,63,0
+91,595,11,63,0
+92,595,95,63,0
+97,601,15,63,0
+98,601,14,63,0
+103,605,14,68,0
+104,605,15,68,0
+107,607,14,83,0
+108,607,15,83,0
+115,613,14,69,0
+116,613,15,69,0
+117,619,14,70,0
+118,619,15,70,0
+121,624,14,71,0
+122,624,15,71,0
+123,625,14,73,0
+124,625,15,73,0
+127,627,14,84,0
+128,627,15,84,0
+133,632,1,64,0
+134,632,2,64,0
+135,637,14,77,0
+
+StringUsageType
+StringUsageType_Id,UsageName,Description,Global_User_ID,Row_Time_Stamp
+1,Entity Name,"",0,0
+2,Table Name,"",0,0
+3,Entity Definition,"",0,0
+4,Entity Note,"",0,0
+5,Entity Owner,"",0,0
+6,Display Label Singular,"",0,0
+7,Display Label Plural,"",0,0
+8,Row Value Expression,"",0,0
+9,Entity Type,"",0,0
+10,Unique Rolename,"",0,0
+11,Rolename,"",0,0
+12,Attribute Note,"",0,0
+13,Attribute Definition,"",0,0
+14,Attribute Name,"",0,0
+15,Column Name,"",0,0
+16,Full Rolename,"",0,0
+17,Unique Column Name,"",0,0
+18,Relationship Name,"",0,0
+19,Verb Phrase,"",0,0
+20,Inverse Phrase,"",0,0
+21,Relationship Definition,"",0,0
+22,Relationship Note,"",0,0
+23,Relationship Type,"",0,0
+24,Parent Constraint Type,"",0,0
+25,Parent Cardinality,"",0,0
+26,Child Cardinality,"",0,0
+27,Parent Optionality,"",0,0
+28,Child Optionality,"",0,0
+29,Parent Insert,"",0,0
+30,Parent Update,"",0,0
+31,Parent Delete,"",0,0
+32,Child Insert,"",0,0
+33,Child Update,"",0,0
+34,Child Delete,"",0,0
+35,Insert Child Form Type,"",0,0
+36,Update Child Form Type,"",0,0
+37,Model Name,"",0,0
+38,View Model Name,"",0,0
+39,Index Name,"",0,0
+40,Index Default Name,"",0,0
+41,Is Unique,"",0,0
+42,Index Type,"",0,0
+43,Key Type,"",0,0
+44,Hash Size Type,"",0,0
+45,Ignore Duplicate Key,"",0,0
+46,Duplicate Row,"",0,0
+47,No Sort,"",0,0
+48,Sort Ordering,"",0,0
+49,Domain Name,"",0,0
+50,Domain Column Name,"",0,0
+51,Diagram Name,"",0,0
+52,Author,"",0,0
+53,Company,"",0,0
+54,Version No,"",0,0
+55,Copyright,"",0,0
+56,Diagram Definition,"",0,0
+57,Unification Option,"",0,0
+58,File Name,"",0,0
+59,Check Constraint Name,"",0,0
+60,Check Constraint Text,"",0,0
+61,User Data Type,"",0,0
+62,Data Type Id,"",0,0
+63,Default,"",0,0
+64,Rule,"",0,0
+65,Default Name,"",0,0
+66,Rule Name,"",0,0
+67,Default Base Name,"",0,0
+68,Default Base Text,"",0,0
+69,Rule Base Name,"",0,0
+70,Rule Base Text,"",0,0
+71,Copyright Year,"",0,0
+72,View Definition,"",0,0
+73,View Name,"",0,0
+74,View Note,"",0,0
+75,View Owner,"",0,0
+76,DbTrigger Name,"",0,0
+77,DbTrigger Owner,"",0,0
+78,DbTrigger Description,"",0,0
+79,DbTrigger Value,"",0,0
+80,Proc Name,"",0,0
+81,Proc Owner,"",0,0
+82,Proc Description,"",0,0
+83,Proc Value,"",0,0
+84,DbPackage Name,"",0,0
+85,DbPackage Owner,"",0,0
+86,DbPackage Description,"",0,0
+87,DbPackage Header Value,"",0,0
+88,DbPackage Body Value,"",0,0
+89,Dictionary Trigger Name,"",0,0
+90,Dictionary Trigger Description,"",0,0
+91,Dictionary Trigger Value,"",0,0
+92,Dictionary Library Name,"",0,0
+93,Dictionary Library Description,"",0,0
+94,Dictionary Library Value,"",0,0
+95,Logical Rolename,"",0,0
+96,Reusable Procedure Name,"",0,0
+97,Reusable Procedure Description,"",0,0
+98,Reusable Procedure Value,"",0,0
+99,Data Dictionary Name,"",0,0
+100,Data Dictionary Description,"",0,0
+101,Storage Object Name,"",0,0
+102,Storage Object Owner,"",0,0
+103,Storage Object Description,"",0,0
+104,Storage Object Value,"",0,0
+105,Domain Description,"",0,0
+106,Reference Value Name,"",0,0
+107,Reference Value Description,"",0,0
+108,Reference Value Value,"",0,0
+109,Reference Value Value Description,"",0,0
+110,Reference Value Min Value,"",0,0
+111,Reference Value Max Value,"",0,0
+112,Attachment Type Name,"",0,0
+113,Attachment Type Description,"",0,0
+114,Attachment Name,"",0,0
+115,Attachment Description,"",0,0
+116,Attachment Value Default,"",0,0
+117,Bound Dictionary Object Value Override,"",0,0
+118,Domain Note,"",0,0
+119,Domain Attribute Name,"",0,0
+120,Dictionary Object Link Node Name,"",0,0
+121,Default Constraint Name,"",0,0
+122,Object Transform Name,"",0,0
+123,Object Transform Description,"",0,0
+124,Logical Relationship Name,"",0,0
+125,Shape Name,"",0,0
+126,Shape Value,"",0,0
+127,Shape Edge Name,"",0,0
+128,DatabaseRole Name,"",0,0
+129,DatabaseRole Description,"",0,0
+130,DatabaseUser Name,"",0,0
+131,DatabaseUser Description,"",0,0
+132,DatabaseUser External Name,"",0,0
+133,Naming Standards Template Name,"",0,0
+134,Naming Standards Template Description,"",0,0
+135,Naming Standards Template Data,"",0,0
+136,Shape Verb Phrase,"",0,0
+137,Shape Inverse Verb Phrase,"",0,0
+138,Attribute Attachment Override,"",0,0
+139,Domain Attachment Override,"",0,0
+140,Index Attachment Override,"",0,0
+141,Model Attachment Override,"",0,0
+142,Relationship Attachment Override,"",0,0
+143,Entity Attachment Override,"",0,0
+144,View Attachment Override,"",0,0
+145,User Data Type Attachment Override,"",0,0
+146,Rule Base Attachment Override,"",0,0
+147,Default Base Attachment Override,"",0,0
+148,Proc Attachment Override,"",0,0
+149,DbTrigger Attachment Override,"",0,0
+150,DbPackage Attachment Override,"",0,0
+151,Reference Value Attachment Override,"",0,0
+152,Shape Attachment Override,"",0,0
+153,SubModel Definition,"",0,0
+154,SubModel Note,"",0,0
+155,UDM Definition Override,"",0,0
+156,Data Lineage Transformation Name,"",0,0
+157,Data Lineage Transformation Definition,"",0,0
+158,Data Lineage Transformation Code,"",0,0
+159,Created By ID,"",0,0
+160,Last Updated By ID,"",0,0
+161,Create Timestamp ID,"",0,0
+162,Last Update Timestamp ID,"",0,0
+163,Lineage Stream Name,"",0,0
+164,Lineage Stream Description,"",0,0
+165,User Object Match Definition,"",0,0
+166,Attribute Security Override,"",0,0
+167,Model Security Override,"",0,0
+168,Entity Security Override,"",0,0
+169,View Security Override,"",0,0
+170,Data Lineage Transformation Attachment Override,"",0,0
+171,SubModel Attachment Override,"",0,0
+172,SubModel Security Override,"",0,0
+
+Object_Color_Override
+Object_Color_Override_ID,ColorProperty_ID,MetaTable_ID,Table_Row_ID,Red,Green,Blue,Global_User_ID
+
+Object_Font_Override
+Object_Font_Override_ID,FontProperty_ID,MetaTable_ID,Table_Row_ID,Face,Size,Bold,Italic,Underline,Strikeout,Escapement,Orientation,CharacterSet,OutputPrecision,ClipPrecision,Quality,Pitch,Family,Global_User_ID
+
+Layout_Algorithm
+Layout_Algorithm_ID,Name,Description,Global_User_ID,Row_Time_Stamp
+1,Force,Force-Directed Layout Algorithm,0,0
+2,Layered,Layered Layout Algorithm,0,0
+3,Circle,Circle Layout Algorithm,0,0
+4,Random,Random Layout Algorithm,0,0
+
+Data_Type
+Data_Type_ID,Name,Description,Row_Time_Stamp
+1,Integer,Integer Data Type,0
+2,Float,Floating-Point Data Type,0
+
+Layout_Property_Name
+Layout_Property_Name_ID,Name,Description,Row_Time_Stamp
+1,FORCE_ALGORITHM,Force-Directed Layout Parameter,0
+2,FORCE_FLAGS,Force-Directed Layout Parameter,0
+3,FORCE_START_V_MIN,Force-Directed Layout Parameter,0
+4,FORCE_START_V_MAX,Force-Directed Layout Parameter,0
+5,FORCE_START_V,Force-Directed Layout Parameter,0
+6,FORCE_START_H_MIN,Force-Directed Layout Parameter,0
+7,FORCE_START_H_MAX,Force-Directed Layout Parameter,0
+8,FORCE_START_H,Force-Directed Layout Parameter,0
+9,FORCE_GRAPH_H_SEP_MIN,Force-Directed Layout Parameter,0
+10,FORCE_GRAPH_H_SEP_MAX,Force-Directed Layout Parameter,0
+11,FORCE_GRAPH_H_SEP,Force-Directed Layout Parameter,0
+12,FORCE_NODE_DIST_MIN,Force-Directed Layout Parameter,0
+13,FORCE_NODE_DIST_MAX,Force-Directed Layout Parameter,0
+14,FORCE_NODE_DIST,Force-Directed Layout Parameter,0
+15,FORCE_ARG1,Force-Directed Layout Parameter,0
+16,FORCE_ARG2,Force-Directed Layout Parameter,0
+17,LAYERED_ALGORITHM,Layered Layout Parameter,0
+18,LAYERED_TECHNIQUE,Layered Layout Parameter,0
+19,LAYERED_FLAGS,Layered Layout Parameter,0
+20,LAYERED_START_V_MIN,Layered Layout Parameter,0
+21,LAYERED_START_V_MAX,Layered Layout Parameter,0
+22,LAYERED_START_V,Layered Layout Parameter,0
+23,LAYERED_STEP_V_MIN,Layered Layout Parameter,0
+24,LAYERED_STEP_V_MAX,Layered Layout Parameter,0
+25,LAYERED_STEP_V,Layered Layout Parameter,0
+26,LAYERED_START_H_MIN,Layered Layout Parameter,0
+27,LAYERED_START_H_MAX,Layered Layout Parameter,0
+28,LAYERED_START_H,Layered Layout Parameter,0
+29,LAYERED_STEP_H_MIN,Layered Layout Parameter,0
+30,LAYERED_STEP_H_MAX,Layered Layout Parameter,0
+31,LAYERED_STEP_H,Layered Layout Parameter,0
+32,LAYERED_GRAPH_H_SEP_MIN,Layered Layout Parameter,0
+33,LAYERED_GRAPH_H_SEP_MAX,Layered Layout Parameter,0
+34,LAYERED_GRAPH_H_SEP,Layered Layout Parameter,0
+35,LAYERED_ARG1_MIN,Layered Layout Parameter,0
+36,LAYERED_ARG1_MAX,Layered Layout Parameter,0
+37,LAYERED_ARG1,Layered Layout Parameter,0
+38,LAYERED_ARG2,Layered Layout Parameter,0
+39,CIRCLE_FLAGS,Circle Layout Parameter,0
+40,CIRCLE_DENSITY_MIN,Circle Layout Parameter,0
+41,CIRCLE_DENSITY_MAX,Circle Layout Parameter,0
+42,CIRCLE_DENSITY,Circle Layout Parameter,0
+43,CIRCLE_GRAPH_H_SEP_MIN,Circle Layout Parameter,0
+44,CIRCLE_GRAPH_H_SEP_MAX,Circle Layout Parameter,0
+45,CIRCLE_GRAPH_H_SEP,Circle Layout Parameter,0
+46,RANDOM_FLAGS,Random Layout Parameter,0
+47,RANDOM_MAX_H_MIN,Random Layout Parameter,0
+48,RANDOM_MAX_H_MAX,Random Layout Parameter,0
+49,RANDOM_MAX_H,Random Layout Parameter,0
+50,RANDOM_MAX_V_MIN,Random Layout Parameter,0
+51,RANDOM_MAX_V_MAX,Random Layout Parameter,0
+52,RANDOM_MAX_V,Random Layout Parameter,0
+53,RANDOM_GRAPH_H_SEP_MIN,Random Layout Parameter,0
+54,RANDOM_GRAPH_H_SEP_MAX,Random Layout Parameter,0
+55,RANDOM_GRAPH_H_SEP,Random Layout Parameter,0
+
+Submodel_Algorithm
+Submodel_Algorithm_ID,Layout_Algorithm_ID,Submodel_ID,Global_User_ID,Row_Time_Stamp
+
+Algorithm_Property
+Algorithm_Property_ID,Layout_Property_Name_ID,Data_Type_ID,Submodel_Algorithm_ID,Value,Global_User_ID,Row_Time_Stamp
+
+Identity_Value
+Identity_Value_ID,Table_Name,Column_Name,Next_Valid_Value,Global_User_ID,Row_Time_Stamp
+1,Algorithm_Property,Algorithm_Property_ID,1,0,0
+2,AppGenAttribute,AppGenAttribute_ID,1,0,0
+3,AppGenEntity,AppGenEntity_ID,1,0,0
+4,AppGenField,AppGenField_ID,1,0,0
+5,AppGenFormField,AppGenFormField_ID,1,0,0
+6,AppGenFormLink,AppGenFormLink_ID,1,0,0
+7,AppGenModel,AppGenModel_ID,1,0,0
+8,AppGenRelationship,AppGenRelationship_ID,1,0,0
+9,AppGenSearchColumn,AppGenSearchColumn_ID,1,0,0
+10,Attachment,Attachment_ID,1,0,0
+11,Attachment_Type,Attachment_Type_ID,2,0,0
+12,Attribute,Attribute_ID,105,0,0
+13,AttributeDisplayOverride,AttributeDisplayOverride_ID,1,0,0
+14,Bound_Dictionary_Object,Bound_Dictionary_Object_ID,1,0,0
+15,CheckConstraints,CheckConstraints_ID,1,0,0
+16,Circular_Layout,Circular_Layout_ID,5,0,0
+17,ColorDefault,ColorDefault_ID,321,0,0
+18,Column_Usage,Column_Usage_ID,1,0,0
+19,Components_Layout,Components_Layout_ID,5,0,0
+20,Configuration_Option,Configuration_Option_ID,1,0,0
+21,Data_Dictionary,Data_Dictionary_ID,2,0,0
+22,Data_Flow,Data_Flow_ID,1,0,0
+23,Data_Flow_Property,Data_Flow_Property_ID,1,0,0
+24,Data_Type,Data_Type_ID,1,0,0
+25,DbTrigger,DbTrigger_ID,1,0,0
+26,DbPackage,DbPackage_ID,1,0,0
+27,DbView,DbView_ID,1,0,0
+28,Delayed_Checkout,Delayed_Checkout_ID,1,0,0
+29,DF_Component,DF_Component_ID,1,0,0
+30,DF_Component_Type,DF_Component_Type_ID,1,0,0
+31,DF_IO_Record_Set,DF_IO_Record_Set_ID,1,0,0
+32,DF_IO_Property,DF_IO_Property_ID,1,0,0
+33,DF_IO_Property_Data,DF_IO_Property_Data_ID,1,0,0
+34,DF_Property,DF_Property_ID,1,0,0
+35,DF_Property_Data,DF_Property_Data_ID,1,0,0
+36,DiagramDisplay,DiagramDisplay_ID,7,0,0
+37,Dictionary_Library,Dictionary_Library_ID,1,0,0
+38,Dictionary_Object,Dictionary_Object_ID,6,0,0
+39,Dictionary_Object_Link,Dictionary_Object_Link_ID,1,0,0
+40,Dictionary_Object_Type,Dictionary_Object_Type_ID,14,0,0
+41,Dictionary_Trigger,Dictionary_Trigger_ID,1,0,0
+42,Disconnected_Nodes_Layout,Disconnected_Nodes_Layout_ID,5,0,0
+43,Dock_Pos_Disp_Level,Dock_Pos_Disp_Level_ID,1,0,0
+44,Docking_Position,Docking_Position_ID,1,0,0
+45,Entity,Entity_ID,35,0,0
+46,Entity_Size_and_Position,Entity_Size_and_Position_ID,1,0,0
+47,EntityDisplay,EntityDisplay_ID,35,0,0
+48,Field,Field_ID,1,0,0
+49,Field_Column,Field_Column_ID,1,0,0
+50,Field_Data_Type,Field_Data_Type_ID,1,0,0
+51,FontDefault,FontDefault_ID,166,0,0
+52,ForeignKey,ForeignKey_ID,37,0,0
+53,ForeignKeyColumn,ForeignKeyColumn_Id,38,0,0
+54,Graph_Geometry,Graph_Geometry_ID,5,0,0
+55,GraphicObject,GraphicObject_ID,1,0,0
+56,GridDisplay,GridDisplay_ID,7,0,0
+57,Group,Group_ID,1,0,0
+58,Group_Member,Group_Member_ID,1,0,0
+59,Group_Meta_Table,Group_Meta_Table_ID,1,0,0
+60,Group_Type,Group_Type_ID,1,0,0
+61,Hierarchical_Layout,Hierarchical_Layout_ID,5,0,0
+62,IndexColumn,IndexColumn_ID,60,0,0
+63,Indexes,Indexes_ID,35,0,0
+64,IndexStorage,IndexStorage_ID,35,0,0
+65,InterModelObjectLink,InterModelObjectLink_ID,1,0,0
+66,InterModelRelationship,InterModelRelationship_ID,1,0,0
+67,Layout_Algorithm,Layout_Algorithm_ID,1,0,0
+68,Layout_Property_Name,Layout_Property_Name_ID,1,0,0
+69,Lineage_Component,Lineage_Component_ID,1,0,0
+70,Lineage_Component_Display,Lineage_Component_Display_ID,1,0,0
+71,Lineage_Stream,Lineage_Stream_ID,1,0,0
+72,Lineage_Stream_Display,Lineage_Stream_Display_ID,1,0,0
+73,Lineage_Stream_Member,Lineage_Stream_Member_ID,1,0,0
+74,Log_File,Log_File_ID,1,0,0
+75,Machine,Machine_ID,1,0,0
+76,MetaClass,MetaClass_ID,4,0,0
+77,MetaClass_Member,MetaClass_Member_ID,3,0,0
+78,MetaTable,MetaTable_ID,63,0,0
+79,MetaTableConfiguration,MetaTableConfiguration_ID,1,0,0
+80,Model,Model_ID,7,0,0
+81,ModelOption,ModelOption_ID,69,0,0
+82,Naming_Standards_Template,Naming_Standards_Template_ID,1,0,0
+83,Object_Color_Override,Object_Color_Override_ID,1,0,0
+84,Object_Domain,Object_Domain_ID,3,0,0
+85,Object_Font_Override,Object_Font_Override_ID,1,0,0
+86,Object_Tracking,Object_Tracking_ID,1,0,0
+87,Object_Transform,Object_Transform_ID,1,0,0
+88,ObjectModification,ObjectModification_ID,1,0,0
+89,Orthogonal_Layout,Orthogonal_Layout_ID,5,0,0
+90,PasteInfo,PasteInfo_ID,1,0,0
+91,Path_Node,Path_Node_ID,15,0,0
+92,Pipeline,Pipeline_ID,1,0,0
+93,Pipeline_Member,Pipeline_Member_ID,1,0,0
+94,Pipeline_Member_Property,Pipeline_Member_Property_ID,1,0,0
+95,PrimaryKey,PrimaryKey_ID,11,0,0
+96,Proc,Proc_ID,1,0,0
+97,Project,Project_ID,1,0,0
+98,Project_Link,Project_Link_ID,1,0,0
+99,Project_Member,Project_Member_ID,1,0,0
+100,Project_Property,Project_Property_ID,1,0,0
+101,Property,Property_ID,267,0,0
+102,Property_Type,Property_Type_ID,12,0,0
+103,Property_Usage,Property_Usage_ID,5,0,0
+104,Property_Value,Property_Value_ID,303,0,0
+105,Property_Value_Usage,Property_Value_Usage_ID,5,0,0
+106,Record_Set_Type,Record_Set_Type_ID,1,0,0
+107,Rejected_Record_File,Rejected_Record_File_ID,1,0,0
+108,Referenced_Object,Referenced_Object_ID,1,0,0
+109,Reference_Value,Reference_Value_ID,1,0,0
+110,RelationshipDisplay,RelationshipDisplay_ID,37,0,0
+111,Repository_User_Info,Repository_User_Info_ID,1,0,0
+112,Reusable_Procedure,Reusable_Procedure_ID,1,0,0
+113,SchemaObj_Edge,SchemaObj_Edge_ID,1,0,0
+114,Shape,Shape_ID,1,0,0
+115,Shape_Display,Shape_Display_ID,1,0,0
+116,Shape_Edge,Shape_Edge_ID,1,0,0
+117,Shape_Edge_Display,Shape_Edge_Display_ID,1,0,0
+118,Storage_Object,Storage_Object_ID,1,0,0
+119,Submodel,Submodel_ID,7,0,0
+120,Submodel_SchemaObj_Link,Submodel_SchemaObj_Link_ID,1,0,0
+121,SubmodelLink,SubmodelLink_ID,1,0,0
+122,Submodel_Algorithm,Submodel_Algorithm_ID,1,0,0
+123,Subproject,Subproject_ID,1,0,0
+124,Subtype,Subtype_ID,1,0,0
+125,Supertype,Supertype_ID,1,0,0
+126,SupertypeDisplay,SupertypeDisplay_ID,1,0,0
+127,Symmetric_Layout,Symmetric_Layout_ID,5,0,0
+128,TableStorage,TableStorage_ID,35,0,0
+129,TaskChain,TaskChain_ID,1,0,0
+130,TaskChainComponent,TaskChainComponent_ID,1,0,0
+131,TaskChainComponentDisplay,TaskChainComponentDisplay_ID,1,0,0
+132,TaskChainDisplay,TaskChainDisplay_ID,1,0,0
+133,TaskFlow,TASkFlow_ID,1,0,0
+134,Templated_Proc,Templated_Proc_ID,1,0,0
+135,Transformation,Transformation_ID,1,0,0
+136,Transformation_Display,Transformation_Display_ID,1,0,0
+137,Transform_Member,Transform_Member_ID,1,0,0
+138,Tree_Layout,Tree_Layout_ID,5,0,0
+139,User_Object_Match,User_Object_Match_ID,1,0,0
+140,Valid_Attachment_Type,Valid_Attachment_Type_ID,5,0,0
+141,Valid_Group,Valid_Group_ID,1,0,0
+142,Valid_MetaClass,Valid_MetaClass_ID,13,0,0
+143,Valid_Property,Valid_Property_ID,316,0,0
+144,Valid_Property_Value,Valid_Property_Value_ID,377,0,0
+145,View_Column,View_Column_ID,1,0,0
+146,View_Component,View_Component_ID,1,0,0
+147,View_Display,View_Display_ID,1,0,0
+148,View_Field,View_Field_ID,1,0,0
+149,View_Relationship_Display,View_Relationship_Display_ID,1,0,0
+150,View_Table,View_Table_ID,1,0,0
+151,Database_Role,Database_Role_ID,1,0,0
+152,Database_User,Database_User_ID,1,0,0
+153,Object_Permission,Object_Permission_ID,1,0,0
+154,User_Role_Member,User_Role_Member_ID,1,0,0
+
+MetaTable
+MetaTable_ID,Owner,Name,Description,Global_User_ID,Row_Time_Stamp
+1,NULL,Entity,NULL,0,0
+2,NULL,Indexes,NULL,0,0
+3,NULL,Attribute,NULL,0,0
+4,NULL,View,NULL,0,0
+5,NULL,Procedure,NULL,0,0
+6,NULL,Trigger,NULL,0,0
+7,NULL,Package,NULL,0,0
+8,NULL,Dictionary Trigger,NULL,0,0
+9,NULL,Storage Object,NULL,0,0
+10,NULL,Model,NULL,0,0
+11,NULL,Foreign Key,NULL,0,0
+12,NULL,Diagram,NULL,0,0
+13,NULL,Submodel,NULL,0,0
+14,NULL,Supertype,NULL,0,0
+15,NULL,Templated Procedure,NULL,0,0
+16,NULL,Default,NULL,0,0
+17,NULL,Rule,NULL,0,0
+18,NULL,User Datatype,NULL,0,0
+19,NULL,Domain,NULL,0,0
+20,NULL,Reference Value,NULL,0,0
+21,NULL,Data Dictionary,NULL,0,0
+22,NULL,Entity Display,NULL,0,0
+23,NULL,View Display,NULL,0,0
+24,NULL,View Field,NULL,0,0
+25,NULL,Relationship Display,NULL,0,0
+26,NULL,View Relationship Display,NULL,0,0
+27,NULL,Supertype Display,NULL,0,0
+28,NULL,Graphic Object,NULL,0,0
+29,NULL,Sto Group,NULL,0,0
+30,NULL,Node Group,NULL,0,0
+31,NULL,Materialized View,NULL,0,0
+32,NULL,Table Space,NULL,0,0
+33,NULL,Buffer Pool,NULL,0,0
+34,NULL,Database,NULL,0,0
+35,NULL,Auxiliary Table,NULL,0,0
+36,NULL,Synonym,NULL,0,0
+37,NULL,Sequence,NULL,0,0
+38,NULL,Rollback Segment,NULL,0,0
+39,NULL,Function,NULL,0,0
+40,NULL,SchemaObj Display,NULL,0,0
+41,NULL,SchemaObj Edge,NULL,0,0
+42,NULL,Object Type,NULL,0,0
+43,NULL,Alias,NULL,0,0
+44,NULL,Summary Table,NULL,0,0
+45,NULL,Bound Dictionary Object,NULL,0,0
+46,NULL,Shape,NULL,0,0
+47,NULL,Shape Edge,NULL,0,0
+48,NULL,Shape Display,NULL,0,0
+49,NULL,Shape Edge Display,NULL,0,0
+50,NULL,View Table,NULL,0,0
+51,NULL,Referenced Object,NULL,0,0
+52,NULL,Database User,NULL,0,0
+53,NULL,Database Role,NULL,0,0
+54,NULL,Naming Standards Template,NULL,0,0
+55,NULL,User Object Match,NULL,0,0
+56,NULL,User Defined Mapping,NULL,0,0
+57,NULL,Transformers,NULL,0,0
+58,NULL,Transformation Display,NULL,0,0
+59,NULL,Object Tracking,NULL,0,0
+60,NULL,Lineage Stream Display,NULL,0,0
+61,NULL,Lineage Component Display,NULL,0,0
+62,NULL,Attribute Display Override,NULL,0,0
+
+MetaClass
+MetaClass_ID,MetaClass_Name,Description,Global_User_ID,Row_Time_Stamp
+1,Property,NULL,0,0
+2,Partition,NULL,0,0
+3,DBConnection,NULL,0,0
+
+Property
+Property_ID,Name,Description,IsSystemRequired,Global_User_ID,Row_Time_Stamp
+1,Index Scope,NULL,0,0,0
+2,Index Type,NULL,0,0,0
+3,Byte Order,NULL,0,0,0
+4,Logged,NULL,0,0,0
+5,Parallel,NULL,0,0,0
+6,Degree,NULL,0,0,0
+7,Instances,NULL,0,0,0
+8,Partition Column Name,NULL,0,0,0
+9,Column Literal,NULL,0,0,0
+10,TableSpace Name,NULL,0,0,0
+11,Percent Free,NULL,0,0,0
+12,Percent Used,NULL,0,0,0
+13,Initial Extent,NULL,0,0,0
+14,Next Extent,NULL,0,0,0
+15,Percent Increase,NULL,0,0,0
+16,Min Extents,NULL,0,0,0
+17,Max Extents,NULL,0,0,0
+18,Organization,NULL,0,0,0
+19,Pct Threshold,NULL,0,0,0
+20,Include Column Name,NULL,0,0,0
+21,Initial Trans,NULL,0,0,0
+22,Max Trans,NULL,0,0,0
+23,FreeLists,NULL,0,0,0
+24,FreeList Groups,NULL,0,0,0
+25,Buffer Pool,NULL,0,0,0
+26,Cache,NULL,0,0,0
+27,Connect String,NULL,0,0,0
+28,Linked Table,NULL,0,0,0
+29,Use Hashing,NULL,0,0,0
+30,Data Capture,NULL,0,0,0
+31,Index TableSpace,NULL,0,0,0
+32,LONG TableSpace,NULL,0,0,0
+33,View Encrypted,NULL,0,0,0
+34,View Check Option,NULL,0,0,0
+35,For Bit Data,NULL,0,0,0
+36,System Default,NULL,0,0,0
+37,Compacted,NULL,0,0,0
+38,Pre SQL,NULL,0,0,0
+39,Post SQL,NULL,0,0,0
+40,Disable Pre SQL,NULL,0,0,0
+41,Disable Post SQL,NULL,0,0,0
+42,Row GUID Column,NULL,0,0,0
+43,ERX Logical-Physical,NULL,0,0,0
+44,Group BufPool Cache,NULL,0,0,0
+45,Erase DataSet,NULL,0,0,0
+46,No Close DataSet,NULL,0,0,0
+47,Allow Concurrent Copy,NULL,0,0,0
+48,ERX Physical Definition,NULL,0,0,0
+49,Generate Column,NULL,0,0,0
+50,Identity Cache Size,NULL,0,0,0
+51,Index Storage Type,NULL,0,0,0
+52,Table Storage Type,NULL,0,0,0
+53,PCTFREE String,NULL,0,0,0
+54,Unbalanced Split,NULL,0,0,0
+55,Empty Index,NULL,0,0,0
+56,Fix Table,NULL,0,0,0
+57,Auditing,NULL,0,0,0
+58,Encoding Scheme,NULL,0,0,0
+59,Drop Restriction,NULL,0,0,0
+60,Unique Qualifier,NULL,0,0,0
+61,Index Defer,NULL,0,0,0
+62,Object ID,NULL,0,0,0
+63,Collate,NULL,0,0,0
+64,Column Label,NULL,0,0,0
+65,Column Text,NULL,0,0,0
+66,System Name,NULL,0,0,0
+67,Hide Attribute,NULL,0,0,0
+68,Show Object Owner,NULL,0,0,0
+69,HiRDB Table Storage,NULL,0,0,0
+70,HiRDB Lob Storage,NULL,0,0,0
+71,Oracle 9i char used,NULL,0,0,0
+72,Oracle 9i timezone,NULL,0,0,0
+73,Oracle 9i interval,NULL,0,0,0
+74,DDLWizard_Settings,NULL,0,0,0
+75,Pad Index,NULL,0,0,0
+76,Sort In TempDb,NULL,0,0,0
+77,MSSQL IsComputed string,NULL,0,0,0
+78,Sybase Locking Scheme,NULL,0,0,0
+79,Sybase Reserve Page Gap,NULL,0,0,0
+80,Sybase Replacement Strategy,NULL,0,0,0
+81,Sybase Prefetch Strategy,NULL,0,0,0
+82,Sybase Identity Gap,NULL,0,0,0
+83,Teradata Journal Before,NULL,0,0,0
+84,Teradata Journal After,NULL,0,0,0
+85,Teradata Journal Name,NULL,0,0,0
+86,Teradata Fallback Protection,NULL,0,0,0
+87,Oracle Index Column Function,NULL,0,0,0
+88,Oracle Partition Type,NULL,0,0,0
+89,Teradata Datablock Size,NULL,0,0,0
+90,Teradata Compression,NULL,0,0,0
+91,Teradata Format,NULL,0,0,0
+92,Teradata Title,NULL,0,0,0
+93,Oracle Object Type,NULL,0,0,0
+94,Teradata Duplicate Row Control,NULL,0,0,0
+95,Cycle,NULL,0,0,0
+96,Minvalue,NULL,0,0,0
+97,Maxvalue,NULL,0,0,0
+98,Index Owner,NULL,0,0,0
+99,Include,NULL,0,0,0
+100,Reverse Scans,NULL,0,0,0
+101,PK Constraint Name,NULL,0,0,0
+102,MySQL Table Type,NULL,0,0,0
+103,LOB Unit,NULL,0,0,0
+104,Subparition Column Name,NULL,0,0,0
+105,Default Hash Subpartition Count,NULL,0,0,0
+106,Default Hash Subpartition Tablespaces,NULL,0,0,0
+107,Subpartition Template,NULL,0,0,0
+108,Parition Hash Subpartition Count,NULL,0,0,0
+109,Parition Hash Subpartition Tablespaces,NULL,0,0,0
+110,Generate Physical Model Table Suffix,NULL,0,0,0
+111,Generate Physical Model View Prefix,NULL,0,0,0
+112,Generate Physical Model View Suffix,NULL,0,0,0
+113,Generate Physical Model Table Owner,NULL,0,0,0
+114,Generate Physical Model View Owner,NULL,0,0,0
+115,Generate Physical Model Index Owner,NULL,0,0,0
+116,Gennerate Physical Wizard Settings,NULL,0,0,0
+117,Report Wizard Settings,NULL,0,0,0
+118,Compare Merge Wizard Settings,NULL,0,0,0
+119,LOB Segment,NULL,0,0,0
+120,Unsigned,NULL,0,0,0
+121,Sort View Columns Alphabetically,NULL,0,0,0
+122,Oracle Temporary Table,NULL,0,0,0
+123,Oracle Temporary Table Type,NULL,0,0,0
+124,Teradata Index Partitioning Expression,NULL,0,0,0
+125,Model Property Tech Key Conversion,NULL,0,0,0
+126,DB Name,NULL,0,0,0
+127,DB User ID,NULL,0,0,0
+128,DB User Password,NULL,0,0,0
+129,DB Owner Name,NULL,0,0,0
+130,DB Server Name,NULL,0,0,0
+131,DB Connection String,NULL,0,0,0
+132,Table Connection Info ID,NULL,0,0,0
+133,Connection Info Count,NULL,0,0,0
+134,FFTable file name,NULL,0,0,0
+135,FFTable Encode Type,NULL,0,0,0
+136,FFTable File Format Type,NULL,0,0,0
+137,FFTable Is Single Delimited,NULL,0,0,0
+138,FFTable Escape charactor,NULL,0,0,0
+139,FFTable Column Delimiter,NULL,0,0,0
+140,FFTable Null Value,NULL,0,0,0
+141,FFTable Is Using Null Value,NULL,0,0,0
+142,FFTable Text Delimiter Type,NULL,0,0,0
+143,FFTable Row Delimiter Type,NULL,0,0,0
+144,FFTable Is First Row Column Name,NULL,0,0,0
+145,FFColumn ID,NULL,0,0,0
+146,FFColumn Is Nullable,NULL,0,0,0
+147,FFColumn Is Skip Import,NULL,0,0,0
+148,FFColumn Is Using Default Value,NULL,0,0,0
+149,FFColumn Is Using Null Replace,NULL,0,0,0
+150,FFColumn Null Value,NULL,0,0,0
+151,FFColumn Null Replace String,NULL,0,0,0
+152,FFTable Domain Name,NULL,0,0,0
+153,FFTable Machine Name,NULL,0,0,0
+154,FFTable Edited,NULL,0,0,0
+155,FFTable TruncateData,NULL,0,0,0
+156,Oracle service name,NULL,0,0,0
+157,DBMS Port Number,NULL,0,0,0
+158,FFColumn DateFormat,NULL,0,0,0
+159,JMSTable Source Name,NULL,0,0,0
+160,JMSTable Destination name,NULL,0,0,0
+161,JMSTable Destination Type,NULL,0,0,0
+162,JMSTable Selector,NULL,0,0,0
+163,JMSTable Timeout,NULL,0,0,0
+164,JMSTable Msg Ack Mode,NULL,0,0,0
+165,JMSTable Target Destination name,NULL,0,0,0
+166,JMSTable Target Destination Type,NULL,0,0,0
+167,JMSTable Target Priority,NULL,0,0,0
+168,JMSTable Target Expiretime,NULL,0,0,0
+169,JMSTable Target Persistence,NULL,0,0,0
+170,JMSTable Target Generate ID,NULL,0,0,0
+171,JMSTable Target Generate Timestamp,NULL,0,0,0
+172,JMSColumn Msg Field Name,NULL,0,0,0
+173,JMSColumn Msg Field Type,NULL,0,0,0
+174,Table Type,NULL,0,0,0
+175,JMSColumn Column Format,NULL,0,0,0
+176,JMSTable Msg Type,NULL,0,0,0
+177,JMSTable Target Msg Type,NULL,0,0,0
+178,JMSTable Target Source name,NULL,0,0,0
+179,JMSTable XMLFORMAT,NULL,0,0,0
+180,JMSTable XML WITHDTD,NULL,0,0,0
+181,Attach Local File,NULL,0,0,0
+182,XML Column Recursive,NULL,0,0,0
+183,SAP BAPI Name,NULL,0,0,0
+184,SAP User Name,NULL,0,0,0
+185,SAP Password,NULL,0,0,0
+186,SAP Server,NULL,0,0,0
+187,SAP Sysname,NULL,0,0,0
+188,SAP Client,NULL,0,0,0
+189,SAP Language,NULL,0,0,0
+190,SAP RecordBase,NULL,0,0,0
+191,SAP XML Schema,NULL,0,0,0
+192,SAP Request Schema,NULL,0,0,0
+193,SAP Response Schema,NULL,0,0,0
+194,SAP Conditions,NULL,0,0,0
+195,SAP Catalog Name List,NULL,0,0,0
+196,SAP Category Name List,NULL,0,0,0
+197,SAP Category Name,NULL,0,0,0
+198,XML Schema Type,NULL,0,0,0
+199,Datasource Alias,NULL,0,0,0
+200,FFTable Header Format,NULL,0,0,0
+201,Src Tgt Type,NULL,0,0,0
+202,Src Tgt Description,NULL,0,0,0
+203,Src Tgt Host,NULL,0,0,0
+204,Src Tgt Service,NULL,0,0,0
+205,Src Tgt Port,NULL,0,0,0
+206,Src Tgt File Path,NULL,0,0,0
+207,Src Tgt File Type,NULL,0,0,0
+208,Src Tgt File Encoding,NULL,0,0,0
+209,Src Tgt DS Frequency,NULL,0,0,0
+210,Src Tgt DS LastUpdated,NULL,0,0,0
+211,Src Tgt Enabled,NULL,0,0,0
+212,Ora Password Expire,NULL,0,0,0
+213,Ora Password Lock,NULL,0,0,0
+214,Ora User-Role Identify,NULL,0,0,0
+215,Ora User Def Tbs,NULL,0,0,0
+216,Ora User Temp Tbs,NULL,0,0,0
+217,Ora User Profile,NULL,0,0,0
+218,Ora User Quota Clause,NULL,0,0,0
+219,Column Source Direct Translation Logic,NULL,0,0,0
+220,Column Source Direct Translation Description,NULL,0,0,0
+221,Column Source Secondary Translation Logic,NULL,0,0,0
+222,Column Source Secondary Translation Description,NULL,0,0,0
+223,Column Target Direct Translation Logic,NULL,0,0,0
+224,Column Target Direct Translation Description,NULL,0,0,0
+225,Column Target Secondary Translation Logic,NULL,0,0,0
+226,Column Target Secondary Translation Description,NULL,0,0,0
+227,Submodel Synchronization Utility Settings,NULL,0,0,0
+228,Sybase Table Partition Number,NULL,0,0,0
+229,Oracle Hash Partition Count,NULL,0,0,0
+230,Oracle Hash Partition Tablespace,NULL,0,0,0
+231,SQL Server Text Image File Group,NULL,0,0,0
+232,Sybase Col Encryption Key,NULL,0,0,0
+233,Oracle Col Encryption Algorithm,NULL,0,0,0
+234,Oracle Col Encryption With SALT,NULL,0,0,0
+235,DB2 OS/390 Volatile Table,NULL,0,0,0
+236,Sybase Col Encrypted,NULL,0,0,0
+237,EntityEditor DDL Options,NULL,0,0,0
+238,DB2 OS/390 Table Partition Inclusive,NULL,0,0,0
+239,Model Validation Utility Settings,NULL,0,0,0
+240,SQL Server 2005 Collection Name,NULL,0,0,0
+241,AS400 Table System Name,NULL,0,0,0
+242,AS400 Table Label,NULL,0,0,0
+243,MSSQL Is Persisted,NULL,0,0,0
+244,XML Schema Generation Wizard Settings,NULL,0,0,0
+245,DT Mapping XML,NULL,0,0,0
+246,Naming Standards Utility Settings,NULL,0,0,0
+247,DT Mapping Name,NULL,0,0,0
+248,Teradata LOB Char Set,NULL,0,0,0
+249,DB2 UDB Partition Inclusive,NULL,0,0,0
+250,DB2 UDB Partition Column Literal,NULL,0,0,0
+251,DB2 UDB Partition Duration,NULL,0,0,0
+252,DB2 UDB Partition Duration Label,NULL,0,0,0
+253,DB2 UDB Partition Tablespace,NULL,0,0,0
+254,DB2 UDB Partition Lob Tablespace,NULL,0,0,0
+255,Column Nulls Order,NULL,0,0,0
+256,Oracle Table Compression,NULL,0,0,0
+257,Oracle Index Compression,NULL,0,0,0
+258,Oracle Index Compression Prefix_Length,NULL,0,0,0
+259,Partition Column Nulls Order,NULL,0,0,0
+260,SQL Server 2008 Col SPARSE,NULL,0,0,0
+261,Sybase IQ Index Type,NULL,0,0,0
+262,Sybase IQ Delimited By,NULL,0,0,0
+263,Sybase ID Limit,NULL,0,0,0
+264,Import New Source Settings,NULL,0,0,0
+265,CASESPECIFIC,NULL,0,0,0
+266,Oracle Table Row Movement,NULL,0,0,0
+
+Property_Type
+Property_Type_ID,Name,Description,IsSystemRequired,Global_User_ID,Row_Time_Stamp
+1,Table,NULL,0,0,0
+2,Index,NULL,0,0,0
+3,Partition,NULL,0,0,0
+4,Overflow Segment,NULL,0,0,0
+5,Database View,NULL,0,0,0
+6,Attribute,NULL,0,0,0
+7,Storage Object,NULL,0,0,0
+8,Model,NULL,0,0,0
+9,Foreign Key,NULL,0,0,0
+10,Database User,NULL,0,0,0
+11,Database Role,NULL,0,0,0
+
+Property_Value
+Property_Value_ID,Name,Description,Value,IsSystemRequired,Global_User_ID,Row_Time_Stamp
+1,Local,NULL,Local,0,0,0
+2,Global,NULL,Global,0,0,0
+3,Normal,NULL,Normal,0,0,0
+4,Bitmap,NULL,Bitmap,0,0,0
+5,Forward,NULL,Forward,0,0,0
+6,Reverse,NULL,Reverse,0,0,0
+7,Logged,NULL,Logged,0,0,0
+8,NotLogged,NULL,NotLogged,0,0,0
+9,NoParallel,NULL,NoParallel,0,0,0
+10,Parallel,NULL,Parallel,0,0,0
+11,Parallel Degree,NULL,Parallel Degree,0,0,0
+12,Parallel Instances,NULL,Parallel Instances,0,0,0
+13,Partition Column,NULL,Partition Column,0,0,0
+14,Column Literal,NULL,Column Literal,0,0,0
+15,Tablespace Name,NULL,Tablespace Name,0,0,0
+16,Pct Free,NULL,Pct Free,0,0,0
+17,Pct Used,NULL,Pct Used,0,0,0
+18,Init Extent,NULL,Init Extent,0,0,0
+19,Next Extent,NULL,Next Extent,0,0,0
+20,Pct Increase,NULL,Pct Increase,0,0,0
+21,Min Extents,NULL,Min Extents,0,0,0
+22,Max Extents,NULL,Max Extents,0,0,0
+23,Heap,NULL,Heap,0,0,0
+24,Cluster,NULL,Cluster,0,0,0
+25,Index-Organized,NULL,Index-Organized,0,0,0
+26,Pct Threshold,NULL,Pct Threshold,0,0,0
+27,Include Column,NULL,Include Column,0,0,0
+28,Initial Trans,NULL,Initial Trans,0,0,0
+29,Max Trans,NULL,Max Trans,0,0,0
+30,FreeLists,NULL,FreeLists,0,0,0
+31,FreeList Groups,NULL,FreeList Groups,0,0,0
+32,DEFAULT,NULL,DEFAULT,0,0,0
+33,KEEP,NULL,KEEP,0,0,0
+34,RECYCLE,NULL,RECYCLE,0,0,0
+35,CACHE,NULL,CACHE,0,0,0
+36,NOCACHE,NULL,NOCACHE,0,0,0
+37,Connect String,NULL,Connect String,0,0,0
+38,Linked Table,NULL,Linked Table,0,0,0
+39,USING HASHING,NULL,USING HASHING,0,0,0
+40,DATA CAPTURE CHANGES,NULL,DATA CAPTURE CHANGES,0,0,0
+41,DATA CAPTURE NONE,NULL,DATA CAPTURE NONE,0,0,0
+42,Index Tablespace,NULL,Index Tablespace,0,0,0
+43,LONG Tablespace,NULL,LONG Tablespace,0,0,0
+44,WITH ENCRYPTION,NULL,WITH ENCRYPTION,0,0,0
+45,WITH CHECK OPTION,NULL,WITH CHECK OPTION,0,0,0
+46,FOR BIT DATA,NULL,FOR BIT DATA,0,0,0
+47,WITH DEFAULT,NULL,WITH DEFAULT,0,0,0
+48,COMPACT,NULL,COMPACT,0,0,0
+49,PRE SQL,NULL,PRE SQL,0,0,0
+50,POST SQL,NULL,POST SQL,0,0,0
+51,DISABLE PRE SQL,NULL,DISABLE PRE SQL,0,0,0
+52,DISABLE POST SQL,NULL,DISABLE POST SQL,0,0,0
+53,ROWGUIDCOL,NULL,ROWGUIDCOL,0,0,0
+54,LOGICAL ONLY,NULL,LOGICAL ONLY,0,0,0
+55,PHYSICAL ONLY,NULL,PHYSICAL ONLY,0,0,0
+56,GBPCACHE ALL,NULL,GBPCACHE ALL,0,0,0
+57,GBPCACHE CHANGE,NULL,GBPCACHE CHANGE,0,0,0
+58,GBPCACHE NONE,NULL,GBPCACHE NONE,0,0,0
+59,ERASE YES,NULL,ERASE YES,0,0,0
+60,CLOSE NO,NULL,CLOSE NO,0,0,0
+61,COPY YES,NULL,COPY YES,0,0,0
+62,Physical Definition,NULL,Physical Definition,0,0,0
+63,GENERATED ALWAYS,NULL,GENERATED ALWAYS,0,0,0
+64,GENERATED BY DEFAULT,NULL,GENERATED BY DEFAULT,0,0,0
+65,IDENTITY CACHE,NULL,IDENTITY CACHE,0,0,0
+66,VCAT,NULL,VCAT,0,0,0
+67,STOGROUP,NULL,STOGROUP,0,0,0
+68,DATABASE,NULL,DATABASE,0,0,0
+69,PCTFREE String Value,NULL,PCTFREE String Value,0,0,0
+70,UNBALANCED SPLIT,NULL,UNBALANCED SPLIT,0,0,0
+71,EMPTY,NULL,EMPTY,0,0,0
+72,FIX,NULL,FIX,0,0,0
+73,Auditing Type,NULL,Auditing Type,0,0,0
+74,Encoding Type,NULL,Encoding Type,0,0,0
+75,WITH RESTRICT ON DROP,NULL,WITH RESTRICT ON DROP,0,0,0
+76,WHERE NOT NULL,NULL,WHERE NOT NULL,0,0,0
+77,Defer Value,NULL,Defer Value,0,0,0
+78,OBID,NULL,OBID,0,0,0
+79,Collate String,NULL,Collate String,0,0,0
+80,Column Label,NULL,Column Label,0,0,0
+81,Column Text,NULL,Column Text,0,0,0
+82,System Name,NULL,System Name,0,0,0
+83,Hidden,NULL,Hidden,0,0,0
+84,Show Object Owner,NULL,Show Object Owner,0,0,0
+85,NOFIX,NULL,NOFIX,0,0,0
+86,"",NULL,"",0,0,0
+87,IN,NULL,IN,0,0,0
+88,PARTITIONED BY,NULL,PARTITIONED BY,0,0,0
+89,CHAR,NULL,CHAR,0,0,0
+90,WITH TIME ZONE,NULL,WITH TIME ZONE,0,0,0
+91,WITH LOCAL TIME ZONE,NULL,WITH LOCAL TIME ZONE,0,0,0
+92,YEAR TO MONTH,NULL,YEAR TO MONTH,0,0,0
+93,DDL Wizard Settings,NULL,DDL Wizard Settings,0,0,0
+94,PAD_INDEX,NULL,PAD_INDEX,0,0,0
+95,SORT_IN_TEMPDB,NULL,SORT_IN_TEMPDB,0,0,0
+96,COMPUTED,NULL,COMPUTED,0,0,0
+97,ALLPAGES,NULL,ALLPAGES,0,0,0
+98,DATAPAGES,NULL,DATAPAGES,0,0,0
+99,DATAROWS,NULL,DATAROWS,0,0,0
+100,Page Gap,NULL,Page Gap,0,0,0
+101,LRU,NULL,LRU,0,0,0
+102,off,NULL,off,0,0,0
+103,Identity Gap,NULL,Identity Gap,0,0,0
+104,NO,NULL,NO,0,0,0
+105,-- --,NULL,-- --,0,0,0
+106,DUAL,NULL,DUAL,0,0,0
+107,LOCAL,NULL,LOCAL,0,0,0
+108,Teradata Journal Name,NULL,Teradata Journal Name,0,0,0
+109,Fallback Protection,NULL,Fallback Protection,0,0,0
+110,Function Value,NULL,Function Value,0,0,0
+111,Partition Type String,NULL,Partition Type String,0,0,0
+112,MINIMUM,NULL,MINIMUM,0,0,0
+113,MAXIMUM,NULL,MAXIMUM,0,0,0
+114,"NULL",NULL,"NULL",0,0,0
+115,Format,NULL,Format,0,0,0
+116,Title,NULL,Title,0,0,0
+117,Object Type,NULL,Object Type,0,0,0
+118,SET,NULL,SET,0,0,0
+119,MULTISET,NULL,MULTISET,0,0,0
+120,NOT LOCAL,NULL,NOT LOCAL,0,0,0
+121,Cycle,NULL,Cycle,0,0,0
+122,Minvalue,NULL,Minvalue,0,0,0
+123,Maxvalue,NULL,Maxvalue,0,0,0
+124,Owner,NULL,Owner,0,0,0
+125,Include,NULL,Include,0,0,0
+126,ALLOW REVERSE SCANS,NULL,ALLOW REVERSE SCANS,0,0,0
+127,PK Name Constraint,NULL,PK Name Constraint,0,0,0
+128,Table Type,NULL,Table Type,0,0,0
+129,K,NULL,K,0,0,0
+130,G,NULL,G,0,0,0
+131,M,NULL,M,0,0,0
+132,Subpartition Column Name,NULL,Subpartition Column Name,0,0,0
+133,Default Hash Subpartition Count,NULL,Default Hash Subpartition Count,0,0,0
+134,Default Hash Subpartition Tablespaces,NULL,Default Hash Subpartition Tablespaces,0,0,0
+135,Subpartition Template,NULL,Subpartition Template,0,0,0
+136,Parition Hash Subpartition Count,NULL,Parition Hash Subpartition Count,0,0,0
+137,Parition Hash Subpartition Count Tablespaces,NULL,Parition Hash Subpartition Count Tablespaces,0,0,0
+138,Table Suffix,NULL,Table Suffix,0,0,0
+139,View Prefix,NULL,View Prefix,0,0,0
+140,View Suffix,NULL,View Suffix,0,0,0
+141,Table Owner,NULL,Table Owner,0,0,0
+142,View Owner,NULL,View Owner,0,0,0
+143,Index Owner,NULL,Index Owner,0,0,0
+144,GPM Wizard Settings,NULL,GPM Wizard Settings,0,0,0
+145,Report Wizard Settings,NULL,Report Wizard Settings,0,0,0
+146,Compare Merge Wizard Settings,NULL,Compare Merge Wizard Settings,0,0,0
+147,LOB Segment,NULL,LOB Segment,0,0,0
+148,Unsigned,NULL,Unsigned,0,0,0
+149,Sort View Columns Alphabetically,NULL,Sort View Columns Alphabetically,0,0,0
+150,Temporary Table Yes,NULL,Temporary Table Yes,0,0,0
+151,Temporary Table No,NULL,Temporary Table No,0,0,0
+152,Transaction Specific,NULL,Transaction Specific,0,0,0
+153,Session Specific,NULL,Session Specific,0,0,0
+154,Conversion Complete,NULL,Conversion Complete,0,0,0
+155,DB NAME,NULL,DB NAME,0,0,0
+156,DB USER ID,NULL,DB USER ID,0,0,0
+157,DB User Password,NULL,DB User Password,0,0,0
+158,DB Owner Name,NULL,DB Owner Name,0,0,0
+159,DB Server Name,NULL,DB Server Name,0,0,0
+160,DB Connection String,NULL,DB Connection String,0,0,0
+161,Table Connection Info ID,NULL,Table Connection Info ID,0,0,0
+162,Connection Info Count,NULL,Connection Info Count,0,0,0
+163,FFTable file name,NULL,FFTable file name,0,0,0
+164,FFTable Encode Type,NULL,FFTable Encode Type,0,0,0
+165,FFTable File Format Type,NULL,FFTable File Format Type,0,0,0
+166,FFTable Is Single Delimited,NULL,FFTable Is Single Delimited,0,0,0
+167,FFTable Escape charactor,NULL,FFTable Escape charactor,0,0,0
+168,FFTable Column Delimiter,NULL,FFTable Column Delimiter,0,0,0
+169,FFTable Null Value,NULL,FFTable Null Value,0,0,0
+170,FFTable Is Using Null Value,NULL,FFTable Is Using Null Value,0,0,0
+171,FFTable Text Delimiter Type,NULL,FFTable Text Delimiter Type,0,0,0
+172,FFTable Row Delimiter Type,NULL,FFTable Row Delimiter Type,0,0,0
+173,FFTable Is First Row Column Name,NULL,FFTable Is First Row Column Name,0,0,0
+174,FFColumn ID,NULL,FFColumn ID,0,0,0
+175,FFColumn Is Nullable,NULL,FFColumn Is Nullable,0,0,0
+176,FFColumn Is Skip Import,NULL,FFColumn Is Skip Import,0,0,0
+177,FFColumn Is Using Default Value,NULL,FFColumn Is Using Default Value,0,0,0
+178,FFColumn Is Using Null Replace,NULL,FFColumn Is Using Null Replace,0,0,0
+179,FFColumn Null Value,NULL,FFColumn Null Value,0,0,0
+180,FFColumn Null Replace String,NULL,FFColumn Null Replace String,0,0,0
+181,FFTable Domain Name,NULL,FFTable Domain Name,0,0,0
+182,FFTable Machine Name,NULL,FFTable Machine Name,0,0,0
+183,FFTable Edited,NULL,FFTable Edited,0,0,0
+184,FFTable TruncateData,NULL,FFTable TruncateData,0,0,0
+185,Oracle service name,NULL,Oracle service name,0,0,0
+186,DBMS Port Number,NULL,DBMS Port Number,0,0,0
+187,FFColumn DateFormat,NULL,FFColumn DateFormat,0,0,0
+188,JMSTable Source Name,NULL,JMSTable Source Name,0,0,0
+189,JMSTable Destination name,NULL,JMSTable Destination name,0,0,0
+190,JMSTable Destination Type,NULL,JMSTable Destination Type,0,0,0
+191,JMSTable Selector,NULL,JMSTable Selector,0,0,0
+192,JMSTable Timeout,NULL,JMSTable Timeout,0,0,0
+193,JMSTable Msg Ack Mode,NULL,JMSTable Msg Ack Mode,0,0,0
+194,JMSTable Target Destination name,NULL,JMSTable Target Destination name,0,0,0
+195,JMSTable Target Destination Type,NULL,JMSTable Target Destination Type,0,0,0
+196,JMSTable Target Priority,NULL,JMSTable Target Priority,0,0,0
+197,JMSTable Target Expiretime,NULL,JMSTable Target Expiretime,0,0,0
+198,JMSTable Target Persistence,NULL,JMSTable Target Persistence,0,0,0
+199,JMSTable Target Generate ID,NULL,JMSTable Target Generate ID,0,0,0
+200,JMSTable Target Generate Timestamp,NULL,JMSTable Target Generate Timestamp,0,0,0
+201,JMSColumn Msg Field Name,NULL,JMSColumn Msg Field Name,0,0,0
+202,JMSColumn Msg Field Type,NULL,JMSColumn Msg Field Type,0,0,0
+203,JMSColumn Column Format,NULL,JMSColumn Column Format,0,0,0
+204,JMSTable Msg Type,NULL,JMSTable Msg Type,0,0,0
+205,JMSTable Target Msg Type,NULL,JMSTable Target Msg Type,0,0,0
+206,JMSTable Target Source name,NULL,JMSTable Target Source name,0,0,0
+207,JMSTable XMLFORMAT,NULL,JMSTable XMLFORMAT,0,0,0
+208,JMSTable XML WITHDTD,NULL,JMSTable XML WITHDTD,0,0,0
+209,Attach Local File,NULL,Attach Local File,0,0,0
+210,XML Column Recursive,NULL,XML Column Recursive,0,0,0
+211,SAP BAPI Name,NULL,SAP BAPI Name,0,0,0
+212,SAP User Name,NULL,SAP User Name,0,0,0
+213,SAP Password,NULL,SAP Password,0,0,0
+214,SAP Server,NULL,SAP Server,0,0,0
+215,SAP Sysname,NULL,SAP Sysname,0,0,0
+216,SAP Client,NULL,SAP Client,0,0,0
+217,SAP Language,NULL,SAP Language,0,0,0
+218,SAP RecordBase,NULL,SAP RecordBase,0,0,0
+219,SAP XML Schema,NULL,SAP XML Schema,0,0,0
+220,SAP Request Schema,NULL,SAP Request Schema,0,0,0
+221,SAP Response Schema,NULL,SAP Response Schema,0,0,0
+222,SAP Conditions,NULL,SAP Conditions,0,0,0
+223,SAP Catalog Name List,NULL,SAP Catalog Name List,0,0,0
+224,SAP Category Name List,NULL,SAP Category Name List,0,0,0
+225,SAP Category Name,NULL,SAP Category Name,0,0,0
+226,XML Schema Type,NULL,XML Schema Type,0,0,0
+227,Datasource Alias,NULL,Datasource Alias,0,0,0
+228,FFTable Header Format,NULL,FFTable Header Format,0,0,0
+229,Src Tgt Type,NULL,Src Tgt Type,0,0,0
+230,Src Tgt Description,NULL,Src Tgt Description,0,0,0
+231,Src Tgt Host,NULL,Src Tgt Host,0,0,0
+232,Src Tgt Service,NULL,Src Tgt Service,0,0,0
+233,Src Tgt Port,NULL,Src Tgt Port,0,0,0
+234,Src Tgt File Path,NULL,Src Tgt File Path,0,0,0
+235,Src Tgt File Type,NULL,Src Tgt File Type,0,0,0
+236,Src Tgt File Encoding,NULL,Src Tgt File Encoding,0,0,0
+237,Src Tgt DS Frequency,NULL,Src Tgt DS Frequency,0,0,0
+238,Src Tgt DS LastUpdated,NULL,Src Tgt DS LastUpdated,0,0,0
+239,Src Tgt Enabled,NULL,Src Tgt Enabled,0,0,0
+240,Ora Password Expire,NULL,Ora Password Expire,0,0,0
+241,Ora Password Lock,NULL,Ora Password Lock,0,0,0
+242,Ora User-Role Identify,NULL,Ora User-Role Identify,0,0,0
+243,Ora User Def Tbs,NULL,Ora User Def Tbs,0,0,0
+244,Ora User Temp Tbs,NULL,Ora User Temp Tbs,0,0,0
+245,Ora User Profile,NULL,Ora User Profile,0,0,0
+246,Ora User Quota Clause,NULL,Ora User Quota Clause,0,0,0
+247,Column Source Direct Translation Logic,NULL,Column Source Direct Translation Logic,0,0,0
+248,Column Source Direct Translation Description,NULL,Column Source Direct Translation Description,0,0,0
+249,Column Source Secondary Translation Logic,NULL,Column Source Secondary Translation Logic,0,0,0
+250,Column Source Secondary Translation Description,NULL,Column Source Secondary Translation Description,0,0,0
+251,Column Target Direct Translation Logic,NULL,Column Target Direct Translation Logic,0,0,0
+252,Column Target Direct Translation Description,NULL,Column Target Direct Translation Description,0,0,0
+253,Column Target Secondary Translation Logic,NULL,Column Target Secondary Translation Logic,0,0,0
+254,Column Target Secondary Translation Description,NULL,Column Target Secondary Translation Description,0,0,0
+255,Submodel Synchronization Utility Settings,NULL,Submodel Synchronization Utility Settings,0,0,0
+256,Sybase Table Partition Number,NULL,Sybase Table Partition Number,0,0,0
+257,Oracle Hash Partition Count,NULL,Oracle Hash Partition Count,0,0,0
+258,Oracle Hash Partition Tablespace,NULL,Oracle Hash Partition Tablespace,0,0,0
+259,SQL Server Text Image File Group,NULL,SQL Server Text Image File Group,0,0,0
+260,Sybase Col Encryption Key,NULL,Sybase Col Encryption Key,0,0,0
+261,Oracle Col Encryption Algorithm,NULL,Oracle Col Encryption Algorithm,0,0,0
+262,Oracle Col Encryption With SALT,NULL,Oracle Col Encryption With SALT,0,0,0
+263,VOLATILE,NULL,VOLATILE,0,0,0
+264,Sybase Col Encrypted,NULL,Sybase Col Encrypted,0,0,0
+265,EntityEditor DDL Options,NULL,EntityEditor DDL Options,0,0,0
+266,INCLUSIVE,NULL,INCLUSIVE,0,0,0
+267,Model Validation Utility Settings,NULL,Model Validation Utility Settings,0,0,0
+268,SQL Server 2005 Collection Name,NULL,SQL Server 2005 Collection Name,0,0,0
+269,AS400 Table System Name,NULL,AS400 Table System Name,0,0,0
+270,AS400 Table Label,NULL,AS400 Table Label,0,0,0
+271,MSSQL Is Persisted,NULL,MSSQL Is Persisted,0,0,0
+272,XML Schema Generation Wizard Settings,NULL,XML Schema Generation Wizard Settings,0,0,0
+273,DT Mapping XML,NULL,DT Mapping XML,0,0,0
+274,Naming Standards Utility Settings,NULL,Naming Standards Utility Settings,0,0,0
+275,DT Mapping Name,NULL,DT Mapping Name,0,0,0
+276,DB2 UDB Partition Column Literal,NULL,DB2 UDB Partition Column Literal,0,0,0
+277,DB2 UDB Partition Duration,NULL,DB2 UDB Partition Duration,0,0,0
+278,DB2 UDB Partition Duration Label,NULL,DB2 UDB Partition Duration Label,0,0,0
+279,DB2 UDB Partition Tablesapce,NULL,DB2 UDB Partition Tablesapce,0,0,0
+280,DB2 UDB Partition Lob Tablespace,NULL,DB2 UDB Partition Lob Tablespace,0,0,0
+281,NULLS FIRST,NULL,NULLS FIRST,0,0,0
+282,NULLS LAST,NULL,NULLS LAST,0,0,0
+283,Table Compression Yes,NULL,Table Compression Yes,0,0,0
+284,Table Compression No,NULL,Table Compression No,0,0,0
+285,Index Compression Yes,NULL,Index Compression Yes,0,0,0
+286,Index Compression No,NULL,Index Compression No,0,0,0
+287,Index Compression Prefix Length,NULL,Index Compression Prefix Length,0,0,0
+288,SQL Server 2008 Col SPARSE,NULL,SQL Server 2008 Col SPARSE,0,0,0
+289,HG,NULL,HG,0,0,0
+290,LF,NULL,LF,0,0,0
+291,HNG,NULL,HNG,0,0,0
+292,CMP,NULL,CMP,0,0,0
+293,DATE,NULL,DATE,0,0,0
+294,TIME,NULL,TIME,0,0,0
+295,DTTM,NULL,DTTM,0,0,0
+296,WD,NULL,WD,0,0,0
+297,Sybase IQ Delimited By,NULL,Sybase IQ Delimited By,0,0,0
+298,Sybase IQ Limit,NULL,Sybase IQ Limit,0,0,0
+299,Import New Source Settings,NULL,Import New Source Settings,0,0,0
+300,CASESPECIFIC,NULL,CASESPECIFIC,0,0,0
+301,Table Row Movement Yes,NULL,Table Row Movement Yes,0,0,0
+302,Table Row Movement No,NULL,Table Row Movement No,0,0,0
+
+Valid_MetaClass
+Valid_MetaClass_ID,MetaClass_ID,MetaTable_ID,Global_User_ID,Row_Time_Stamp
+1,1,1,0,0
+2,1,2,0,0
+3,2,1,0,0
+4,2,2,0,0
+5,1,3,0,0
+6,1,9,0,0
+7,1,10,0,0
+8,1,11,0,0
+9,1,4,0,0
+10,3,10,0,0
+11,1,52,0,0
+12,1,53,0,0
+
+Valid_Property
+Valid_Property_ID,Property_Type_ID,Property_ID,Label,IsMandatory,Global_User_ID,Row_Time_Stamp
+1,2,1,NULL,0,0,0
+2,2,2,NULL,0,0,0
+3,2,3,NULL,0,0,0
+4,2,4,NULL,0,0,0
+5,2,5,NULL,0,0,0
+6,2,6,NULL,0,0,0
+7,2,7,NULL,0,0,0
+8,2,8,NULL,0,0,0
+9,1,4,NULL,0,0,0
+10,1,5,NULL,0,0,0
+11,1,6,NULL,0,0,0
+12,1,7,NULL,0,0,0
+13,1,8,NULL,0,0,0
+14,1,18,NULL,0,0,0
+15,1,19,NULL,0,0,0
+16,1,20,NULL,0,0,0
+17,3,4,NULL,0,0,0
+18,3,9,NULL,0,0,0
+19,3,10,NULL,0,0,0
+20,3,11,NULL,0,0,0
+21,3,12,NULL,0,0,0
+22,3,13,NULL,0,0,0
+23,3,14,NULL,0,0,0
+24,3,15,NULL,0,0,0
+25,3,16,NULL,0,0,0
+26,3,17,NULL,0,0,0
+27,1,23,NULL,0,0,0
+28,1,24,NULL,0,0,0
+29,1,25,NULL,0,0,0
+30,1,26,NULL,0,0,0
+31,3,21,NULL,0,0,0
+32,3,22,NULL,0,0,0
+33,3,23,NULL,0,0,0
+34,3,24,NULL,0,0,0
+35,3,25,NULL,0,0,0
+36,2,23,NULL,0,0,0
+37,2,24,NULL,0,0,0
+38,2,25,NULL,0,0,0
+39,4,10,NULL,0,0,0
+40,4,11,NULL,0,0,0
+41,4,12,NULL,0,0,0
+42,4,13,NULL,0,0,0
+43,4,14,NULL,0,0,0
+44,4,15,NULL,0,0,0
+45,4,16,NULL,0,0,0
+46,4,17,NULL,0,0,0
+47,4,21,NULL,0,0,0
+48,4,22,NULL,0,0,0
+49,4,23,NULL,0,0,0
+50,4,24,NULL,0,0,0
+51,4,25,NULL,0,0,0
+52,4,4,NULL,0,0,0
+53,1,27,NULL,0,0,0
+54,1,28,NULL,0,0,0
+55,1,29,NULL,0,0,0
+56,1,30,NULL,0,0,0
+57,1,31,NULL,0,0,0
+58,1,32,NULL,0,0,0
+59,5,33,NULL,0,0,0
+60,5,34,NULL,0,0,0
+61,6,35,NULL,0,0,0
+62,6,36,NULL,0,0,0
+63,6,37,NULL,0,0,0
+64,6,4,NULL,0,0,0
+65,1,38,NULL,0,0,0
+66,1,39,NULL,0,0,0
+67,5,38,NULL,0,0,0
+68,5,39,NULL,0,0,0
+69,1,40,NULL,0,0,0
+70,1,41,NULL,0,0,0
+71,5,40,NULL,0,0,0
+72,5,41,NULL,0,0,0
+73,6,42,NULL,0,0,0
+74,1,43,NULL,0,0,0
+75,6,43,NULL,0,0,0
+76,2,44,NULL,0,0,0
+77,2,45,NULL,0,0,0
+78,2,46,NULL,0,0,0
+79,2,47,NULL,0,0,0
+80,6,48,NULL,0,0,0
+81,1,48,NULL,0,0,0
+82,6,49,NULL,0,0,0
+83,6,50,NULL,0,0,0
+84,3,51,NULL,0,0,0
+85,3,44,NULL,0,0,0
+86,1,52,NULL,0,0,0
+87,1,53,NULL,0,0,0
+88,2,54,NULL,0,0,0
+89,2,55,NULL,0,0,0
+90,1,56,NULL,0,0,0
+91,1,57,NULL,0,0,0
+92,1,58,NULL,0,0,0
+93,1,59,NULL,0,0,0
+94,2,60,NULL,0,0,0
+95,2,61,NULL,0,0,0
+96,8,38,NULL,0,0,0
+97,8,39,NULL,0,0,0
+98,8,40,NULL,0,0,0
+99,8,41,NULL,0,0,0
+100,1,62,NULL,0,0,0
+101,6,63,NULL,0,0,0
+102,6,64,NULL,0,0,0
+103,6,65,NULL,0,0,0
+104,6,66,NULL,0,0,0
+105,6,67,NULL,0,0,0
+106,8,68,NULL,0,0,0
+107,1,69,NULL,0,0,0
+108,6,70,NULL,0,0,0
+109,6,71,NULL,0,0,0
+110,6,72,NULL,0,0,0
+111,6,73,NULL,0,0,0
+112,8,74,NULL,0,0,0
+113,2,75,NULL,0,0,0
+114,2,76,NULL,0,0,0
+115,6,77,NULL,0,0,0
+116,1,78,NULL,0,0,0
+117,1,79,NULL,0,0,0
+118,1,80,NULL,0,0,0
+119,1,81,NULL,0,0,0
+120,1,82,NULL,0,0,0
+121,1,83,NULL,0,0,0
+122,1,84,NULL,0,0,0
+123,1,85,NULL,0,0,0
+124,1,86,NULL,0,0,0
+125,2,87,NULL,0,0,0
+126,1,88,NULL,0,0,0
+127,1,89,NULL,0,0,0
+128,6,90,NULL,0,0,0
+129,6,91,NULL,0,0,0
+130,6,92,NULL,0,0,0
+131,6,93,NULL,0,0,0
+132,1,94,NULL,0,0,0
+133,6,95,NULL,0,0,0
+134,6,96,NULL,0,0,0
+135,6,97,NULL,0,0,0
+136,2,98,NULL,0,0,0
+137,2,99,NULL,0,0,0
+138,2,100,NULL,0,0,0
+139,1,101,NULL,0,0,0
+140,1,102,NULL,0,0,0
+141,6,103,NULL,0,0,0
+142,1,104,NULL,0,0,0
+143,1,105,NULL,0,0,0
+144,1,106,NULL,0,0,0
+145,1,107,NULL,0,0,0
+146,3,107,NULL,0,0,0
+147,3,108,NULL,0,0,0
+148,3,109,NULL,0,0,0
+149,8,110,NULL,0,0,0
+150,8,111,NULL,0,0,0
+151,8,112,NULL,0,0,0
+152,8,113,NULL,0,0,0
+153,8,114,NULL,0,0,0
+154,8,115,NULL,0,0,0
+155,8,116,NULL,0,0,0
+156,8,117,NULL,0,0,0
+157,8,118,NULL,0,0,0
+158,7,38,NULL,0,0,0
+159,7,39,NULL,0,0,0
+160,7,40,NULL,0,0,0
+161,7,41,NULL,0,0,0
+162,6,119,NULL,0,0,0
+163,6,120,NULL,0,0,0
+164,5,121,NULL,0,0,0
+165,1,122,NULL,0,0,0
+166,1,123,NULL,0,0,0
+167,2,124,NULL,0,0,0
+168,8,125,NULL,0,0,0
+169,8,126,NULL,0,0,0
+170,8,127,NULL,0,0,0
+171,8,128,NULL,0,0,0
+172,8,129,NULL,0,0,0
+173,8,130,NULL,0,0,0
+174,8,131,NULL,0,0,0
+175,1,132,NULL,0,0,0
+176,8,133,NULL,0,0,0
+177,1,134,NULL,0,0,0
+178,1,135,NULL,0,0,0
+179,1,136,NULL,0,0,0
+180,1,137,NULL,0,0,0
+181,1,138,NULL,0,0,0
+182,1,139,NULL,0,0,0
+183,1,140,NULL,0,0,0
+184,1,141,NULL,0,0,0
+185,1,142,NULL,0,0,0
+186,1,143,NULL,0,0,0
+187,1,144,NULL,0,0,0
+188,6,145,NULL,0,0,0
+189,6,146,NULL,0,0,0
+190,6,147,NULL,0,0,0
+191,6,148,NULL,0,0,0
+192,6,149,NULL,0,0,0
+193,6,150,NULL,0,0,0
+194,6,151,NULL,0,0,0
+195,1,152,NULL,0,0,0
+196,1,153,NULL,0,0,0
+197,1,154,NULL,0,0,0
+198,1,155,NULL,0,0,0
+199,8,156,NULL,0,0,0
+200,8,157,NULL,0,0,0
+201,6,158,NULL,0,0,0
+202,1,159,NULL,0,0,0
+203,1,160,NULL,0,0,0
+204,1,161,NULL,0,0,0
+205,1,162,NULL,0,0,0
+206,1,163,NULL,0,0,0
+207,1,164,NULL,0,0,0
+208,1,165,NULL,0,0,0
+209,1,166,NULL,0,0,0
+210,1,167,NULL,0,0,0
+211,1,168,NULL,0,0,0
+212,1,169,NULL,0,0,0
+213,1,170,NULL,0,0,0
+214,1,171,NULL,0,0,0
+215,6,172,NULL,0,0,0
+216,6,173,NULL,0,0,0
+217,1,174,NULL,0,0,0
+218,6,175,NULL,0,0,0
+219,1,176,NULL,0,0,0
+220,1,177,NULL,0,0,0
+221,1,178,NULL,0,0,0
+222,1,179,NULL,0,0,0
+223,1,180,NULL,0,0,0
+224,1,181,NULL,0,0,0
+225,6,182,NULL,0,0,0
+226,1,183,NULL,0,0,0
+227,1,184,NULL,0,0,0
+228,1,185,NULL,0,0,0
+229,1,186,NULL,0,0,0
+230,1,187,NULL,0,0,0
+231,1,188,NULL,0,0,0
+232,1,189,NULL,0,0,0
+233,1,190,NULL,0,0,0
+234,1,191,NULL,0,0,0
+235,1,192,NULL,0,0,0
+236,1,193,NULL,0,0,0
+237,1,194,NULL,0,0,0
+238,1,195,NULL,0,0,0
+239,1,196,NULL,0,0,0
+240,1,197,NULL,0,0,0
+241,1,198,NULL,0,0,0
+242,8,199,NULL,0,0,0
+243,1,200,NULL,0,0,0
+244,8,201,NULL,0,0,0
+245,8,202,NULL,0,0,0
+246,8,203,NULL,0,0,0
+247,8,204,NULL,0,0,0
+248,8,205,NULL,0,0,0
+249,8,206,NULL,0,0,0
+250,8,207,NULL,0,0,0
+251,8,208,NULL,0,0,0
+252,1,209,NULL,0,0,0
+253,1,210,NULL,0,0,0
+254,8,211,NULL,0,0,0
+255,10,212,NULL,0,0,0
+256,10,213,NULL,0,0,0
+257,10,214,NULL,0,0,0
+258,10,215,NULL,0,0,0
+259,10,216,NULL,0,0,0
+260,10,217,NULL,0,0,0
+261,10,218,NULL,0,0,0
+262,11,214,NULL,0,0,0
+263,6,219,NULL,0,0,0
+264,6,220,NULL,0,0,0
+265,6,221,NULL,0,0,0
+266,6,222,NULL,0,0,0
+267,6,223,NULL,0,0,0
+268,6,224,NULL,0,0,0
+269,6,225,NULL,0,0,0
+270,6,226,NULL,0,0,0
+271,8,227,NULL,0,0,0
+272,1,228,NULL,0,0,0
+273,1,229,NULL,0,0,0
+274,1,230,NULL,0,0,0
+275,1,231,NULL,0,0,0
+276,6,232,NULL,0,0,0
+277,6,233,NULL,0,0,0
+278,6,234,NULL,0,0,0
+279,1,235,NULL,0,0,0
+280,6,236,NULL,0,0,0
+281,8,237,NULL,0,0,0
+282,3,238,NULL,0,0,0
+283,2,101,NULL,0,0,0
+284,8,239,NULL,0,0,0
+285,6,240,NULL,0,0,0
+286,1,241,NULL,0,0,0
+287,1,242,NULL,0,0,0
+288,9,43,NULL,0,0,0
+289,6,243,NULL,0,0,0
+290,2,88,NULL,0,0,0
+291,2,229,NULL,0,0,0
+292,2,230,NULL,0,0,0
+293,8,244,NULL,0,0,0
+294,8,245,NULL,0,0,0
+295,8,246,NULL,0,0,0
+296,8,247,NULL,0,0,0
+297,6,248,NULL,0,0,0
+298,3,249,NULL,0,0,0
+299,3,250,NULL,0,0,0
+300,3,251,NULL,0,0,0
+301,3,252,NULL,0,0,0
+302,3,253,NULL,0,0,0
+303,3,254,NULL,0,0,0
+304,3,255,NULL,0,0,0
+305,1,256,NULL,0,0,0
+306,2,257,NULL,0,0,0
+307,2,258,NULL,0,0,0
+308,1,259,NULL,0,0,0
+309,6,260,NULL,0,0,0
+310,2,261,NULL,0,0,0
+311,2,262,NULL,0,0,0
+312,2,263,NULL,0,0,0
+313,8,264,NULL,0,0,0
+314,6,265,NULL,0,0,0
+315,1,266,NULL,0,0,0
+
+Valid_Property_Value
+Valid_Property_Value_ID,Property_Value_ID,Valid_Property_ID,Label,IsDefault,Global_User_ID,Row_Time_Stamp
+1,1,1,NULL,0,0,0
+2,2,1,NULL,0,0,0
+3,3,2,NULL,0,0,0
+4,4,2,NULL,0,0,0
+5,5,3,NULL,0,0,0
+6,6,3,NULL,0,0,0
+7,7,4,NULL,0,0,0
+8,8,4,NULL,0,0,0
+9,9,5,NULL,0,0,0
+10,10,5,NULL,0,0,0
+11,11,6,NULL,0,0,0
+12,12,7,NULL,0,0,0
+13,13,8,NULL,0,0,0
+14,7,9,NULL,0,0,0
+15,8,9,NULL,0,0,0
+16,9,10,NULL,0,0,0
+17,10,10,NULL,0,0,0
+18,11,11,NULL,0,0,0
+19,12,12,NULL,0,0,0
+20,13,13,NULL,0,0,0
+21,23,14,NULL,0,0,0
+22,24,14,NULL,0,0,0
+23,25,14,NULL,0,0,0
+24,26,15,NULL,0,0,0
+25,27,16,NULL,0,0,0
+26,7,17,NULL,0,0,0
+27,8,17,NULL,0,0,0
+28,14,18,NULL,0,0,0
+29,15,19,NULL,0,0,0
+30,16,20,NULL,0,0,0
+31,17,21,NULL,0,0,0
+32,18,22,NULL,0,0,0
+33,19,23,NULL,0,0,0
+34,20,24,NULL,0,0,0
+35,21,25,NULL,0,0,0
+36,22,26,NULL,0,0,0
+37,30,27,NULL,0,0,0
+38,31,28,NULL,0,0,0
+39,32,29,NULL,0,0,0
+40,33,29,NULL,0,0,0
+41,34,29,NULL,0,0,0
+42,35,30,NULL,0,0,0
+43,36,30,NULL,0,0,0
+44,28,31,NULL,0,0,0
+45,29,32,NULL,0,0,0
+46,30,33,NULL,0,0,0
+47,31,34,NULL,0,0,0
+48,32,35,NULL,0,0,0
+49,33,35,NULL,0,0,0
+50,34,35,NULL,0,0,0
+51,30,36,NULL,0,0,0
+52,31,37,NULL,0,0,0
+53,32,38,NULL,0,0,0
+54,33,38,NULL,0,0,0
+55,34,38,NULL,0,0,0
+56,15,39,NULL,0,0,0
+57,16,40,NULL,0,0,0
+58,17,41,NULL,0,0,0
+59,18,42,NULL,0,0,0
+60,19,43,NULL,0,0,0
+61,20,44,NULL,0,0,0
+62,21,45,NULL,0,0,0
+63,22,46,NULL,0,0,0
+64,28,47,NULL,0,0,0
+65,29,48,NULL,0,0,0
+66,30,49,NULL,0,0,0
+67,31,50,NULL,0,0,0
+68,32,51,NULL,0,0,0
+69,33,51,NULL,0,0,0
+70,34,51,NULL,0,0,0
+71,7,52,NULL,0,0,0
+72,8,52,NULL,0,0,0
+73,37,53,NULL,0,0,0
+74,38,54,NULL,0,0,0
+75,39,55,NULL,0,0,0
+76,40,56,NULL,0,0,0
+77,41,56,NULL,0,0,0
+78,42,57,NULL,0,0,0
+79,43,58,NULL,0,0,0
+80,44,59,NULL,0,0,0
+81,45,60,NULL,0,0,0
+82,46,61,NULL,0,0,0
+83,47,62,NULL,0,0,0
+84,48,63,NULL,0,0,0
+85,8,64,NULL,0,0,0
+86,49,65,NULL,0,0,0
+87,50,66,NULL,0,0,0
+88,49,67,NULL,0,0,0
+89,50,68,NULL,0,0,0
+90,51,69,NULL,0,0,0
+91,52,70,NULL,0,0,0
+92,51,71,NULL,0,0,0
+93,52,72,NULL,0,0,0
+94,53,73,NULL,0,0,0
+95,54,74,NULL,0,0,0
+96,55,74,NULL,0,0,0
+97,54,75,NULL,0,0,0
+98,55,75,NULL,0,0,0
+99,56,76,NULL,0,0,0
+100,57,76,NULL,0,0,0
+101,58,76,NULL,0,0,0
+102,59,77,NULL,0,0,0
+103,60,78,NULL,0,0,0
+104,61,79,NULL,0,0,0
+105,62,80,NULL,0,0,0
+106,62,81,NULL,0,0,0
+107,63,82,NULL,0,0,0
+108,64,82,NULL,0,0,0
+109,65,83,NULL,0,0,0
+110,66,84,NULL,0,0,0
+111,67,84,NULL,0,0,0
+112,56,85,NULL,0,0,0
+113,57,85,NULL,0,0,0
+114,58,85,NULL,0,0,0
+115,68,86,NULL,0,0,0
+116,69,87,NULL,0,0,0
+117,70,88,NULL,0,0,0
+118,71,89,NULL,0,0,0
+119,72,90,NULL,0,0,0
+120,73,91,NULL,0,0,0
+121,74,92,NULL,0,0,0
+122,75,93,NULL,0,0,0
+123,76,94,NULL,0,0,0
+124,77,95,NULL,0,0,0
+125,49,96,NULL,0,0,0
+126,50,97,NULL,0,0,0
+127,51,98,NULL,0,0,0
+128,52,99,NULL,0,0,0
+129,78,100,NULL,0,0,0
+130,79,101,NULL,0,0,0
+131,80,102,NULL,0,0,0
+132,81,103,NULL,0,0,0
+133,82,104,NULL,0,0,0
+134,83,105,NULL,0,0,0
+135,84,106,NULL,0,0,0
+136,85,90,NULL,0,0,0
+137,86,88,NULL,0,0,0
+138,86,107,NULL,0,0,0
+139,87,107,NULL,0,0,0
+140,88,107,NULL,0,0,0
+141,86,108,NULL,0,0,0
+142,89,109,NULL,0,0,0
+143,90,110,NULL,0,0,0
+144,91,110,NULL,0,0,0
+145,92,111,NULL,0,0,0
+146,93,112,NULL,0,0,0
+147,94,113,NULL,0,0,0
+148,95,114,NULL,0,0,0
+149,96,115,NULL,0,0,0
+150,97,116,NULL,0,0,0
+151,98,116,NULL,0,0,0
+152,99,116,NULL,0,0,0
+153,100,117,NULL,0,0,0
+154,101,118,NULL,0,0,0
+155,102,119,NULL,0,0,0
+156,103,120,NULL,0,0,0
+157,104,121,NULL,0,0,0
+158,105,121,NULL,0,0,0
+159,106,121,NULL,0,0,0
+160,104,122,NULL,0,0,0
+161,105,122,NULL,0,0,0
+162,106,122,NULL,0,0,0
+163,107,122,NULL,0,0,0
+164,108,123,NULL,0,0,0
+165,109,124,NULL,0,0,0
+166,110,125,NULL,0,0,0
+167,111,126,NULL,0,0,0
+168,112,127,NULL,0,0,0
+169,113,127,NULL,0,0,0
+170,114,128,NULL,0,0,0
+171,115,129,NULL,0,0,0
+172,116,130,NULL,0,0,0
+173,117,131,NULL,0,0,0
+174,118,132,NULL,0,0,0
+175,119,132,NULL,0,0,0
+176,120,122,NULL,0,0,0
+177,121,133,NULL,0,0,0
+178,122,134,NULL,0,0,0
+179,123,135,NULL,0,0,0
+180,124,136,NULL,0,0,0
+181,125,137,NULL,0,0,0
+182,126,138,NULL,0,0,0
+183,127,139,NULL,0,0,0
+184,128,140,NULL,0,0,0
+185,129,141,NULL,0,0,0
+186,130,141,NULL,0,0,0
+187,131,141,NULL,0,0,0
+188,132,142,NULL,0,0,0
+189,133,143,NULL,0,0,0
+190,134,144,NULL,0,0,0
+191,135,145,NULL,0,0,0
+192,135,146,NULL,0,0,0
+193,136,147,NULL,0,0,0
+194,137,148,NULL,0,0,0
+195,138,149,NULL,0,0,0
+196,139,150,NULL,0,0,0
+197,140,151,NULL,0,0,0
+198,141,152,NULL,0,0,0
+199,142,153,NULL,0,0,0
+200,143,154,NULL,0,0,0
+201,144,155,NULL,0,0,0
+202,145,156,NULL,0,0,0
+203,146,157,NULL,0,0,0
+204,49,158,NULL,0,0,0
+205,50,159,NULL,0,0,0
+206,51,160,NULL,0,0,0
+207,52,161,NULL,0,0,0
+208,147,162,NULL,0,0,0
+209,148,163,NULL,0,0,0
+210,149,164,NULL,0,0,0
+211,150,165,NULL,0,0,0
+212,151,165,NULL,0,0,0
+213,152,166,NULL,0,0,0
+214,153,166,NULL,0,0,0
+215,114,167,NULL,0,0,0
+216,154,168,NULL,0,0,0
+217,155,169,NULL,0,0,0
+218,156,170,NULL,0,0,0
+219,157,171,NULL,0,0,0
+220,158,172,NULL,0,0,0
+221,159,173,NULL,0,0,0
+222,160,174,NULL,0,0,0
+223,161,175,NULL,0,0,0
+224,162,176,NULL,0,0,0
+225,163,177,NULL,0,0,0
+226,164,178,NULL,0,0,0
+227,165,179,NULL,0,0,0
+228,166,180,NULL,0,0,0
+229,167,181,NULL,0,0,0
+230,168,182,NULL,0,0,0
+231,169,183,NULL,0,0,0
+232,170,184,NULL,0,0,0
+233,171,185,NULL,0,0,0
+234,172,186,NULL,0,0,0
+235,173,187,NULL,0,0,0
+236,174,188,NULL,0,0,0
+237,175,189,NULL,0,0,0
+238,176,190,NULL,0,0,0
+239,177,191,NULL,0,0,0
+240,178,192,NULL,0,0,0
+241,179,193,NULL,0,0,0
+242,180,194,NULL,0,0,0
+243,181,195,NULL,0,0,0
+244,182,196,NULL,0,0,0
+245,183,197,NULL,0,0,0
+246,184,198,NULL,0,0,0
+247,185,199,NULL,0,0,0
+248,186,200,NULL,0,0,0
+249,187,201,NULL,0,0,0
+250,188,202,NULL,0,0,0
+251,189,203,NULL,0,0,0
+252,190,204,NULL,0,0,0
+253,191,205,NULL,0,0,0
+254,192,206,NULL,0,0,0
+255,193,207,NULL,0,0,0
+256,194,208,NULL,0,0,0
+257,195,209,NULL,0,0,0
+258,196,210,NULL,0,0,0
+259,197,211,NULL,0,0,0
+260,198,212,NULL,0,0,0
+261,199,213,NULL,0,0,0
+262,200,214,NULL,0,0,0
+263,201,215,NULL,0,0,0
+264,202,216,NULL,0,0,0
+265,128,217,NULL,0,0,0
+266,203,218,NULL,0,0,0
+267,204,219,NULL,0,0,0
+268,205,220,NULL,0,0,0
+269,206,221,NULL,0,0,0
+270,207,222,NULL,0,0,0
+271,208,223,NULL,0,0,0
+272,209,224,NULL,0,0,0
+273,210,225,NULL,0,0,0
+274,211,226,NULL,0,0,0
+275,212,227,NULL,0,0,0
+276,213,228,NULL,0,0,0
+277,214,229,NULL,0,0,0
+278,215,230,NULL,0,0,0
+279,216,231,NULL,0,0,0
+280,217,232,NULL,0,0,0
+281,218,233,NULL,0,0,0
+282,219,234,NULL,0,0,0
+283,220,235,NULL,0,0,0
+284,221,236,NULL,0,0,0
+285,222,237,NULL,0,0,0
+286,223,238,NULL,0,0,0
+287,224,239,NULL,0,0,0
+288,225,240,NULL,0,0,0
+289,226,241,NULL,0,0,0
+290,227,242,NULL,0,0,0
+291,228,243,NULL,0,0,0
+292,229,244,NULL,0,0,0
+293,230,245,NULL,0,0,0
+294,231,246,NULL,0,0,0
+295,232,247,NULL,0,0,0
+296,233,248,NULL,0,0,0
+297,234,249,NULL,0,0,0
+298,235,250,NULL,0,0,0
+299,236,251,NULL,0,0,0
+300,237,252,NULL,0,0,0
+301,238,253,NULL,0,0,0
+302,239,254,NULL,0,0,0
+303,240,255,NULL,0,0,0
+304,241,256,NULL,0,0,0
+305,242,257,NULL,0,0,0
+306,243,258,NULL,0,0,0
+307,244,259,NULL,0,0,0
+308,245,260,NULL,0,0,0
+309,246,261,NULL,0,0,0
+310,242,262,NULL,0,0,0
+311,247,263,NULL,0,0,0
+312,248,264,NULL,0,0,0
+313,249,265,NULL,0,0,0
+314,250,266,NULL,0,0,0
+315,251,267,NULL,0,0,0
+316,252,268,NULL,0,0,0
+317,253,269,NULL,0,0,0
+318,254,270,NULL,0,0,0
+319,255,271,NULL,0,0,0
+320,256,272,NULL,0,0,0
+321,257,273,NULL,0,0,0
+322,258,274,NULL,0,0,0
+323,259,275,NULL,0,0,0
+324,260,276,NULL,0,0,0
+325,261,277,NULL,0,0,0
+326,262,278,NULL,0,0,0
+327,263,279,NULL,0,0,0
+328,264,280,NULL,0,0,0
+329,265,281,NULL,0,0,0
+330,266,282,NULL,0,0,0
+331,127,283,NULL,0,0,0
+332,267,284,NULL,0,0,0
+333,268,285,NULL,0,0,0
+334,269,286,NULL,0,0,0
+335,270,287,NULL,0,0,0
+336,54,288,NULL,0,0,0
+337,55,288,NULL,0,0,0
+338,271,289,NULL,0,0,0
+339,111,290,NULL,0,0,0
+340,257,291,NULL,0,0,0
+341,258,292,NULL,0,0,0
+342,272,293,NULL,0,0,0
+343,273,294,NULL,0,0,0
+344,274,295,NULL,0,0,0
+345,275,296,NULL,0,0,0
+346,32,297,NULL,0,0,0
+347,266,298,NULL,0,0,0
+348,276,299,NULL,0,0,0
+349,277,300,NULL,0,0,0
+350,278,301,NULL,0,0,0
+351,279,302,NULL,0,0,0
+352,280,303,NULL,0,0,0
+353,281,304,NULL,0,0,0
+354,282,304,NULL,0,0,0
+355,283,305,NULL,0,0,0
+356,284,305,NULL,0,0,0
+357,285,306,NULL,0,0,0
+358,286,306,NULL,0,0,0
+359,287,307,NULL,0,0,0
+360,281,308,NULL,0,0,0
+361,282,308,NULL,0,0,0
+362,288,309,NULL,0,0,0
+363,289,310,NULL,0,0,0
+364,290,310,NULL,0,0,0
+365,291,310,NULL,0,0,0
+366,292,310,NULL,0,0,0
+367,293,310,NULL,0,0,0
+368,294,310,NULL,0,0,0
+369,295,310,NULL,0,0,0
+370,296,310,NULL,0,0,0
+371,297,311,NULL,0,0,0
+372,298,312,NULL,0,0,0
+373,299,313,NULL,0,0,0
+374,300,314,NULL,0,0,0
+375,301,315,NULL,0,0,0
+376,302,315,NULL,0,0,0
+
+MetaClass_Member
+MetaClass_Member_ID,Valid_MetaClass_ID,Name,Label,Table_Row_ID,SequenceNo,Global_User_ID,Row_Time_Stamp
+
+Property_Usage
+Property_Usage_ID,MetaClass_Member_ID,Valid_Property_ID,Label,Min_Rows,Max_Rows,Enforce_Maximum,IsMandatory,Global_User_ID,Row_Time_Stamp
+
+Property_Value_Usage
+Property_Value_Usage_ID,Valid_Property_Value_ID,Property_Usage_ID,Value_Override,SequenceNo,Label,Global_User_ID,Row_Time_Stamp
+
+DbPackage
+DbPackage_ID,Model_ID,Owner_ID,Name_ID,Description_ID,Flags,Header_Value_ID,Body_Value_ID,NSTFlag,CompareFlags,Global_User_ID
+
+DbTrigger
+DbTrigger_ID,Entity_ID,Owner_ID,Name_ID,Description_ID,Type,Flags,Trigger_Action,Value_ID,NSTFlag,Global_User_ID
+
+Proc
+Proc_ID,Model_ID,Owner_ID,Name_ID,Description_ID,Type,Flags,Value_ID,NSTFlag,CompareFlags,Global_User_ID
+
+Templated_Proc
+Templated_Proc_ID,Entity_ID,Name_ID,Description_ID,Flags,Value_ID,NSTFlag,Global_User_ID
+
+Storage_Object
+Storage_Object_ID,Model_ID,Owner_ID,Name_ID,Description_ID,Value_ID,Type,NSTFlag,CompareFlags,Global_User_ID
+
+Shape
+Shape_ID,Model_ID,Name_ID,Value_ID,Type,NSTFlag,CompareFlags,Global_User_ID
+
+Shape_Edge
+Shape_Edge_ID,Model_ID,Parent_MetaTable_ID,Parent_Table_Row_ID,Child_MetaTable_ID,Child_Table_Row_ID,Name_ID,VerbPhraseId,InversePhraseId,NSTFlag,Global_User_ID
+
+Referenced_Object
+Referenced_Object_ID,Proc_ID,DbTrigger_ID,DbPackage_ID,Storage_Object_ID,MetaTable_ID,Table_Row_ID,Global_User_ID
+
+Bound_Dictionary_Object
+Bound_Dictionary_Object_ID,Dictionary_Object_ID,MetaTable_ID,Table_Row_ID,Flags,Value_Override_ID,Sequence_No,Global_User_ID
+
+Object_Tracking
+Object_Tracking_ID,MetaTable_ID,Table_Row_ID,Created_By_ID,Create_Timestamp_ID,Last_Updated_By_ID,Last_Update_Timestamp_ID,Global_User_ID
+
+Data_Dictionary
+Data_Dictionary_ID,Name_ID,Description_ID,Flags,SignatureGUID,Global_User_ID
+1,35,2,1,NULL,2
+
+Dictionary_Object_Type
+Dictionary_Object_Type_ID,Name,Dictionary_Object_Type,Data_Type
+1,Trigger,1,0
+2,Library,2,0
+3,Procedure,3,0
+4,Default,4,0
+5,Rule,5,0
+6,UserDatatype,6,0
+7,Domain,7,0
+8,Reference Value,8,0
+9,Attachment Type,9,0
+10,Valid Attachment Type,10,0
+11,Attachment,11,0
+12,Dictionary Object Link,12,0
+13,Naming Standards Template,13,0
+
+Dictionary_Object
+Dictionary_Object_ID,Data_Dictionary_ID,Dictionary_Object_Type_ID,Property_Value_Data_Type,Global_User_ID
+1,1,9,0,111
+2,1,10,0,112
+3,1,10,0,113
+4,1,10,0,114
+5,1,10,0,115
+
+Dictionary_Library
+Dictionary_Library_ID,Dictionary_Object_ID,Name_ID,Description_ID,Is_System,Value_ID,Global_User_ID
+
+Dictionary_Trigger
+Dictionary_Trigger_ID,Dictionary_Object_ID,Name_ID,Description_ID,Is_System,Trigger_Type,Trigger_Action,Value_ID,DBMS_Type,Global_User_ID
+
+Reusable_Procedure
+Reusable_Procedure_ID,Dictionary_Object_ID,Name_ID,Description_ID,Value_ID,DBMS_Type,Global_User_ID
+
+Reference_Value
+Reference_Value_ID,Dictionary_Object_ID,Name_ID,Description_ID,Value_ID,Value_Description_ID,Min_Value_ID,Max_Value_ID,Is_Not_Between,Is_Range,Global_User_ID
+
+Attachment_Type
+Attachment_Type_ID,Dictionary_Object_ID,Name_ID,Description_ID,Is_User_Defined,Global_User_ID
+1,1,5,5,0,111
+
+Valid_Attachment_Type
+Valid_Attachment_Type_ID,Dictionary_Object_ID,MetaTable_ID,Attachment_Type_ID,Min_Rows,Max_Rows,Global_User_ID
+1,2,12,1,0,0,112
+2,3,1,1,0,0,113
+3,4,3,1,0,0,114
+4,5,57,1,0,0,115
+
+Attachment
+Attachment_ID,Dictionary_Object_ID,Attachment_Type_ID,Name_ID,Description_ID,Value_Default_ID,Attachment_Data_Type,Global_User_ID
+
+Dictionary_Object_Link
+Dictionary_Object_Link_ID,Dictionary_Object_ID,Ultimate_Parent_ID,Parent_ID,Child_ID,NodeNameID,NodeLevel,IsBottomLevel,Global_User_ID
+
+Naming_Standards_Template
+Naming_Standards_Template_ID,Dictionary_Object_ID,Name_ID,Description_ID,Data_ID,Global_User_ID,Row_Time_Stamp
+
+Object_Transform
+Object_Transform_ID,Model_ID,Transform_Type,Name_ID,Description_ID,CompareFlags,Global_User_ID
+
+Transform_Member
+Transform_Member_ID,Object_Transform_ID,MetaTable_ID,Source_Table_Row_ID,Target_Table_Row_ID,Transform_Action,Global_User_ID
+
+Database_Role
+Database_Role_ID,Model_ID,Name_ID,Identification_Type,Password,Description_ID,Flags,NSTFlag,CompareFlags,Global_User_ID
+
+Database_User
+Database_User_ID,Model_ID,Name_ID,External_Name_ID,Password,Description_ID,Flags,NSTFlag,CompareFlags,Global_User_ID
+
+Object_Permission
+Object_Permission_ID,Model_ID,Object_MetaTable_ID,Object_Table_Row_ID,Attribute_ID,Object_Name_ID,Object_Owner_ID,Grantee_MetaTable_ID,Grantee_Table_Row_ID,Grantee_Name_ID,Action_Type,Permission_Type,Flags,Global_User_ID
+
+User_Role_Member
+User_Role_Member_ID,Model_ID,Database_Role_ID,Database_User_ID,Global_User_ID
+
+User_Object_Match
+User_Object_Match_ID,A_Model_ID,B_Model_ID,A_MetaTable_ID,B_MetaTable_ID,A_Table_Row_ID,B_Table_Row_ID,Flags,DefinitionId,Global_User_ID
+
+Lineage_Component
+Lineage_Component_ID,Model_ID,MetaTable_ID,Table_Row_ID,DisplayName_ID,Global_User_ID
+
+Lineage_Stream
+Lineage_Stream_ID,Model_ID,Transformation_ID,Lineage_Component_ID,Flags,Name_ID,Description_ID,Global_User_ID
+
+Lineage_Stream_Member
+Lineage_Stream_Member_ID,Lineage_Stream_ID,MetaTable_ID,Table_Row_ID,Global_User_ID
+
+Transformation
+Transformation_ID,Model_ID,Name_ID,DefinitionId,Code_ID,Type_ID,Global_User_ID
+
+InterModelObjectLink
+InterModelObjectLink_ID,UniqueObject_ID,InterModelRelationship_ID
+
+InterModelRelationship
+InterModelRelationship_ID,Global_User_ID
+
+ObjectModification
+ObjectModification_ID,UniqueObject_ID,Modification_Type
+
+Delayed_Checkout
+Delayed_Checkout_ID,ObjectTechKey,DependencyType,DependencyTechKey,UniqueObject_Id,ObjectType,Flags
+
+UniqueObject
+UniqueObject_Id,ObjectType_Id,Model_ID,Object_Domain_ID,InterModel_Id,IntraModelObject_Id,GUID,VersionGUID,CreationDate,CreateDate,RepositoryStatus,LastUpdateDate,Row_Time_Stamp
+576,8,1,1,13,0,96662f1514e3434180cc0ed0ee8b2024,aa8797e177d84ecfac72e0636182d8ad,04/20/2023 20:41:31G,1682018074,1,0,0
+1,4,0,1,1,0,73f42727bafa4078a332b182f91feb2b,059f3a908776400bac123801f82c5039,04/13/2023 18:43:51G,1681407235,1,0,0
+578,8,1,1,14,0,45e9c14cf0884a4a8e5a65f18fc81912,72968ef568ee430593ab1cc042618f5e,04/20/2023 20:41:31G,1682018077,1,0,0
+2,55,0,2,1,0,7bce2835fa0c4986917de48b81e0d222,4ae3987b55f24c60abefbe9f459791ba,04/13/2023 18:43:51G,1681407235,1,0,0
+579,29,1,1,14,0,f7abfba7b7c14fcf9b91bb927c18c46d,5e90609ceb41496584b8aa9b050088e7,04/20/2023 20:41:31G,1682018077,1,0,0
+3,7,1,1,0,0,63615133993a42f6ab15c5906b02b323,5b6c10a3dbba468e825caea9cdd5a116,04/13/2023 18:43:51G,1681407235,1,0,0
+580,1,1,1,1,3,1396d548a3374c28974590f8bd3e0647,ef64f84720514d74bc6556740ad9077c,04/20/2023 20:41:31G,1682018077,1,0,0
+4,53,0,1,0,0,12815fdb3f3c45cb95f508bbb556f3f1,6070274cca144d63b14b724dc75a53f4,04/13/2023 18:43:51G,1681407235,1,0,0
+581,26,1,1,3,0,88b7a713c0fc4346a17bd4eaf5e7e03a,6ba262bedc8a464480c92a88c50c74d1,04/20/2023 20:41:31G,1682018077,1,0,0
+5,53,0,1,0,0,c685b02fb0d949ab99c2f285facb877b,317a3f7ca46a451cae70308c6819fd66,04/13/2023 18:43:51G,1681407235,1,0,0
+582,28,1,1,0,0,4c09f1933923421aa647a9816c4d3425,db971c5a8f054076b5a0370d4e54d8af,04/20/2023 20:41:31G,1682018077,1,0,0
+6,53,0,1,0,0,10de49d1fc244bd5a8b64cffa78b8ced,d304862359ad4db99d30dc4fb35f6f81,04/13/2023 18:43:51G,1681407235,1,0,0
+583,1,1,1,1,4,15d37992eea74136a32c6bee4579c9c0,8d79e5c254f34ba9b3ec3c2c563d8589,04/20/2023 20:41:31G,1682018077,1,0,0
+7,53,0,1,0,0,c5e2b271794b42458e330a00ded7a2ea,53b86652deb34fd39e281d7bd6d6efea,04/13/2023 18:43:51G,1681407235,1,0,0
+584,26,1,1,4,0,afa93cb3091745c2b5d14c6aeb36d0a3,4736e23479564b168421d2d635bdf54a,04/20/2023 20:41:31G,1682018077,1,0,0
+8,53,0,1,0,0,207f8f49dfc44bf3a9217edbacfd7e92,be6624400cdd4e24b4f11b1ebf3f3833,04/13/2023 18:43:51G,1681407235,1,0,0
+9,53,0,1,0,0,d9f31c6a7a8645feb17d7d83967cbaa1,f08ec2efd9db4193a859d4e9a696a448,04/13/2023 18:43:51G,1681407235,1,0,0
+586,1,1,1,1,8,2b533253ff634174bcf14d7782b0522c,d539ef91ff934ebbae3923d0ee815396,04/20/2023 20:41:31G,1682018077,1,0,0
+10,53,0,1,0,0,ce284b4f44aa4f87a892938293b78351,e7da6d60dd68445399a35496985fd777,04/13/2023 18:43:51G,1681407235,1,0,0
+587,26,1,1,5,0,8957a69fae7749d9a8c1813093b7eb11,bb41a50080fc4862a79fcaf7ff62ba9e,04/20/2023 20:41:31G,1682018077,1,0,0
+11,53,0,1,0,0,046dcd0e330f407ba91020009971767a,ea54dcaa5e56412eb156d3cc28756e2d,04/13/2023 18:43:51G,1681407235,1,0,0
+12,53,0,1,0,0,03569d3666e44d9e9019bc8f47336139,a43cec52a61c4bb6a001f7b8cabaf798,04/13/2023 18:43:51G,1681407235,1,0,0
+589,1,1,1,2,6,c1c574b36a9d4617a9daad4204b832e7,b6fad595c06e400dbe4d7dc290f43cd8,04/20/2023 20:41:31G,1682018144,1,0,0
+13,53,0,1,0,0,1ee3206d7b4c4794a6cc83f8590618b8,10a698c0c2044a2cae1aa0b642d0f2ae,04/13/2023 18:43:51G,1681407235,1,0,0
+14,53,0,1,0,0,3faf69bd1e794b1c8dade6cd1551b8aa,c61098a96ef649faa868a09d171750db,04/13/2023 18:43:51G,1681407235,1,0,0
+15,53,0,1,0,0,10ff75a985f944cbbd385540e191440e,4e86693dff1d4a5aa0b9c339c45b44c8,04/13/2023 18:43:51G,1681407235,1,0,0
+592,28,1,1,0,0,a3b56851d81a4f75ac01f4c90281220f,a51289dd34a64c55bba9a34801ab0d1a,04/20/2023 20:41:31G,1682018144,1,0,0
+16,53,0,1,0,0,573bd1706f1b4c479ec9369c9b793f8b,659f0b98a8ab400891c321ff60a66c5a,04/13/2023 18:43:51G,1681407235,1,0,0
+593,1,1,1,3,6,886a411758794a5b9ae6139492f98c53,f9e4df3e41ba459aa8dc8310cff140ae,04/20/2023 20:41:31G,1682018184,1,0,0
+17,53,0,1,0,0,e79049dbda644d599a35e1fe17be14fa,0cdcf07fd81c4f73906342a2101a46da,04/13/2023 18:43:51G,1681407235,1,0,0
+594,28,1,1,0,0,a059a7c45e194c7f8b5a055cfc103ebc,ef4f073fd04f420f806bdcca5f0b74ce,04/20/2023 20:41:31G,1682018652,1,0,0
+18,53,0,1,0,0,5245e9fa6cb446469a1422b089a140b1,2de564102324437f8c5c65831e31d043,04/13/2023 18:43:51G,1681407235,1,0,0
+595,1,1,1,2,1,9269922cca0d40b6a506b59204e7f341,4be39fd184254493909687e892ae2c70,04/20/2023 20:41:31G,1682018652,1,0,0
+19,53,0,1,0,0,563cbf02eb254a9dbadb72c7b3d9a321,991afb6ff3e042ee832ef0c9a63f2c60,04/13/2023 18:43:51G,1681407235,1,0,0
+596,26,1,1,6,0,50bfd70a560547b5ac677cbe50e79ae0,12365c85149a4858b0ea7617736b1962,04/20/2023 20:41:31G,1682018652,1,0,0
+20,53,0,1,0,0,a8162a31a99a4120ade67120e67f7689,fd219d61c3964e648b20a9d69bda420d,04/13/2023 18:43:51G,1681407235,1,0,0
+21,53,0,1,0,0,c22f2645020d418fa3b08cf70babaaef,84ab8742731e4f4d8d488d2dfbbf1d0b,04/13/2023 18:43:51G,1681407235,1,0,0
+22,25,1,1,1,0,a8f31ab6f9c8468d8deca604ccb92703,a86362b49ee841fc9efad42eb717ed0c,04/13/2023 18:43:51G,1681407235,1,0,0
+23,36,1,1,0,0,fd439ffb250c44088948f8bc8d6d41b3,63103e61da86458c964eb2ca07b648ba,04/13/2023 18:43:51G,1681407235,1,0,0
+24,39,1,1,0,0,616b2ce382bb466f83c4bdd7029558dc,472530e8446b4d08b8db9fb4574acee7,04/13/2023 18:43:51G,1681407235,1,0,0
+601,1,1,1,2,4,da76029faccb4d5bb92a95ffc14f2501,13fe4934d7354d298c8e53cafb8407a4,04/20/2023 20:41:31G,1682018652,1,0,0
+25,37,1,1,0,0,f4c8a06723b74854b1eee24b53721619,2534523ca1864ed5af60a3d1c99ce916,04/13/2023 18:43:51G,1681407235,1,0,0
+602,26,1,1,8,0,db80432d5eff4353bc55aba4a3e0e733,b0f0e7b1531f47419585bf4c82b0068c,04/20/2023 20:41:31G,1682018652,1,0,0
+26,37,1,1,0,0,f0ecccbb89b94e0da1a809b38aaee6af,2755ef971a3646619525ca7153ac7910,04/13/2023 18:43:51G,1681407235,1,0,0
+27,37,1,1,0,0,d4c94fa447764bdaa15893c0d9fc3669,542279c587d54de0825bf1cc38a47892,04/13/2023 18:43:51G,1681407235,1,0,0
+28,37,1,1,0,0,7ed5f8b0686345ebac633aad0ab1ccdc,d9b0417a05c4458aabd7a1d4673e7232,04/13/2023 18:43:51G,1681407235,1,0,0
+605,1,1,1,3,4,8fe8b1c8959e4a058d10901d4172e0e7,acbc835086a6450faa446f7050cdedb6,04/20/2023 20:41:31G,1682018826,1,0,0
+29,37,1,1,0,0,0b52be42a6a442129a9c8ffb1d799cac,b9178dff7bcd47ac99dd655f98a6af3c,04/13/2023 18:43:51G,1681407235,1,0,0
+30,37,1,1,0,0,f5e03b846dc042cbb0d72e11896ef984,1b83a78f2d464f5e9854bfeefc35d9f7,04/13/2023 18:43:51G,1681407235,1,0,0
+607,1,1,1,1,7,49187b5305514687a5ee9fb599eb9f35,49536a5cfed643089a994b41027f9dd2,04/20/2023 20:41:31G,1682019083,1,0,0
+31,37,1,1,0,0,c41bc316878048f4a1edb789dd9b230f,864a795b668344d0b94f7573c973668b,04/13/2023 18:43:51G,1681407235,1,0,0
+32,37,1,1,0,0,160070c2380a45a0aa9bee6a1c49f61a,dda1c9c4e9b54d3e8d70d4c3e97c54fc,04/13/2023 18:43:51G,1681407235,1,0,0
+33,37,1,1,0,0,830509ec8cef404594b6712f9a1c152d,67ab70158503412cb9c7a4914b621356,04/13/2023 18:43:51G,1681407235,1,0,0
+34,37,1,1,0,0,9ab8fcb558174db0aa85e666880bd904,89827743f7064c3396efd197a29121db,04/13/2023 18:43:51G,1681407235,1,0,0
+35,37,1,1,0,0,0e3722a46ff94edb8f3f68628f62665c,b216fdbffd0a4dd6a0c0573d16bf14fb,04/13/2023 18:43:51G,1681407235,1,0,0
+36,37,1,1,0,0,e16d82e54c6e41cfb5b88d7de66f681c,d86214362e4d4d10aeb16057bc218ec8,04/13/2023 18:43:51G,1681407235,1,0,0
+613,1,1,1,6,4,95c12d1e85f8421e998e707ca19d10c1,5d765d511bab4205b89ace86930e5a53,04/20/2023 20:41:31G,1682019203,1,0,0
+37,37,1,1,0,0,a71a8079ccb549228e1b05377f9834b2,f38693c609df41399721a25762769ce8,04/13/2023 18:43:51G,1681407235,1,0,0
+38,37,1,1,0,0,61f8bd49e08f43c2b3b9e98035aaf6f6,c1e7587f1b114822af5ae330f4cb7b83,04/13/2023 18:43:51G,1681407235,1,0,0
+39,37,1,1,0,0,24f276d2df6e4b7b8d926b14c8e8ed02,feb9d2873aa344daa903829341e60612,04/13/2023 18:43:51G,1681407235,1,0,0
+40,37,1,1,0,0,126ee251c78f4d788cb19d7749f69f6c,c219adb1aadb4fa49beb052a0a4490ee,04/13/2023 18:43:51G,1681407235,1,0,0
+41,37,1,1,0,0,382aac4531d24dd08b31eb2f0361b268,044428a24ea54086a78f3661a07a46da,04/13/2023 18:43:51G,1681407235,1,0,0
+618,28,1,1,0,0,6ed972efbd5f4984b9f8cbfbddb4f66b,60871ac2504d452e9a83916ab345ddc7,04/20/2023 20:41:31G,1682019203,1,0,0
+42,37,1,1,0,0,55e0ca780ea548c7b48c9c8c482c282b,1ec4b2a722a24b378a4372b055c95c8d,04/13/2023 18:43:51G,1681407235,1,0,0
+619,1,1,1,2,8,36bf2e6a31114fdc97b11a45d4e4f5fa,e6e63ef7463045358c24dad587082952,04/20/2023 20:41:31G,1682020191,1,0,0
+43,37,1,1,0,0,02b7fb9859cb446ab225acac3eccda6f,57f2e3bd42bd4e08a1801486dc668ea6,04/13/2023 18:43:51G,1681407235,1,0,0
+44,37,1,1,0,0,d1ba3f613d4e4396a637df52467aa817,ce75bb5c64d04ce4ae44452c129001b8,04/13/2023 18:43:51G,1681407235,1,0,0
+45,37,1,1,0,0,1b9b3e65d77f4a0a97ac09e61bcca22e,02d025d16d2c43c1b6bfdf88659e9d4f,04/13/2023 18:43:51G,1681407235,1,0,0
+622,28,1,1,0,0,f9d78f31861f493a96755c41bc016807,46339bf56eb44baf9432b6c14fd21d87,04/20/2023 20:41:31G,1682020191,1,0,0
+46,37,1,1,0,0,737223b3ff9f40a9af80598d2868a613,836215c36d624cd88b682389c4d11b53,04/13/2023 18:43:51G,1681407235,1,0,0
+47,38,1,1,0,0,467e6374f9cf480faa2e9ac89933975e,9927fe1e276f4cbaaa86cac8237648af,04/13/2023 18:43:51G,1681407235,1,0,0
+624,1,1,1,4,8,c011c5cfc2164f93a6b1db8707718d38,c6a6b7b02d5f40f491096541849bdd5c,04/20/2023 20:41:31G,1682020272,1,0,0
+48,38,1,1,0,0,9bba9c642bf94110a62ea0acfe3655ed,33db4dfd686c4dea8137f2ffdad4002b,04/13/2023 18:43:51G,1681407235,1,0,0
+625,1,1,1,5,8,7d15006439494e0da8eb9f27b99ce5f8,176bed1a1fe14021bc316d7e2335f79c,04/20/2023 20:41:31G,1682020272,1,0,0
+49,38,1,1,0,0,cd021ae6387f44b8a46a1d634c1c69df,de4cc9e4b7854b87b2b78253f053b52d,04/13/2023 18:43:51G,1681407235,1,0,0
+50,38,1,1,0,0,3f44c1874ed343c5b66ac79af7111cde,8a1d1223d6a7443cae2bc779fffa8b3b,04/13/2023 18:43:51G,1681407235,1,0,0
+627,1,1,1,2,9,4f2fe3bc2eeb428d9f4a1099babb4c84,0928deb8c876437e9100f6110798ba72,04/20/2023 20:41:31G,1682020421,1,0,0
+51,38,1,1,0,0,bfe395b0e8d5450aa6d1213e91e6b65c,38f4247863c142b2a3e97dd45ad45887,04/13/2023 18:43:51G,1681407235,1,0,0
+52,38,1,1,0,0,d7e45dfff2e0491a84d833d1ae9ac398,6f8f307d04c141feace5253c9a0786cd,04/13/2023 18:43:51G,1681407235,1,0,0
+53,38,1,1,0,0,96b016784f0e42cebf536530d3ac7238,475dc07a212e44c5bc10b3b7b00915aa,04/13/2023 18:43:51G,1681407235,1,0,0
+54,38,1,1,0,0,06ea12105c1b40bbbdebeb0da0ff8440,b5be2d62b30f4cda8063788ddcd5b516,04/13/2023 18:43:51G,1681407235,1,0,0
+55,38,1,1,0,0,e2388d11dcf246cf82cc0c17317808e4,ab1a4732a3624d8db4feae8729e8d14c,04/13/2023 18:43:51G,1681407235,1,0,0
+632,5,1,1,11,0,eddefdaf362744558352768384748814,6a088f06999a4b5fb72890e514aea205,04/20/2023 20:41:31G,1682022303,1,0,0
+56,38,1,1,0,0,8dc74b40c9d24c54985060f45766059e,5ba2dc2775ce43de9abc407a4d290fab,04/13/2023 18:43:51G,1681407235,1,0,0
+633,41,1,1,0,0,d22eca11b927457a87c56450a6285603,5c7aa9f8b95749a99ecb1a9f48280d7e,04/20/2023 20:41:31G,1682022303,1,0,0
+57,38,1,1,0,0,d3ad1fb7230f48e79a2db631918e2257,8e1cb00319cf4dd4b2a9783e703991c2,04/13/2023 18:43:51G,1681407235,1,0,0
+634,6,1,1,1,11,fba60b4080fc4257bf8dec81796022ba,9b26284df9f441b19f21ddb10863db9c,04/20/2023 20:41:31G,1682022303,1,0,0
+58,38,1,1,0,0,45df6c6fa9274d9688222a84a66032d2,36bb7818a68c44ec84514e323dbc0680,04/13/2023 18:43:51G,1681407235,1,0,0
+635,40,1,1,0,0,e3441749f34f4d438240022f776545f2,3cf4f33623a142a6a16536617c0bbe31,04/20/2023 20:41:31G,1682022303,1,0,0
+59,38,1,1,0,0,a8a63b2bb9d24093b1bf19c1f507df54,e6fe74ec60bd474aa0c1790cdc6175fb,04/13/2023 18:43:51G,1681407235,1,0,0
+636,27,0,1,11,0,340e70e9b06a4cf8bab62f724d1ea6e7,1c6cac8628e24dd3a4216e436897c86c,04/20/2023 20:41:31G,1682022303,1,0,0
+60,38,1,1,0,0,045346538be14418afce3fd280507308,6fbcd9f94e88462b9d992f13b9ca351b,04/13/2023 18:43:51G,1681407235,1,0,0
+637,1,1,1,1,11,56241d4a97a841588e1580bd9809af5e,1c3a1cde21664e17b736abbd9bf57f3b,04/20/2023 20:41:31G,1682022308,1,0,0
+61,38,1,1,0,0,2d51ef8e07104bd98035e7030bf13cf5,d41ccfee812740338205a9e996c09dd5,04/13/2023 18:43:51G,1681407235,1,0,0
+62,38,1,1,0,0,45e28b18cf744462a377dfd2fc4688ba,10e5de84e2e84a2abca8900cb9be023b,04/13/2023 18:43:51G,1681407235,1,0,0
+63,38,1,1,0,0,abbe03d1ec7d4699b888bd3e05efc9c1,e70e3a89e7004d87a3fb8a0b5a822ef9,04/13/2023 18:43:51G,1681407235,1,0,0
+64,38,1,1,0,0,60b0a7d8dab34d19a2c3bc2b76139c87,29db4c13731648108ec0fde0274b96a9,04/13/2023 18:43:51G,1681407235,1,0,0
+65,37,1,1,0,0,833c7245de7249cba84c4970955a0e26,b2e2277e2da545deb74502d8a764434d,04/13/2023 18:43:51G,1681407235,1,0,0
+66,38,1,1,0,0,325b4b793f1f4461b182e6aea021969d,4fe5818be0e04da7b500447fc0011fd5,04/13/2023 18:43:51G,1681407235,1,0,0
+67,38,1,1,0,0,dab9f2eeb8f94ec0b016484753bde241,395554b1e2ce46c8992b01b9690b0de4,04/13/2023 18:43:51G,1681407235,1,0,0
+68,38,1,1,0,0,82e84ffbdb0f4cbcb8e8e9bb7e1ebe22,0d8e1eff957d4a248f9e989a594a6980,04/13/2023 18:43:51G,1681407235,1,0,0
+69,38,1,1,0,0,ad928342b2b644bb8b0f6c1c5becddd4,4cc822d8f99348968b96307a940c3e84,04/13/2023 18:43:51G,1681407235,1,0,0
+646,8,1,1,16,0,5ac65dfe4d2c48d2a51cc901590fa45b,7524a209784d4c11898d06908e3c8e7b,04/20/2023 20:41:31G,1682022386,1,0,0
+70,38,1,1,0,0,73b1bdd044744ceabca6e72ec378f0b0,9a8f97dee9824378bfb29c212bff5d20,04/13/2023 18:43:51G,1681407235,1,0,0
+647,29,1,1,16,0,9e26905fd5ec4d1c98c6fd635bca55d8,2980387f0ddf40cd83149bdee179ea9f,04/20/2023 20:41:31G,1682022386,1,0,0
+71,38,1,1,0,0,7d64d854f15348a999f79aa843f9da8c,b092ed8bd5a048c7a5c3132996ffbd66,04/13/2023 18:43:51G,1681407235,1,0,0
+72,38,1,1,0,0,40cd0a71e40a4d998e6bcf785390ddb0,6439c582b23149dfba80ca92d7db5cb4,04/13/2023 18:43:51G,1681407235,1,0,0
+73,38,1,1,0,0,3250a05d47c24f9eaf49606554baa106,b95388ef9c12450eb872f219f3a0e617,04/13/2023 18:43:51G,1681407235,1,0,0
+74,38,1,1,0,0,1eb93c2e0da948d18ce300910a81e4ef,e05fcef340b04a25ad163e46ba129ad7,04/13/2023 18:43:51G,1681407235,1,0,0
+75,38,1,1,0,0,6828815c70934d7daca121a94b65696c,cf52b7b3c26c40528d0a332148ba40af,04/13/2023 18:43:51G,1681407235,1,0,0
+76,38,1,1,0,0,a7f6822a8a71468a983822dbacacd358,552e2836d73646c5ae0a63e65bd953f3,04/13/2023 18:43:51G,1681407235,1,0,0
+77,38,1,1,0,0,1bc923b694a143c2b103c0b8719a9abc,9915d2d5b6644566a7625bbf90073e65,04/13/2023 18:43:51G,1681407235,1,0,0
+78,38,1,1,0,0,2640d00555844634be4e58949c4740ae,be5936b2fb6240b9a1064d3763d83872,04/13/2023 18:43:51G,1681407235,1,0,0
+655,1,1,1,4,11,9f8894b496ef4ffe8bfd11d36f6afdd4,1d6d8eaf745b446db61c16b989e3c4dd,04/20/2023 20:41:31G,1682022481,1,0,0
+79,38,1,1,0,0,869154f787ab423cb69cf9e48212c1ea,acdcfd9443134884b06c102fee56fc39,04/13/2023 18:43:51G,1681407235,1,0,0
+80,38,1,1,0,0,10c4343bd5fb4e53adc75e7014e83a4b,ff86aff4d4c446bd91d8394463f4db75,04/13/2023 18:43:51G,1681407235,1,0,0
+81,38,1,1,0,0,6a28072aaece4e0d9777c3dae7fa3fd8,e8979bd7e6ea421e89a3816ead15a952,04/13/2023 18:43:51G,1681407235,1,0,0
+658,28,1,1,0,0,c26a0a72502d425194ff56d2a3af4aae,e95571bb05714c9b88f9757f16805be5,04/20/2023 20:41:31G,1682022481,1,0,0
+82,38,1,1,0,0,e6dbafe368e440c8a4c0feec91b442db,90aeb14bb70442eca9a644fa6f059e63,04/13/2023 18:43:51G,1681407235,1,0,0
+659,1,1,1,5,5,c49ae704ee354af1a1e0fc33ef9fd9fb,f75e5fde17da47e5be531c051f12e4c8,04/20/2023 20:41:31G,1682022481,1,0,0
+83,38,1,1,0,0,03985b7106c442e1bcd7859ef507ee86,4a550c377ba34f8a8c9c05a6fa7600bb,04/13/2023 18:43:51G,1681407235,1,0,0
+660,26,1,1,15,0,cc24e57abe7d4c5ab889fc9bac50d7fb,b21e8ab96a294f0fa622f23bda0684bc,04/20/2023 20:41:31G,1682022481,1,0,0
+84,38,1,1,0,0,18253bda5c494878b45d45d24c91d0b5,d3a6699753794717abb4e5aef4c1d6bd,04/13/2023 18:43:51G,1681407235,1,0,0
+661,1,1,1,3,7,b18160adcd164e33b21b2783da14ed0a,42f95b4e5ee54169ad6e154caca594ef,04/20/2023 20:41:31G,1682022573,1,0,0
+85,38,1,1,0,0,2352e0fee72349bba63668a98bf4e6bb,26c0c1f805824bff80b1c3bb6d031471,04/13/2023 18:43:51G,1681407235,1,0,0
+86,38,1,1,0,0,c520f5336284494bbe13969f68348c7c,021db069b95e4f25b13caf3e0340380e,04/13/2023 18:43:51G,1681407235,1,0,0
+87,38,1,1,0,0,7b920799bcf74a298ddeae0cf369b8ff,4fb3dc7cf6b642f49e9bac1fa258544d,04/13/2023 18:43:51G,1681407235,1,0,0
+664,28,1,1,0,0,fff2e71abd4f403b9be7c40779caeb9e,35f4a6b6ba604deba6ca212ae1a57444,04/20/2023 20:41:31G,1682022573,1,0,0
+88,38,1,1,0,0,340bb354dba841e4a4f89ff6e509f669,40d556acb1d9439897999b5b5b9eee9c,04/13/2023 18:43:51G,1681407235,1,0,0
+665,1,1,1,8,4,045d533b28d44d3d95e54d846dfc7cdc,283c7ec0f7ff4af2819af94a13f98274,04/20/2023 20:41:31G,1682022573,1,0,0
+89,38,1,1,0,0,c7cec11b124f4652acc19a07b323d2f5,2065a361eed84e16b95891a499e68dc5,04/13/2023 18:43:51G,1681407235,1,0,0
+666,26,1,1,16,0,0523a0a0d4ec4bd68e18c4a39899607b,a853708574214ec391903e9bd0f292d1,04/20/2023 20:41:31G,1682022573,1,0,0
+90,38,1,1,0,0,c1b127977953481287b9a651c79cd7b0,6f324f7f6d054fbd90c50e0ff9aa4c1b,04/13/2023 18:43:51G,1681407235,1,0,0
+667,1,1,1,3,9,a3feb7e8c71348979e87dee071e60fe8,b0545bba4c024bc482a219d1afaebfd6,04/20/2023 20:41:31G,1682022602,1,0,0
+91,38,1,1,0,0,3026468cb65f4e1e8447eee06ea48ab1,01cb67a8db82454783487811006fe92a,04/13/2023 18:43:51G,1681407235,1,0,0
+92,38,1,1,0,0,ff1cc275dc34420597d0169092a2decd,e2aac270c6dc434bbf6377a9cf461f2e,04/13/2023 18:43:51G,1681407235,1,0,0
+93,38,1,1,0,0,2e03ad62b46e4dbabd62d0afd0abafae,423716ddf39c4fe5979a06268af89d95,04/13/2023 18:43:51G,1681407235,1,0,0
+670,28,1,1,0,0,01b213d615874032a1b3fc555a0af44d,12183fbaf069495ab59c68cde9477f9c,04/20/2023 20:41:31G,1682022602,1,0,0
+94,38,1,1,0,0,edb2180e9c814d59ad5e7cbdd110d9f0,e99f7b35f3054740b72cd4becd4e3151,04/13/2023 18:43:51G,1681407235,1,0,0
+671,1,1,1,7,8,acfe26b46abc407eb2c8a776412dcf21,abaf638571c04dcea35ff41ddaec6310,04/20/2023 20:41:31G,1682022602,1,0,0
+95,38,1,1,0,0,6793a98fbb7e4062b5c870d4642fb730,bfd585dc72084eccb43f20f7394b4324,04/13/2023 18:43:51G,1681407235,1,0,0
+672,26,1,1,17,0,5a0a7c56448b4bd39e00a5e5686fa5f6,1ffb01afee1d4502884e3e25d8d2cdd4,04/20/2023 20:41:31G,1682022602,1,0,0
+96,37,1,1,0,0,964356802b594cca8b4eabfdbe8606fe,d758b64abb234cfd839f575260540755,04/13/2023 18:43:51G,1681407235,1,0,0
+97,37,1,1,0,0,027a732a6ee24b3986c777c5c5b5b6a7,f25103a0c6f74b499848dcd571ae2d8e,04/13/2023 18:43:51G,1681407235,1,0,0
+98,38,1,1,0,0,739f62744b91408b9a80de84520eec39,36c625b281d04f8e9d64f3bbe3282496,04/13/2023 18:43:51G,1681407235,1,0,0
+99,38,1,1,0,0,6faf860d41ab4c11bb6d8caa15e7834b,6b04527d5a8143cdbb4c68a6a3be1273,04/13/2023 18:43:51G,1681407235,1,0,0
+100,38,1,1,0,0,66f137a735f04868ae578508460124d7,7f1ef28db7044ce390f1413f47a40c62,04/13/2023 18:43:51G,1681407235,1,0,0
+101,38,1,1,0,0,cf5abf365368497c9ea4a9dd80288504,4eb02d9aa75147dbb336a709e0c53e28,04/13/2023 18:43:51G,1681407235,1,0,0
+102,38,1,1,0,0,94da440bb5784804b4075302b10d4dba,5373dd1f63124be0806dc0cfaae8607c,04/13/2023 18:43:51G,1681407235,1,0,0
+103,38,1,1,0,0,c2979e9c435f43a88458f1ea7d016687,deb0910a101e45bc9e253d9ac4c76f1f,04/13/2023 18:43:51G,1681407235,1,0,0
+104,38,1,1,0,0,6932659758cd49dc9e3ae9a538a927cb,8450fe9ec21742aba70e0bc8d14c2a2a,04/13/2023 18:43:51G,1681407235,1,0,0
+105,38,1,1,0,0,dabcd3c4c6a44b84a1f4d14beec963da,8083bea3604841a0ae8a4f6bd8b5be57,04/13/2023 18:43:51G,1681407235,1,0,0
+106,37,1,1,0,0,03fb097f311044928aa13323802e5522,4dd74582fccd4775b632acb12034aad4,04/13/2023 18:43:51G,1681407235,1,0,0
+107,37,1,1,0,0,d71b9a64a2974af0ac5e8092000007e2,10cc6f546b9f4448b5221d36289948fa,04/13/2023 18:43:51G,1681407235,1,0,0
+108,37,1,1,0,0,c2df3007bbb5428d9ae0e3c7ff152abb,0b464c6506b94fa198db0c97ec17d782,04/13/2023 18:43:51G,1681407235,1,0,0
+109,37,1,1,0,0,dd9915d32fcb4796810052b6cb803937,271e0f80897c4463a00c2663ca13e075,04/13/2023 18:43:51G,1681407235,1,0,0
+110,37,1,1,0,0,9d144b6be8e54a919891525409be1e55,d001869036cd4e908ae52871fa6a37a7,04/13/2023 18:43:51G,1681407235,1,0,0
+111,58,0,2,1,0,9772e1d2621345c8b69b00e0aaf94303,ca62c46ed55e407c929f94336b92a1f8,04/13/2023 18:43:51G,1681407235,1,0,0
+112,59,0,2,2,0,11962a8259a140a6ba97deac67073551,a02e899dbffe4a349601e64f5005adcb,04/13/2023 18:43:51G,1681407235,1,0,0
+113,59,0,2,3,0,7ac2634781854c4980356262c055d7f1,29da725481be43198e8376b27cec1e72,04/13/2023 18:43:51G,1681407235,1,0,0
+114,59,0,2,4,0,686f9698e3504dc49fe0405f790de288,113569cf9e1940cabe496c532404a299,04/13/2023 18:43:51G,1681407235,1,0,0
+115,59,0,2,5,0,4ac64ba846484b61ba04fd74245f5e91,5d9b21afca3d45caa709682d9375ccce,04/13/2023 18:43:51G,1681407235,1,0,0
+116,5,1,1,1,0,db6342a3021645f5abd808dcc86dcc85,b3488e88012d45f7b83d76224cbbb0fd,04/13/2023 18:43:51G,1681407241,1,0,0
+117,41,1,1,0,0,643cdad65d534cd4bbb2517fecdcd9d4,8b7088fe49c741a9aabd076d9c67ccc7,04/13/2023 18:43:51G,1681407241,1,0,0
+118,6,1,1,1,1,e6f88a8c210348169a0589891bbe1f5f,34da7f8ca8e54bf7a7255404a92d77e7,04/13/2023 18:43:51G,1681407241,1,0,0
+119,40,1,1,0,0,6bbb7dd85fca44b59187e6ce1964fd4a,65b7f524e1224e13a3998d15374fadb7,04/13/2023 18:43:51G,1681407241,1,0,0
+120,27,0,1,1,0,27d69ee1293943faa89f6b89719524a7,5e2a85f8839a4b3d8bdc5d528300925a,04/13/2023 18:43:51G,1681407241,1,0,0
+702,37,5,1,0,0,0557b628ac8245ca9cbd67506606995c,2cf6b5c461c8473ca4e82058eb53226c,04/20/2023 20:49:09G,1682023404,1,0,0
+703,37,5,1,0,0,913574e641ef4a0786c76943e3dd145c,a5cf305a13a64ef1a158a0fc030a0bd7,04/20/2023 20:49:09G,1682023404,1,0,0
+704,37,5,1,0,0,6a13bad41c8c44eba9235f6070e0e803,604c4362a79648f887c2d0ac068b4fa3,04/20/2023 20:49:09G,1682023404,1,0,0
+705,37,5,1,0,0,d92f7c629e42410d84316c38cce6c1c7,2f5973340d5e4a6da6160b0a38953975,04/20/2023 20:49:09G,1682023404,1,0,0
+706,37,5,1,0,0,1f8a5917ccab498d8269f86429f81866,729a933dc26149d58d263cf2fa9d71e6,04/20/2023 20:49:09G,1682023404,1,0,0
+707,37,5,1,0,0,5ab736e30f2f498ab3fd31987d548522,6cfa0e761e204a669aca4bcf26d507ef,04/20/2023 20:49:09G,1682023404,1,0,0
+708,37,5,1,0,0,2572699ff38a4a20989cd7aeec566ffb,2505ea83104c4feca3b411614ceb5e68,04/20/2023 20:49:09G,1682023404,1,0,0
+709,37,5,1,0,0,9f64930ed1384710a99caee4efb83b66,1669bca185524da3b77615f6ae21bc8a,04/20/2023 20:49:09G,1682023404,1,0,0
+713,37,5,1,0,0,1dae49d27b0740d8a69bdca74f49f5f2,1f83b3f0127b440695f57ffdc91b1702,04/20/2023 20:49:09G,1682023404,1,0,0
+714,37,5,1,0,0,84d578111d614361b1f267b042a20db5,50aa630042054d83821ddb247ad8da60,04/20/2023 20:49:09G,1682023404,1,0,0
+724,38,5,1,0,0,b6b15c186be24c0f8e6477bd3ef3d506,e35852597f2543a7aef33201b139bdc8,04/20/2023 20:49:09G,1682023404,1,0,0
+725,38,5,1,0,0,681ccf712ee64d9eacbf765d5e952ae4,07c3d936cf0f46c5b57dce901a9c11c3,04/20/2023 20:49:09G,1682023404,1,0,0
+726,38,5,1,0,0,8d2882a987b74464bded5d9a56f638d7,a7b6040433f24f468722ba469b6cdf7a,04/20/2023 20:49:09G,1682023404,1,0,0
+727,38,5,1,0,0,790e1ebc84c64737af8db43423a30076,2bbf300498bf49bd8b8a7dbb8e332347,04/20/2023 20:49:09G,1682023404,1,0,0
+728,38,5,1,0,0,baf018086100489ca84442d5cd226c52,00af8845302144de99252ecea60fe6ea,04/20/2023 20:49:09G,1682023404,1,0,0
+729,38,5,1,0,0,02733d49181446ddbf3518438406d079,b2b8b25af3234172b6da1f18edfbaed1,04/20/2023 20:49:09G,1682023404,1,0,0
+730,38,5,1,0,0,a20d17f9cfef4447bea2f7ee5b5e3905,c58b6c0a87ff4b2fb86c62f732ac0b28,04/20/2023 20:49:09G,1682023404,1,0,0
+731,38,5,1,0,0,389adebcb5b045b39899873b7c85bebd,f390cf300063442dad68a57e5f9f8988,04/20/2023 20:49:09G,1682023404,1,0,0
+155,37,2,1,0,0,ac1d7899ba3540758e53ca685db035e9,64d072ddcde245fba62c198c01974193,04/13/2023 18:43:51G,1681407266,1,0,0
+156,37,2,1,0,0,d1d990497b004b7fb8b179476b5068d8,dcb26d685a8149ee96e7be3ed9f8eaf6,04/13/2023 18:43:51G,1681407266,1,0,0
+157,37,2,1,0,0,65e868014fb043748e81c26e080d1374,0567539aa4c94d1e9c54a1c9cc872b85,04/13/2023 18:43:51G,1681407266,1,0,0
+158,37,2,1,0,0,71fb84c5d4cb463eb393f56ca4199fea,e343846483e747e4a2956122e62a242d,04/13/2023 18:43:51G,1681407266,1,0,0
+735,37,5,1,0,0,6ccf523b789c40a1b1ae7793908091c6,9415bff561a343aa9af95b5b71145554,04/20/2023 20:49:09G,1682023404,1,0,0
+159,37,2,1,0,0,8689e7881c73461bbde0cc9069fc0144,a0741e839f024c91ba30c3ef797fc679,04/13/2023 18:43:51G,1681407266,1,0,0
+736,38,5,1,0,0,67a4c95e545c4b4a9e6a638b081f1c97,a9c4969f771248a19362c42af199c2de,04/20/2023 20:49:09G,1682023404,1,0,0
+160,37,2,1,0,0,78fe8971744c480bb51fcdf7b41e83bc,4123112c7d99495fa5ae7392b8968b8f,04/13/2023 18:43:51G,1681407266,1,0,0
+737,38,5,1,0,0,4e73a93b29254218aec64c2c152ab9ff,16b3f7eb5961439897fc3f60a9155cef,04/20/2023 20:49:09G,1682023404,1,0,0
+161,37,2,1,0,0,cf53958b926e4ddcbfd7643c1deef7ff,1b713ae62d6e4ec297790d6c9c6aeb30,04/13/2023 18:43:51G,1681407266,1,0,0
+738,38,5,1,0,0,335f8e46bfb54f68a3277934b6bd55a5,793257f18a0c44a584ccd278d623cdc4,04/20/2023 20:49:09G,1682023404,1,0,0
+162,37,2,1,0,0,2d81c2016feb4d1982ffdc68d114ad2e,6ce31ced039b441b899e20ffa798b359,04/13/2023 18:43:51G,1681407266,1,0,0
+166,37,2,1,0,0,3b706f49a2c04c47aac2235264309525,decd0d6206f24645b657a1a64ca86440,04/13/2023 18:43:51G,1681407266,1,0,0
+167,37,2,1,0,0,23c419a75e334530958d024a7fea0020,47f0c76a4ba448b3868f6a9a6d410970,04/13/2023 18:43:51G,1681407266,1,0,0
+747,38,5,1,0,0,b36f6025f3114708b07e37de5ba06fd3,6a63f036874f482999f8a8525b049094,04/20/2023 20:49:09G,1682023404,1,0,0
+177,38,2,1,0,0,c49970020a2c49ff935e0e1eb7b6edef,3c4b76bda23045ae9b39f3494b3f3e02,04/13/2023 18:43:51G,1681407266,1,0,0
+178,38,2,1,0,0,765553c7dd994b1cbf5424c8720911de,5f3e6a51f5b54033ba025ada5b23300c,04/13/2023 18:43:51G,1681407266,1,0,0
+179,38,2,1,0,0,733e06f57c324cdbbffbdd7f2577739e,0566e073e6194e13a5d0f06e2ba90810,04/13/2023 18:43:51G,1681407266,1,0,0
+180,38,2,1,0,0,121a11afb2ef4ccbae3af6212b6727af,5507238881914824842227511c23c947,04/13/2023 18:43:51G,1681407266,1,0,0
+181,38,2,1,0,0,4691e458af6a4bd29d6b72ae03c9af5d,fe347aff4a5441dca1bd56943f87f098,04/13/2023 18:43:51G,1681407266,1,0,0
+182,38,2,1,0,0,e8cd28f3faaf4ea282fe98cfb6815f0c,c722e4c8740344f78a9391855231015d,04/13/2023 18:43:51G,1681407266,1,0,0
+183,38,2,1,0,0,7d673b160dc143bca295b66f48be0deb,c258462a16814be59ddf1ba3e580b08f,04/13/2023 18:43:51G,1681407266,1,0,0
+184,38,2,1,0,0,bef20dbd533844108854480c1e953efd,28bcb989c5f84aed8b685a8a28d90da8,04/13/2023 18:43:51G,1681407266,1,0,0
+761,38,5,1,0,0,3826b60da16d4106a4ad9d8dfd16af40,f8c5a6fb29c846f1a19dd9f3b74ed361,04/20/2023 20:49:09G,1682023404,1,0,0
+762,38,5,1,0,0,c7f89c4689d0424f8fa8cce6cf530f81,96bd620cb25143ba83b0f59db4ba7229,04/20/2023 20:49:09G,1682023404,1,0,0
+763,38,5,1,0,0,3118a8b900054daf85aa0adda1f5d7d9,b3f19ffeb05d45dab6f10fe9458d271e,04/20/2023 20:49:09G,1682023404,1,0,0
+764,38,5,1,0,0,aa89cbdf72c547fe86f9e0b6731e2f07,e0f0ce0030804700a15a4181d69e9ec8,04/20/2023 20:49:09G,1682023404,1,0,0
+188,37,2,1,0,0,b93496a4798a412ea3de19338a407126,287e0e6f8d23402082df985594908a46,04/13/2023 18:43:51G,1681407266,1,0,0
+765,38,5,1,0,0,6d4e8c59571a459186c24c278bbb89a1,82d58220067c4085a283219e43471e37,04/20/2023 20:49:09G,1682023404,1,0,0
+189,38,2,1,0,0,86b97bdd13184037a29a753c2600a037,e605d81ece4f49b0a90408b2f50ff966,04/13/2023 18:43:51G,1681407266,1,0,0
+766,37,5,1,0,0,3de9d1084b3b4e26abed32c4e9fca464,11459cbe35fc4773858cbcd6ca0669d2,04/20/2023 20:49:09G,1682023404,1,0,0
+190,38,2,1,0,0,8b62a924ac384fd48c76188a764edbeb,5189b09296ef4bb6b3f82f27d87a96c9,04/13/2023 18:43:51G,1681407266,1,0,0
+767,37,5,1,0,0,f6a7c4c4bb614ef58bf4d7d45022684d,40439a5bec4b4428a048723b4eebc079,04/20/2023 20:49:09G,1682023404,1,0,0
+191,38,2,1,0,0,ac40192aedff48159fdd2cfa7ef02892,9d70087d272b4ad9b13e99482599d7aa,04/13/2023 18:43:51G,1681407266,1,0,0
+768,38,5,1,0,0,2fc30fdcd64242daaddf2de35abdaf83,e00ef4f307c44dbbbbb443cb73abf8b4,04/20/2023 20:49:09G,1682023404,1,0,0
+769,38,5,1,0,0,f5139d6b77ad4853a4dc73208cb8b237,f28d494b44cc49a9b8167faec53745ce,04/20/2023 20:49:09G,1682023404,1,0,0
+770,38,5,1,0,0,5087939ccc5d445b99f02b052c76ef64,ac32200d33514769bb43383620aaff0a,04/20/2023 20:49:09G,1682023404,1,0,0
+771,38,5,1,0,0,215bbeaade2047f49afa911792a8cddf,c9346ed8de884f0ab7373f76f8818fcb,04/20/2023 20:49:09G,1682023404,1,0,0
+772,38,5,1,0,0,27fbffb62c5947cbb83b73cac37fbe35,9735c491d33d48a6a4f5b13dd11e0c87,04/20/2023 20:49:09G,1682023404,1,0,0
+773,38,5,1,0,0,d5622bd9c12f4b78bcf4a6854a5de62b,d296ef7c369c440c836cf500a0cc9984,04/20/2023 20:49:09G,1682023404,1,0,0
+774,38,5,1,0,0,534a1f539c07494db006099ce61e94be,3e39125c42f84fcfa4b8053ef0d0d65e,04/20/2023 20:49:09G,1682023404,1,0,0
+775,38,5,1,0,0,2ebd1ab1a9424d8083189640d4ffb4f1,697417da061041f28880c340ab396577,04/20/2023 20:49:09G,1682023404,1,0,0
+776,37,5,1,0,0,ea76312ad9ea4f83b0484abb977e7a85,fe10170d178849d591182e286bf99a8f,04/20/2023 20:49:09G,1682023404,1,0,0
+200,38,2,1,0,0,9543bda93df545348d800448628c9d53,e29ca639a409494496272e09db00976c,04/13/2023 18:43:51G,1681407266,1,0,0
+777,37,5,1,0,0,07d00f7a6d1347c8b2169a1a49df1cdc,3e97a34d7ea34745bd9a0cd67090b89c,04/20/2023 20:49:09G,1682023404,1,0,0
+778,37,5,1,0,0,e1b6b4df8bb643aa8313e91fc5fa534f,151a8660638044a89ba8be98336c0d3f,04/20/2023 20:49:09G,1682023404,1,0,0
+779,37,5,1,0,0,29ad53e3587d4bcb9407ab59ad8d07ab,ae43e01756614b549101f4fa1a1840eb,04/20/2023 20:49:09G,1682023404,1,0,0
+780,37,5,1,0,0,f1c599499615434e9c8a111f277bbdba,e111c61f4f7f44d88fd62bd2bfa6ddce,04/20/2023 20:49:09G,1682023404,1,0,0
+214,38,2,1,0,0,5784bf5c469f450e812959ca136980db,b09acbd5f5fe46d5b6ba90a41206a11a,04/13/2023 18:43:51G,1681407266,1,0,0
+215,38,2,1,0,0,29fd2a8f7c9a488fab8ed739e24bc41d,dbe7e75f652147d58bf29c73c04b720c,04/13/2023 18:43:51G,1681407266,1,0,0
+216,38,2,1,0,0,4877bde51eec4131ba0007a16aed8e90,46ac9ac4d9dd4a739842e88705ca54d0,04/13/2023 18:43:51G,1681407266,1,0,0
+217,38,2,1,0,0,c6033e4a4e6244d2b1728064ab4b0b29,5a5093d4cd7246e3b35eff44be148906,04/13/2023 18:43:51G,1681407266,1,0,0
+218,38,2,1,0,0,484dc402b04048c7aa2831ff2d17b124,3e8905462727440085ac2766e048e90d,04/13/2023 18:43:51G,1681407266,1,0,0
+219,37,2,1,0,0,5452d4ad84424c2ab7e5145a97700821,08b1ef32d94247b7922a188ac6265a50,04/13/2023 18:43:51G,1681407266,1,0,0
+220,37,2,1,0,0,de224ffd1f364453873dd120d80f54de,84aeec2671d149e9a3e4a86b091281d1,04/13/2023 18:43:51G,1681407266,1,0,0
+221,38,2,1,0,0,415d494fdc284bd898630adb3787a4ad,c644486002b04decb7274924e1522b44,04/13/2023 18:43:51G,1681407266,1,0,0
+222,38,2,1,0,0,d35a6ebc8c1044298a5d3d525112f372,d371f10a2bbf43a8a0f2de0122c78e4b,04/13/2023 18:43:51G,1681407266,1,0,0
+223,38,2,1,0,0,25b47ccc22904a2387df55b4e1b318cd,95d607df33904edfad154abb0bc17846,04/13/2023 18:43:51G,1681407266,1,0,0
+224,38,2,1,0,0,619d4ef76254438587a8b49e2d9621c5,37486ab489b54aa8b4b5ff5666d0f395,04/13/2023 18:43:51G,1681407266,1,0,0
+225,38,2,1,0,0,090982a3a02648dcb0c8c23be7feb856,cc24e96d300945188cb0b4ae91b7dff0,04/13/2023 18:43:51G,1681407266,1,0,0
+226,38,2,1,0,0,2fa25dcc7f2341e6bea529f23bf623e3,a8a6325bb74442edbc656e8f444974f0,04/13/2023 18:43:51G,1681407266,1,0,0
+227,38,2,1,0,0,2ad45703cbd04684809cf06fdb3bd358,712e2912bc5b4f6ba6416704d36180fe,04/13/2023 18:43:51G,1681407266,1,0,0
+228,38,2,1,0,0,b1a810b18f134fa7a683481ce1087ee9,6e7da7b94bfa4a0a9d39f10202171967,04/13/2023 18:43:51G,1681407266,1,0,0
+229,37,2,1,0,0,291f61c15f764a9baa572964aa4d7421,caeedb746b2d435e93bde84ba86554c7,04/13/2023 18:43:51G,1681407266,1,0,0
+230,37,2,1,0,0,e5403de2ca9c40298083664ee561f2cd,3f309b253ad349bb93f7d831f7570d3c,04/13/2023 18:43:51G,1681407266,1,0,0
+231,37,2,1,0,0,c5c78e0ab933457b8eb3d1f06bbcb1ac,7ffd1b45c0c04a7ba34cbf92cdaea1fd,04/13/2023 18:43:51G,1681407266,1,0,0
+232,37,2,1,0,0,b3f94546e31f4ab1a0cb1191463971a6,d2fdcf6b48a4470da0e26b8df9637f4a,04/13/2023 18:43:51G,1681407266,1,0,0
+233,37,2,1,0,0,17dd9579920040eba18ea863c33c2888,2e295564ae164a13b21f73d556234a8a,04/13/2023 18:43:51G,1681407266,1,0,0
+247,5,1,1,3,0,03df02660f2b4e82bb76ba767b70a64b,04f7261e3a0f4c7eb898524ddf4dced0,04/13/2023 18:43:51G,1681407267,1,0,0
+248,27,0,1,3,0,9b4fcc57f47a44db896e67a64500507b,c1e9add03a12497980274abb22b50c5a,04/13/2023 18:43:51G,1681407267,1,0,0
+249,6,1,1,1,3,0fd033009b5348c080117d2d747a6b94,19475ce1a5634be7ba3480e1474446b3,04/13/2023 18:43:51G,1681407267,1,0,0
+250,40,1,1,0,0,147fafb82249410b97e49189db76c9ce,abc750dac07e46c0878302b36083f0d8,04/13/2023 18:43:51G,1681407267,1,0,0
+251,5,1,1,4,0,118d28025d0b495b9366ecd6300cb641,4deb62108b284717a8a37854c4d397a8,04/13/2023 18:43:51G,1681407268,1,0,0
+252,27,0,1,4,0,b9384415a0be42c58011e41143033138,9ab27f082b6046c5a98b2e59ae8c4d76,04/13/2023 18:43:51G,1681407268,1,0,0
+253,6,1,1,1,4,4c5dbc8dabe24979a0b12fcf06a5854e,adaa788b53994121863f5b5742a19f1b,04/13/2023 18:43:51G,1681407268,1,0,0
+254,40,1,1,0,0,1ac5029a04284b15bdd72db8f4ef6d62,8274840fda794a20bdcea17d38dfd78f,04/13/2023 18:43:51G,1681407268,1,0,0
+255,5,1,1,5,0,fd7fb491e52f4773bbd789d8ee6b8db2,923caaa6db084f1eb413e0f8a5300272,04/13/2023 18:43:51G,1681407269,1,0,0
+256,27,0,1,5,0,a005d5ff18e84456b7bcf15d8f32ee23,06794bb96d8d4ab4aaa3ecbd6df3b426,04/13/2023 18:43:51G,1681407269,1,0,0
+257,6,1,1,1,5,13bbb6f2aac94356a6cbbee3143039c7,ded3efbfc0194176ba2f344e79449b89,04/13/2023 18:43:51G,1681407269,1,0,0
+258,40,1,1,0,0,5bf9c9fe6d544cb4ba17cd38494f3d23,dca3a0af274c46edb8e40479a848cdd9,04/13/2023 18:43:51G,1681407269,1,0,0
+259,8,1,1,1,0,c80ec1a6681747668ffa158cadda06b3,e37862ce394c4a808f4252b7b28bbcbd,04/13/2023 18:43:51G,1681407641,1,0,0
+261,8,1,1,2,0,fc089f93b62d48ef902deee55665dafe,e110771e7d694075b30875b463b54ea4,04/13/2023 18:43:51G,1681407645,1,0,0
+262,29,1,1,2,0,8efaca054c034c3aad40bc8e360afd5b,e32c9fa7d6d5494eb6152ba133e594eb,04/13/2023 18:43:51G,1681407645,1,0,0
+292,37,3,1,0,0,3f5b90c2254d43a7b16336af665f2225,ee036e7a5cc245698dd7a11b68b8f5fa,04/13/2023 18:43:51G,1681408715,1,0,0
+293,37,3,1,0,0,48601f0a3601447fa33c75d5c3b3d15c,6b284c33deb24bc89f7be407b1a939a3,04/13/2023 18:43:51G,1681408715,1,0,0
+294,37,3,1,0,0,b57792fe5ef441fa9ad132e15e567967,1fb94800f5a24d3793a1ec184380b040,04/13/2023 18:43:51G,1681408715,1,0,0
+295,37,3,1,0,0,d06e28bb320148daadf4055702eefcdb,9f7a2e96a572400b870f645d981c70c8,04/13/2023 18:43:51G,1681408715,1,0,0
+296,37,3,1,0,0,a16189beb8484f5fb164e02a01245ce1,4d83c88314934d5aaaba430a58631fe0,04/13/2023 18:43:51G,1681408715,1,0,0
+297,37,3,1,0,0,1d6754f5526046869b40285b94059383,53768278e8c0403da2c39be25c4701ae,04/13/2023 18:43:51G,1681408715,1,0,0
+298,37,3,1,0,0,6acdb414d6654a93ac32eec8fe0af2d1,7b4c47eb5e734ca7bf41f2c3f3d41da0,04/13/2023 18:43:51G,1681408715,1,0,0
+299,37,3,1,0,0,ea470dbde6d04827affe18d0942cc699,a1780be44240429f9dbda594a5610922,04/13/2023 18:43:51G,1681408715,1,0,0
+303,37,3,1,0,0,ca1910fbdb3a4f40a2de941f32666875,b8e4c3ae73f9484db6eb544170522e35,04/13/2023 18:43:51G,1681408715,1,0,0
+304,37,3,1,0,0,434fb5f436c849528c65a9d595579286,73d28d491fe74ee2871a9d2956fae6ba,04/13/2023 18:43:51G,1681408715,1,0,0
+314,38,3,1,0,0,8594d1d8601b4b5d9dbbe31c2698867e,98a941e93fe84a91821b9c6aa99bb056,04/13/2023 18:43:51G,1681408715,1,0,0
+315,38,3,1,0,0,b526a41a2b9b4972867c1c53e4150c4f,6d14532a481c473eb04ac54b50fe9b5f,04/13/2023 18:43:51G,1681408715,1,0,0
+316,38,3,1,0,0,47b0fffb2cb64a5581f6241510e78d40,dc1d70d780cc4f9590f9f7c77df26208,04/13/2023 18:43:51G,1681408715,1,0,0
+317,38,3,1,0,0,06bc8ae56f11453d966837f22a3ec7e1,612ec3b16eb84aec9ef3149b8c2b1eb2,04/13/2023 18:43:51G,1681408715,1,0,0
+318,38,3,1,0,0,2488030837cb427698d045a6885d7f32,91d8116671994e4b8f09ef27bde61df9,04/13/2023 18:43:51G,1681408715,1,0,0
+319,38,3,1,0,0,a55d52c776b746abba5729fc16e37a25,ec0740f4505c4f6f94755d4aa6427892,04/13/2023 18:43:51G,1681408715,1,0,0
+320,38,3,1,0,0,b2b06bacf43242b3b238dc47f4782c87,2901a2e2146f41419bc8ca7f53d49a8a,04/13/2023 18:43:51G,1681408715,1,0,0
+321,38,3,1,0,0,469341731b3a45a69b1f10f635c48988,7e774307b03d4308a3b2084e46c3b204,04/13/2023 18:43:51G,1681408715,1,0,0
+325,37,3,1,0,0,0aec213c07b54119add289d9a5f58d4c,26c8782c60514378982e2335102b5bf3,04/13/2023 18:43:51G,1681408715,1,0,0
+326,38,3,1,0,0,ab263a97a28d499db0500a84d0eb9bf0,ae23af26904d4de78ff8c466c5e239c7,04/13/2023 18:43:51G,1681408715,1,0,0
+327,38,3,1,0,0,27bbb98d39324f11a2c8fbfabdcf32bf,cc6c05efd51b4de281398cd129e147e1,04/13/2023 18:43:51G,1681408715,1,0,0
+328,38,3,1,0,0,1f21ec2ec8f441a6822d7b27a0c46c13,86bb73d280c44bd999b9460ed32f32c4,04/13/2023 18:43:51G,1681408715,1,0,0
+337,38,3,1,0,0,a7e81431f6434e20a67e02132284aeb8,bfb152640aac4dedb34cab2009d12fad,04/13/2023 18:43:51G,1681408715,1,0,0
+351,38,3,1,0,0,a5ecc0236d6d429cbe8df76eed6f2cfd,1bd4b367ede84f1aa2fa86feb2e4cc16,04/13/2023 18:43:51G,1681408715,1,0,0
+352,38,3,1,0,0,84a7ed700e43429da8bbf2cd6c2fa788,3aae20043cc74fc3ae9a8bcebdaf4dd1,04/13/2023 18:43:51G,1681408715,1,0,0
+353,38,3,1,0,0,68f0c34f728d4552b59d89e81f326a1a,906fc8b2aac146ef9276891bc2b1a1f8,04/13/2023 18:43:51G,1681408715,1,0,0
+354,38,3,1,0,0,5343d13ea2df4cafaa06d9123dfe8d35,49b9980621c242288ed85464010a37ac,04/13/2023 18:43:51G,1681408715,1,0,0
+355,38,3,1,0,0,b66f9fea9b3b4b6b82c3d84c3f16c34c,a2c5787ce25b4f4281ba5ef046d5493d,04/13/2023 18:43:51G,1681408715,1,0,0
+356,37,3,1,0,0,e78b5e54e05a4cb5badd359b71e2c409,95736b9140a94a70bd567678c8e3580b,04/13/2023 18:43:51G,1681408715,1,0,0
+357,37,3,1,0,0,616206016e174a4098e507f350cc778e,dcc199b3c2804e0a91710cdcab1a8079,04/13/2023 18:43:51G,1681408715,1,0,0
+358,38,3,1,0,0,27f370f4e482479ba6fb7d0e00ba39d3,2925b741dfc0491dadd31420900daab8,04/13/2023 18:43:51G,1681408715,1,0,0
+935,37,6,1,0,0,02a8d9724c8f4cb8b2f6758b5b93cd2d,c4beb74968d647a98fa8c99b83471fcf,04/20/2023 21:06:54G,1682023775,1,0,0
+359,38,3,1,0,0,d0dd4bdc066d4dba9d4d72a49828eeb1,199f5a8643714257923142ab13c78669,04/13/2023 18:43:51G,1681408715,1,0,0
+936,37,6,1,0,0,73b70b8e8ad6418b8f54ab4fc491d756,25b1fd64450f4b8fb2b5b39e90b5319d,04/20/2023 21:06:54G,1682023775,1,0,0
+360,38,3,1,0,0,ed4ec317acfa40759c9975059ea52581,50435dfb429e402c97689f5e076bbb4a,04/13/2023 18:43:51G,1681408715,1,0,0
+937,37,6,1,0,0,5cc32916fb7c4dcd974db56404fef281,bd95d5a5c4284e2c98cb3733a4593cc7,04/20/2023 21:06:54G,1682023775,1,0,0
+361,38,3,1,0,0,b67b05df697342879696b902011d6a0c,f527bab75a5a460fac6eed28117a59c1,04/13/2023 18:43:51G,1681408715,1,0,0
+938,37,6,1,0,0,2f132bc48d254f4dafeb0bfc43858620,a2e2dae08c0c432cb893c0d7944590f8,04/20/2023 21:06:54G,1682023775,1,0,0
+362,38,3,1,0,0,7aa18f2675b148fb91e19a1ee790ea3c,a683528532c645d586ea9eaadb47a5be,04/13/2023 18:43:51G,1681408715,1,0,0
+939,37,6,1,0,0,b712e503a0314b4e9f7c584f1ae514a9,90362749cf0b432586f342d89f24e1cc,04/20/2023 21:06:54G,1682023775,1,0,0
+363,38,3,1,0,0,d64b996d0ee04e1088acace95d9059f2,dedf2024aa204e8993aa7f24a19a6c64,04/13/2023 18:43:51G,1681408715,1,0,0
+940,37,6,1,0,0,3a5fcd07ef9f4771b11ed30fe2676f04,203a34ed5ba342fbbdf1f71ed06fc8fb,04/20/2023 21:06:54G,1682023775,1,0,0
+364,38,3,1,0,0,5f64f93fa41b436d9a510b18c9022c7a,7fd4a7a70d2242339c09dfcbb8d4bc29,04/13/2023 18:43:51G,1681408715,1,0,0
+941,37,6,1,0,0,0b85219a71da48ff8a2a9db3a0b870eb,344a1adcb5f7409d92f3efefeee3bdbb,04/20/2023 21:06:54G,1682023775,1,0,0
+365,38,3,1,0,0,5b6302ebdbb1481ebd36df4b49944969,865a03c9617a46e08a0e124b99488da1,04/13/2023 18:43:51G,1681408715,1,0,0
+942,37,6,1,0,0,284f5e7904784340a620e8fc6c8c9a8d,7659aec9adb4464d9f4097d5a9eab6fc,04/20/2023 21:06:54G,1682023775,1,0,0
+366,37,3,1,0,0,122391574d9341fe9955879e8f6ee046,fbcc676f5f664162bb8ceb1e2ef3c31f,04/13/2023 18:43:51G,1681408715,1,0,0
+367,37,3,1,0,0,af976e4d82294502bac26ce585e076e0,92ebd96410db42368511f78656e745af,04/13/2023 18:43:51G,1681408715,1,0,0
+368,37,3,1,0,0,0a0d71b4b6ae4f63a365ee16d086afe5,777160f0c9d44f78b47cb4f30896a634,04/13/2023 18:43:51G,1681408715,1,0,0
+369,37,3,1,0,0,12a5c804168c43dc95981640427c8901,2d14d3634a2141cd932a17f403b82fd0,04/13/2023 18:43:51G,1681408715,1,0,0
+946,37,6,1,0,0,e7f0a76d25954253804ac8d128f9da58,5440ef3f635c4af49d3922e0bf72765a,04/20/2023 21:06:54G,1682023775,1,0,0
+370,37,3,1,0,0,c927306fc90740abb5f2aadc8af337c1,007e1775c68c488aab793a4b070f648b,04/13/2023 18:43:51G,1681408715,1,0,0
+947,37,6,1,0,0,3b82711eb53a4ccfb07b863081bea73b,e331b17a654f4b99977025d455a00450,04/20/2023 21:06:54G,1682023775,1,0,0
+957,38,6,1,0,0,ad9202e2f2014be6998f470953483c03,33b47c13da634a5baa64a7a4cd08fe13,04/20/2023 21:06:54G,1682023775,1,0,0
+958,38,6,1,0,0,3a009b49991542539103cc75240e4267,b0edbb3634424012a46b995a1f620b8a,04/20/2023 21:06:54G,1682023775,1,0,0
+959,38,6,1,0,0,170277369e97476e872fd0e1f527d094,07b7aa14cc234a368a139440f7c58b8c,04/20/2023 21:06:54G,1682023775,1,0,0
+960,38,6,1,0,0,e462f68f1d7a41a4b24276d0143a4a78,bca6bc1439b74b40bfd5d1a3d6f3d0a1,04/20/2023 21:06:54G,1682023775,1,0,0
+384,5,1,1,6,0,61b9306a59224e0f9dd983fdd8afc114,13ff6f134e6c4cd8b665290915930f14,04/13/2023 18:43:51G,1681408716,1,0,0
+961,38,6,1,0,0,bde1898552d4428f8141de4da9066138,f2214110d3e9487ca51578e362c93288,04/20/2023 21:06:54G,1682023775,1,0,0
+385,27,0,1,6,0,a91737ad0335467a9ccc5637a0cbb033,be343b8a568f41c293f3a6a32e9e57be,04/13/2023 18:43:51G,1681408716,1,0,0
+962,38,6,1,0,0,b745e7ce21564705b8fcf25a4dc5e4af,1b0d7ca4d48a4f01937193fc1228e5d3,04/20/2023 21:06:54G,1682023775,1,0,0
+386,6,1,1,1,6,1484962b0c894c398e7e913bec85aa4f,6745be403cdc4cb785df2132cb142e17,04/13/2023 18:43:51G,1681408716,1,0,0
+963,38,6,1,0,0,4133253b34684e78aec41e32e68ca701,8386b5aaaa9c41249cec2018c1c4a8e3,04/20/2023 21:06:54G,1682023775,1,0,0
+387,40,1,1,0,0,dfd28e0cda1a4a69ac9dbbfb7906558c,17e5dc45537140f28b70ba164e794be3,04/13/2023 18:43:51G,1681408716,1,0,0
+964,38,6,1,0,0,14b274c093cc47ef983ffa9c6f18ed25,fe23b65d2b854e8db7d798a249c599ec,04/20/2023 21:06:54G,1682023775,1,0,0
+388,8,1,1,3,0,ce9670102f564002aa2af64cbab19151,d20e64e5d53142ba80faf7d7de1174b5,04/13/2023 18:43:51G,1681408735,1,0,0
+389,29,1,1,3,0,ce954f5619854b23b2d3b72452523c40,ce3f1175d6234e6087f567819cfb1a6a,04/13/2023 18:43:51G,1681408735,1,0,0
+390,8,1,1,4,0,cf7e800fd5714e6b9c7a0097cd382084,59cdedb5c5b041e2a8f45ba817d98774,04/13/2023 18:43:51G,1681408908,1,0,0
+391,29,1,1,4,0,26bd69d8a15c410dbad58045e304f751,ace8bc4b88ce4e6c97bb469e56ee5e12,04/13/2023 18:43:51G,1681408908,1,0,0
+968,37,6,1,0,0,3591ab9961ab45948bed49d221a624dc,a3545044ac1241d785876f267859448d,04/20/2023 21:06:54G,1682023775,1,0,0
+969,38,6,1,0,0,21519b64331b4c20aa01d8a8a17a60c0,a3eb13e104f04404af036d74b1ef438f,04/20/2023 21:06:54G,1682023775,1,0,0
+970,38,6,1,0,0,e06552b1e6d344bd9b774b0b47dde85a,6105b38093b14f96a603524217f2be72,04/20/2023 21:06:54G,1682023775,1,0,0
+394,8,1,1,6,0,e7f0015530124364a6a1e62404d3c0cc,c3f3275bdffd4d689d353c500813b473,04/13/2023 18:43:51G,1681409301,1,0,0
+971,38,6,1,0,0,9b3fd3422ea740239a1b4ae20858ae30,e493eabb15b4426a8fec168697a0d1ff,04/20/2023 21:06:54G,1682023775,1,0,0
+396,8,1,1,7,0,788729cd45c24db8b6011ce25e1c6e36,a76a51c590f94a6496e73250b43eb9f5,04/13/2023 18:43:51G,1681409304,1,0,0
+397,29,1,1,7,0,82988851a5bd4268b065ce69ffe61378,9f8802b4afd94a60aeb393772fc16166,04/13/2023 18:43:51G,1681409304,1,0,0
+980,38,6,1,0,0,b8ef07c580514b259a61b6bcbbbf4be9,149c7351adfd4926b6a58da0586cc804,04/20/2023 21:06:54G,1682023775,1,0,0
+994,38,6,1,0,0,9b8d45dc8ad64a319afb333a212bf287,03bb4d01da6047958912fdd440e343d8,04/20/2023 21:06:54G,1682023775,1,0,0
+995,38,6,1,0,0,a6a09292b41b4d349a82399b2bed350b,788a4bd292114e23bc947f2fa563e244,04/20/2023 21:06:54G,1682023775,1,0,0
+996,38,6,1,0,0,5963a1b19ce44bfa8c73469ad1bf5184,c7769121a6c8489cb4be698566b228bd,04/20/2023 21:06:54G,1682023775,1,0,0
+997,38,6,1,0,0,1b22912750be4de08694f05c0106590f,ffb2af18b7904230b404c21a2fb62d8e,04/20/2023 21:06:54G,1682023775,1,0,0
+998,38,6,1,0,0,a8e13fc1a9bf43ba9ef3c2b19c31e055,286f52c6556941d782e40bee9b914f3b,04/20/2023 21:06:54G,1682023775,1,0,0
+999,37,6,1,0,0,6fa2c92761e8467180ceb590fa8f12e2,878424ae81374063ad95eaf0d03b8cca,04/20/2023 21:06:54G,1682023775,1,0,0
+1000,37,6,1,0,0,ed678fee7ff44830bc727c02b0527306,9c6639042f43431ca477ed082e64bbd3,04/20/2023 21:06:54G,1682023775,1,0,0
+1001,38,6,1,0,0,cf74d6a1b5c44514897be59c1aaee022,91ad7851cfb9433fb8c3b4ac30f28d4e,04/20/2023 21:06:54G,1682023775,1,0,0
+1002,38,6,1,0,0,04497b80cbb34eaf965edd41dbf64e0c,08459cac870a493f8f7c6ab924acfefa,04/20/2023 21:06:54G,1682023775,1,0,0
+1003,38,6,1,0,0,40b96e24fecd480ab118ac1cc2f6e936,02b519ea0e1a4182b1b34c98abff95f2,04/20/2023 21:06:54G,1682023775,1,0,0
+427,37,4,1,0,0,02c0d6d020ba422a9b11fe50c7e6cd86,d4b93b13abad4fecb9c9b31015ddb445,04/13/2023 18:43:51G,1681409627,1,0,0
+1004,38,6,1,0,0,70a6d2d9907e4241a1b0c7e1e001f333,6b356b99a6d84a5bb2fc3955e7cef542,04/20/2023 21:06:54G,1682023775,1,0,0
+428,37,4,1,0,0,63950c0e89f44edc9562e2af24032702,49aca62cf702403d93c290c2de17f087,04/13/2023 18:43:51G,1681409627,1,0,0
+1005,38,6,1,0,0,3c011aed80a74e1b88856ce3a20000f4,a53f37b09c1147eb98c9c48f539237a1,04/20/2023 21:06:54G,1682023775,1,0,0
+429,37,4,1,0,0,242e976771334ecfa096f18c6fed8407,063e316696e742fbbdeb9f904dd33607,04/13/2023 18:43:51G,1681409627,1,0,0
+1006,38,6,1,0,0,cfefbb1dbcb94d8aa54b63a169d02f58,af4ba0424ac446cb88d2b2c78d32592b,04/20/2023 21:06:54G,1682023775,1,0,0
+430,37,4,1,0,0,e359862fe6e74477bf090bc29064f8f9,85ad05ed481a4945bcfe5961612c1a34,04/13/2023 18:43:51G,1681409627,1,0,0
+1007,38,6,1,0,0,ac3297b0adaa48c5ae1deaf3caa719d2,43322484adb54ecc840ae54fb9db446a,04/20/2023 21:06:54G,1682023775,1,0,0
+431,37,4,1,0,0,bf355d3d53f54ccdb03f9da300521013,c8ef02741eed43e29cde0c622c6496d2,04/13/2023 18:43:51G,1681409627,1,0,0
+1008,38,6,1,0,0,f5ac545e1a784983a538c16f8902cc42,0d20d1c5cf5b41e4b998e3d1a57f51c0,04/20/2023 21:06:54G,1682023775,1,0,0
+432,37,4,1,0,0,bef04a9e205b480f98e693c1b3a4649d,37b0bc86a214413596885f4bccbdb2ba,04/13/2023 18:43:51G,1681409627,1,0,0
+1009,37,6,1,0,0,912156165b69449d87e17ccb8fac2a41,4d369179be9648529910299947abfd28,04/20/2023 21:06:54G,1682023775,1,0,0
+433,37,4,1,0,0,9a6707eb1354432d90042ada5d7f4129,21240dc90f0c4e7e875ca65c9807689d,04/13/2023 18:43:51G,1681409627,1,0,0
+1010,37,6,1,0,0,c74d7c8172694b0c88fbe83c694874ab,940a8c35ba2046fea9d849907deb7fbc,04/20/2023 21:06:54G,1682023775,1,0,0
+434,37,4,1,0,0,8a62c26666cf44c3989ca8c4871d6b42,94036cb0bb164d1e805481ed3cdcc9c1,04/13/2023 18:43:51G,1681409627,1,0,0
+1011,37,6,1,0,0,32ca829622a8463e80385be942985024,10c01e00e12847918f38e6d2484a2394,04/20/2023 21:06:54G,1682023775,1,0,0
+1012,37,6,1,0,0,9f1bdef07c8444089e3fcb638a1743c1,2a4fe25d4bae42118abb71e9cf5177d3,04/20/2023 21:06:54G,1682023775,1,0,0
+1013,37,6,1,0,0,5680fd264ace429280f696be9879be19,11a193512918482e86017bbac965884f,04/20/2023 21:06:54G,1682023775,1,0,0
+438,37,4,1,0,0,c2f04b462998485d99b1af607c32f597,0fea8369b9a946f4b637416029c3f049,04/13/2023 18:43:51G,1681409627,1,0,0
+439,37,4,1,0,0,8d62049c4b674512b3baa5da1876d847,2b6a6b9c89a045d89bc30e3d3dc838f8,04/13/2023 18:43:51G,1681409627,1,0,0
+449,38,4,1,0,0,a5947765472044e993a207c5e4952f26,22c85cb8fd9e4e278d28749f980a9310,04/13/2023 18:43:51G,1681409627,1,0,0
+450,38,4,1,0,0,b200823ade10421b891672151a4334d2,9a0882b3ae494525870785fbc4b58f34,04/13/2023 18:43:51G,1681409627,1,0,0
+451,38,4,1,0,0,30553097cf224dc6a6dd9f53afad751f,bd150e9de9d944c59543747d13055032,04/13/2023 18:43:51G,1681409627,1,0,0
+452,38,4,1,0,0,432e130304c14108991a88da76b10355,280688d1b2944e70952ca129bfc42c64,04/13/2023 18:43:51G,1681409627,1,0,0
+453,38,4,1,0,0,0765c0a70c6c44d9a6699389af94ed2c,61ddcebd4e0748dfa46b9408c1343386,04/13/2023 18:43:51G,1681409627,1,0,0
+454,38,4,1,0,0,a8ec184f085642a7a79cae5893e8a52d,6389db35cb914f35b3c2d07585392eef,04/13/2023 18:43:51G,1681409627,1,0,0
+455,38,4,1,0,0,e6da569e2c2b4272838a178426d44f8b,f76618082d1f47b5878de4e2a72788e4,04/13/2023 18:43:51G,1681409627,1,0,0
+456,38,4,1,0,0,9a340a47d91642daaca5dd5719f65430,6ae4387709ce4e80bd20e333542a40f0,04/13/2023 18:43:51G,1681409627,1,0,0
+460,37,4,1,0,0,c54e1bdd1038448db17158daa53385ec,bf13847cdf394387b985615a7239136c,04/13/2023 18:43:51G,1681409627,1,0,0
+461,38,4,1,0,0,aae0c4000ec8424fa335fbca273a2115,01565848ea5143edbeaf17936e7e2fd3,04/13/2023 18:43:51G,1681409627,1,0,0
+462,38,4,1,0,0,9a6fd670704e4ebcb8c7bb764558d986,cd0fc3082a3e4f93a50c6e1b9cf28104,04/13/2023 18:43:51G,1681409627,1,0,0
+463,38,4,1,0,0,c2cc91314b4848e7bac63587501269c6,f9dcbf22312e461b9c84c2a221f08df2,04/13/2023 18:43:51G,1681409627,1,0,0
+472,38,4,1,0,0,7629280f5037485aa681578f19dce846,978286c218a941c58d38b41d27a7c181,04/13/2023 18:43:51G,1681409627,1,0,0
+486,38,4,1,0,0,7eab0ed69d414c12a3491d24e01a0321,03e827986d314a44bc7f1f527e8d70a3,04/13/2023 18:43:51G,1681409627,1,0,0
+487,38,4,1,0,0,d990b117280546bd97fab874fa690c81,b5fc3952481d4569b2bb48e4c21c66a1,04/13/2023 18:43:51G,1681409627,1,0,0
+488,38,4,1,0,0,08703c8ccb1846128d33607268f61947,5d8586ecf09c4f40a10b9b042f9783a7,04/13/2023 18:43:51G,1681409627,1,0,0
+489,38,4,1,0,0,c8b522aa7caa402e8916d5a5d8652737,71da9a32766b46248107ed9271db61d7,04/13/2023 18:43:51G,1681409627,1,0,0
+490,38,4,1,0,0,109e0014c3604e9aa9c992421e182779,e297d5d0b8b6482ca4468fd441846f6c,04/13/2023 18:43:51G,1681409627,1,0,0
+491,37,4,1,0,0,765aa849418b41dfaee495c08d4478f8,2a45b878ba3f4cd7abeb6982b3a5aa31,04/13/2023 18:43:51G,1681409627,1,0,0
+492,37,4,1,0,0,672895b9bddd436995918ae94ec3cd32,93ddab1c13ea4972a8345871fff558f3,04/13/2023 18:43:51G,1681409627,1,0,0
+493,38,4,1,0,0,fe6120235f524c8b9105e025b8c5d48e,1784781ea2a44ca7a6becc21a122d779,04/13/2023 18:43:51G,1681409627,1,0,0
+494,38,4,1,0,0,73440dcb2a71426995092280b45f3bd7,f7633eacdf85479eafc6bee1141fb41a,04/13/2023 18:43:51G,1681409627,1,0,0
+495,38,4,1,0,0,388696bc5abe4401ba73e75731289eee,084ea7f6a0834793ab01e40aed53e7a0,04/13/2023 18:43:51G,1681409627,1,0,0
+496,38,4,1,0,0,ca6f44e6196c43978ef61dc726818669,58b611b599224d42ac59f502dc173434,04/13/2023 18:43:51G,1681409627,1,0,0
+497,38,4,1,0,0,72b3a40cb30b4d51a97b9ab93ef5ad15,3bac2a9224314c94835fbe3b401d9a79,04/13/2023 18:43:51G,1681409627,1,0,0
+498,38,4,1,0,0,37bfc9a8099840ae976b468b80c1c4a4,5b96a4ed522d4fa894a35883c79afead,04/13/2023 18:43:51G,1681409627,1,0,0
+499,38,4,1,0,0,d304977002674329ab705b37c2b69d23,4f6afa2c93ad465bacdc5cfffaf006a5,04/13/2023 18:43:51G,1681409627,1,0,0
+500,38,4,1,0,0,e02f822337544308ab2280b13fa723aa,cb98d10f4c2c4d248064685647dbc7e8,04/13/2023 18:43:51G,1681409627,1,0,0
+501,37,4,1,0,0,b08225479df248d3b1d7ebc95ac9bba7,275e5e1ec41e47ee9dab6558ffe2e3b9,04/13/2023 18:43:51G,1681409627,1,0,0
+502,37,4,1,0,0,52431d162aa7458e80f91257ef459a75,0e176b75fb63402f8dd87d5aaf4b81dd,04/13/2023 18:43:51G,1681409627,1,0,0
+503,37,4,1,0,0,e69cc45a6b8a44e6a4cad85ce0d15014,757c92b1d657459190c22cd604561464,04/13/2023 18:43:51G,1681409627,1,0,0
+504,37,4,1,0,0,eb1da6dfaae148f29548c806cd9018e7,d9ed977c7d3d44719b0b402b97cb3435,04/13/2023 18:43:51G,1681409627,1,0,0
+505,37,4,1,0,0,71166d1e995a4679b85dfc23097c0776,594f9ec12c874970aaf88a771f297a54,04/13/2023 18:43:51G,1681409627,1,0,0
+519,5,1,1,7,0,1c9873623b0e47b8a98ea3ea394ad765,ab72f5ab360d43919e2db949f7084440,04/13/2023 18:43:51G,1681409627,1,0,0
+520,27,0,1,7,0,46ff3dc97ef64e48bd0126e6953f5bd5,9425e4be31e440b087fa0f78734ffc1c,04/13/2023 18:43:51G,1681409627,1,0,0
+521,6,1,1,1,7,91a1cbff2f9140f0a4094906107ce763,b2f94d6f79b54613a5550b67a783aac3,04/13/2023 18:43:51G,1681409628,1,0,0
+522,40,1,1,0,0,5b74fb57984842158f54847a9e6b5e1c,d295e2a3e5db46e4a6b36ad032f0f66f,04/13/2023 18:43:51G,1681409628,1,0,0
+523,8,1,1,8,0,8be72c4d624e4c5790e6f562b920b507,a5fa715138d04a62bd9a34a5b2b64b5e,04/13/2023 18:43:51G,1681409654,1,0,0
+524,29,1,1,8,0,a0e4eadc6a6f4a1ea2c1c2da7ec54ede,478557b0a25e497e8064ff5adadcdd63,04/13/2023 18:43:51G,1681409654,1,0,0
+525,5,1,1,8,0,3560346811474e8cab06d7867bb92e40,08120162333545aba17ab6c96c483141,04/13/2023 18:43:51G,1681410126,1,0,0
+526,27,0,1,8,0,e389552b79b74f4e90cb4675cc54dda2,c6b54325f21d4ad8821022959b3c4c66,04/13/2023 18:43:51G,1681410126,1,0,0
+527,6,1,1,1,8,2314a0898ad746cba7cdd798b613e0e8,fb8abe52f74844599b2c55046b874dd4,04/13/2023 18:43:51G,1681410126,1,0,0
+528,40,1,1,0,0,92d5c5f2fbcb4fc99cd85cfdb47e378e,d083c2578f0b49578e51f439a898051a,04/13/2023 18:43:51G,1681410126,1,0,0
+531,8,1,1,10,0,2a3b145677264cbe88bd89cdcebb171a,8178973074fe4576b46ba0ab8c7b9d37,04/13/2023 18:43:51G,1681410281,1,0,0
+532,29,1,1,10,0,cd9bf916650a48f3aa5402b030de3a0c,8d79117095714faa836e08fbc97e4374,04/13/2023 18:43:51G,1681410281,1,0,0
+533,5,1,1,9,0,6bb5f16799c8429496eba20de657510e,66a598c1930e4a37be09544501078713,04/13/2023 18:43:51G,1681410974,1,0,0
+534,41,1,1,0,0,5f92c04aac4346baa3e268f699670b75,3e7f04d7fa524aef84342f20a3bf69d2,04/13/2023 18:43:51G,1681410974,1,0,0
+535,6,1,1,1,9,659d7384bc124a6c9d9696ca1c0e3f87,c3cbb844bbde4994a54dcbe9cc4f2386,04/13/2023 18:43:51G,1681410974,1,0,0
+536,40,1,1,0,0,23c00e8b94964820a085fbe734e9f670,679fbde64a814be896f715d68c1449a5,04/13/2023 18:43:51G,1681410974,1,0,0
+537,27,0,1,9,0,3adf8265abe240b48b7480e65825712f,7897a96e25dd447892bc1c3e1027eb5e,04/13/2023 18:43:51G,1681410974,1,0,0
+540,8,1,1,11,0,7475e1325f3a4bc3892594f53260d4c6,287a694d219c4aaab69d12a395dcdd07,04/13/2023 18:43:51G,1681410997,1,0,0
+541,29,1,1,11,0,c41178ed995440e9b905e371a76b2633,5843ea766d994e6299cd192d14000de1,04/13/2023 18:43:51G,1681410997,1,0,0
+542,67,1,1,4,0,fbc5aa20c5164b4d82febfebc1b1be4f,705154f3c0db49de837deba2c929d186,04/13/2023 18:43:51G,1681411431,1,0,0
+543,68,1,1,4,0,34b790b824e84a6fa2ae55f79315e7ea,cc465517274a47d59739b8939334156f,04/13/2023 18:43:51G,1681411431,1,0,0
+544,69,1,1,4,0,3c6137aec1f044cdac7e6defff45891e,e4b08d09d67447b9b5d846bbd3592a9a,04/13/2023 18:43:51G,1681411431,1,0,0
+545,70,1,1,4,0,31eceff15b0a42f8b208cead334bbd8e,982689c1319a431986a0a694c440e0dc,04/13/2023 18:43:51G,1681411431,1,0,0
+546,71,1,1,4,0,9d00235fcaf84b59a3be79eb40fbe7b1,282048e361af48f897920173283a877c,04/13/2023 18:43:51G,1681411431,1,0,0
+547,72,1,1,4,0,ee499f5bbe7647798fa5d90680165aec,0bbc09bb7c8a4c9aaf9034b0d910aa2e,04/13/2023 18:43:51G,1681411431,1,0,0
+548,73,1,1,4,0,c06147e6fdf543a9944dc368cd89b73f,40d82f8d1dad44379e76f9a70a48b401,04/13/2023 18:43:51G,1681411431,1,0,0
+549,74,1,1,4,0,f3f4361dded5445d800fb44bf1ff44b9,5c8e265436074f96bdb4ee63e83eb176,04/13/2023 18:43:51G,1681411431,1,0,0
+550,41,1,1,0,0,c1ac3de3afe44fdb9366718090bcec6f,4299d3462f33488e999005cace03aa27,04/13/2023 18:43:51G,1681411431,1,0,0
+551,41,1,1,0,0,912519fa22c0441d9d3217e33cb71207,422635f8fbd34bf9bf9b6e332b1a3cfd,04/13/2023 18:43:51G,1681411431,1,0,0
+552,41,1,1,0,0,e694b0b8c9d748b5b97eacbd58383fa9,1948ceed64fc4defa4dc6e51e180891e,04/13/2023 18:43:51G,1681411431,1,0,0
+553,41,1,1,0,0,72c6b0cd47e74aad80a3cbf0d3e1e850,59006031bf10455188a413f474ef8f21,04/13/2023 18:43:51G,1681411431,1,0,0
+554,41,1,1,0,0,5c72c395ef7b4f3ba2a06561f08e9e14,1783c7c8ec8a4dc9988fd4f4c6a9e2fa,04/13/2023 18:43:51G,1681411431,1,0,0
+555,41,1,1,0,0,4d07e90d10a944a78fe835831060a439,ff1558e428db42a284c43f2658d3c3b0,04/13/2023 18:43:51G,1681411431,1,0,0
+556,1,1,1,1,5,cf3fb8ae824f49f59b74d85461f29800,3ff89a2570684339befa021ad431cb7b,04/20/2023 20:41:31G,1682013930,1,0,0
+557,1,1,1,2,5,8cefc8b1511b4657a15d50aae47465fc,2e1e257f955a4136833dd6c77f9b4c09,04/20/2023 20:41:31G,1682013958,1,0,0
+558,5,1,1,10,0,8aa8da9ecd984e918592c93564817d67,984d675bc171468ca50b233f7700c1bc,04/20/2023 20:41:31G,1682014262,1,0,0
+559,41,1,1,0,0,7644e45c1d89490db6dffc0ddaf5db9d,985fda8e6fff4f358b998c35fada338c,04/20/2023 20:41:31G,1682014262,1,0,0
+560,6,1,1,1,10,8d536be8eb5c45e7b7e02ce1fd8d3572,6f0b13335a6144cfa1d8ac9e34dfe0a7,04/20/2023 20:41:31G,1682014262,1,0,0
+561,40,1,1,0,0,17794be3cd1f46ffbbbe8e0719af6f7a,30fdc2c0474a41779282f737ec7aacee,04/20/2023 20:41:31G,1682014262,1,0,0
+562,27,0,1,10,0,2fd2bf908e4c4e32bc7cf1a5a4e3e33b,518c1061ca014722ac04cc895940c4a9,04/20/2023 20:41:31G,1682014262,1,0,0
+1139,1,1,1,5,6,8e76ca8129104696b9798d5d4beda8c7,39479ef560ac49d4b39fd30d3360b0c5,04/20/2023 21:06:54G,1682024346,1,0,0
+563,1,1,1,1,10,5cefd149619b46f7a79db6239d3c6579,9fa022bb413749458f905151de24ea4e,04/20/2023 20:41:31G,1682014264,1,0,0
+564,28,1,1,0,0,bfd1d76e80a14e13bf14a51786842991,15b8ef0a2763443b8cc6d8c788f9facf,04/20/2023 20:41:31G,1682014264,1,0,0
+565,1,1,1,2,10,ec310ffec8ef4be7803c77e044e42787,9f6e7d1c5bec4ba98d87569eb0e757d8,04/20/2023 20:41:31G,1682014268,1,0,0
+566,1,1,1,3,10,7bb856c6230d4c49b7d3b35e0fcda5f0,7821b29ce70a494b8fdf19dc5b0bfbe1,04/20/2023 20:41:31G,1682014291,1,0,0
+567,8,1,1,12,0,0a807fad1b7e446fbb83c68e4d61d292,d170f07e5d134652b3b30f2f54e3102f,04/20/2023 20:41:31G,1682014389,1,0,0
+568,29,1,1,12,0,9b917cb74e25469694a7c9f72c75224b,51caef7c25be49b1a2b9b2743bdc94ff,04/20/2023 20:41:31G,1682014389,1,0,0
+569,1,1,1,1,1,d9a7b7e7e4f045c6a1b3b5058e66c984,4d99c122f4db4df7baf59e592b40ab78,04/20/2023 20:41:31G,1682014389,1,0,0
+570,26,1,1,1,0,6a34175fb7aa49158ae2fa325f45d814,0973a797d3b34bb69cb9995164cde181,04/20/2023 20:41:31G,1682014389,1,0,0
+571,28,1,1,0,0,710487b97cfe4632b985b8004c708a68,f793e2777db548329c70a582711b5b13,04/20/2023 20:41:31G,1682014389,1,0,0
+572,1,1,1,1,6,b4609d06252845cba0cf573153983d2c,1c2365fbac774a55ad45339cd387f32a,04/20/2023 20:41:31G,1682014389,1,0,0
+573,26,1,1,2,0,2b59fa8ff9dc479c978c9092a94f62aa,b628cdae60834495934552206581ff1b,04/20/2023 20:41:31G,1682014389,1,0,0
+575,1,1,1,4,10,7295499799014530a8ca1a0b0d2c468f,54272facb2264b87a12fc5e62d287dbf,04/20/2023 20:41:31G,1682017938,1,0,0
+
+ObjectDefinition
+ObjectType_Id,Description,ObjectName,Global_User_ID,Row_Time_Stamp
+1,"",Attribute,0,0
+2,"",Check Constraint,0,0
+3,"",Domain,0,0
+4,"",Diagram,0,0
+5,"",Entity,0,0
+6,"",Index,0,0
+7,"",Model,0,0
+8,"",Relationship,0,0
+9,"",User Data Type,0,0
+10,"",Default,0,0
+11,"",Rule,0,0
+12,"",View,0,0
+13,"",View Table,0,0
+14,"",View Field,0,0
+15,"",Parent Field Column,0,0
+16,"",View Column,0,0
+17,"",Column Usage,0,0
+18,"",View Component,0,0
+19,"",Trigger,0,0
+20,"",Procedure,0,0
+21,"",Package,0,0
+22,"",Dictionary Object,0,0
+23,"",Reusable Procedure,0,0
+24,"",Templated Procedure,0,0
+25,"",SubModel,0,0
+26,"",ParentChildPair,0,0
+27,"",Entity Display,0,0
+28,"",IndexColumn,0,0
+29,"",Relation Display,0,0
+30,"",Graphic Display,0,0
+31,"",View Display,0,0
+32,"",View Relation Display,0,0
+33,"",Supertype,0,0
+34,"",Supertype Display,0,0
+35,"",Subtype,0,0
+36,"",Diagram Display,0,0
+37,"",Font Default,0,0
+38,"",Color Default,0,0
+39,"",Grid Display,0,0
+40,"",Index Storage,0,0
+41,"",Table Storage,0,0
+42,"",Algorithm Property,0,0
+43,"",Docking Position,0,0
+44,"",Dock Pos Disp Level,0,0
+45,"",Submodel Algorithm,0,0
+46,"",Dictionary Trigger,0,0
+47,"",Dictionary Library,0,0
+48,"",Bound Dictionary Object,0,0
+49,"",Referenced Object,0,0
+50,"",MetaClass Member,0,0
+51,"",Property Usage,0,0
+52,"",Property Value Usage,0,0
+53,"",Model Option,0,0
+54,"",InterModelRelationship,0,0
+55,"",Data Dictionary,0,0
+56,"",Storage Object,0,0
+57,"",Reference Value,0,0
+58,"",Attachment Type,0,0
+59,"",Valid Attachment Type,0,0
+60,"",Attachment,0,0
+61,"",Submodel Link,0,0
+62,"",Dictionary Object Link,0,0
+63,"",Object Font Override,0,0
+64,"",Object Color Override,0,0
+65,"",Connector,0,0
+66,"",Path Node,0,0
+67,"",Graph Geometry,0,0
+68,"",Disconnected Nodes Layout,0,0
+69,"",Components Layout,0,0
+70,"",Circular Layout,0,0
+71,"",Hierarchical Layout,0,0
+72,"",Orthogonal Layout,0,0
+73,"",Symmetric Layout,0,0
+74,"",Tree Layout,0,0
+75,"",Default Constraint,0,0
+76,"",Submodel Schema Obj Link,0,0
+77,"",Schema Obj Edge,0,0
+78,"",Transform Member,0,0
+79,"",Object Transform,0,0
+80,"",Shape,0,0
+81,"",Shape Edge,0,0
+82,"",Shape Display,0,0
+83,"",Shape Edge Display,0,0
+84,"",User Object Match,0,0
+85,"",Database User,0,0
+86,"",Database Role,0,0
+87,"",Object Permission,0,0
+88,"",User Role Member,0,0
+89,"",Naming Standards Template,0,0
+90,"",Transformation,0,0
+91,"",Transformation Display,0,0
+92,"",Lineage Component,0,0
+93,"",Lineage Component Display,0,0
+94,"",Lineage Stream,0,0
+95,"",Lineage Stream Display,0,0
+96,"",Lineage Stream Member,0,0
+97,"",Object Tracking,0,0
+98,"",Attribute Display Override,0,0
+
+Object_Domain
+Object_Domain_ID,Name,Type,GUID
+1,modelo-banco.DM1,DIAGRAM,73f42727bafa4078a332b182f91feb2b
+2,modelo-banco_DD,DATA_DICTIONARY,7bce2835fa0c4986917de48b81e0d222
+

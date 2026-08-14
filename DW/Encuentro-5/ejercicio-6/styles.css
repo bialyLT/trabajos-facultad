@@ -1,0 +1,16 @@
+.container {
+    display: flex;
+    width: 100%;
+    border: 1px solid black;
+    gap: 2em;
+}
+
+.container > div {
+    background-color: rgb(7, 85, 85);
+    width: 150px;
+    height: 150px;
+}
+
+.active {
+    background-color: aliceblue;
+}
